@@ -948,6 +948,47 @@ textarea:focus, .search-input:focus {
 .modal-content { position: relative; z-index: 2; width: 100%; max-width: 460px; }
 .setting-group { margin-bottom: 12px; }
 
+.output-tools-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+.output-tools-row .action-btn {
+  padding: 6px 4px;
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+.vitral-modal-card {
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+.vitral-preview-wrap {
+  width: 100%;
+  max-height: 58vh;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid var(--gold-muted);
+  background: #070609;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+#vitral-preview-img {
+  max-width: 100%;
+  max-height: 58vh;
+  object-fit: contain;
+  display: block;
+}
+.vitral-modal-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
 .toast {
   position: fixed;
   bottom: 24px;

@@ -349,11 +349,57 @@ async function exportCalligraphyPNG() {
   ctx.font = '22px Georgia, serif';
   ctx.fillText('CÓDICE PHYREXIANO · VITRAL DE LOS PRETORES', w / 2, h - 92);
 
-  const link = document.createElement('a');
-  link.download = 'codice-phyrexiano-vitral.png';
-  link.href = c.toDataURL('image/png');
-  link.click();
-  showToast('Cuadro vitral PNG descargado');
+  const dataUrl = c.toDataURL('image/png');
+  state.lastVitralDataUrl = dataUrl;
+  $('vitral-preview-img').src = dataUrl;
+  $('vitral-modal').classList.remove('hidden');
+}
+
+function initVitralModal() {
+  const modal = $('vitral-modal');
+  const close = () => modal.classList.add('hidden');
+  $('btn-close-vitral').addEventListener('click', close);
+  $('vitral-backdrop').addEventListener('click', close);
+
+  $('btn-vitral-save').addEventListener('click', () => {
+    if (!state.lastVitralDataUrl) return;
+    const filename = `codice-phyrexiano-${Date.now()}.png`;
+    if (window.AndroidVitralBridge && typeof window.AndroidVitralBridge.savePng === 'function') {
+      const base64 = state.lastVitralDataUrl.split(',')[1];
+      const res = window.AndroidVitralBridge.savePng(base64, filename);
+      if (res && res.startsWith('OK:')) {
+        showToast('Guardado en Galería (Pictures/CodicePhyrexiano)');
+      } else {
+        showToast(`Error al guardar: ${res || 'desconocido'}`);
+      }
+      return;
+    }
+    const link = document.createElement('a');
+    link.download = filename;
+    link.href = state.lastVitralDataUrl;
+    link.click();
+    showToast('Cuadro vitral PNG descargado');
+  });
+
+  $('btn-vitral-share').addEventListener('click', async () => {
+    if (!state.lastVitralDataUrl) return;
+    const filename = `codice-phyrexiano-${Date.now()}.png`;
+    if (window.AndroidVitralBridge && typeof window.AndroidVitralBridge.sharePng === 'function') {
+      const base64 = state.lastVitralDataUrl.split(',')[1];
+      const res = window.AndroidVitralBridge.sharePng(base64, filename);
+      if (res !== 'OK') showToast(`Error al compartir: ${res}`);
+      return;
+    }
+    if (navigator.share) {
+      try {
+        const blob = await (await fetch(state.lastVitralDataUrl)).blob();
+        const file = new File([blob], filename, { type: 'image/png' });
+        await navigator.share({ title: 'Códice Phyrexiano', files: [file] });
+      } catch (_) {}
+    } else {
+      showToast('Usa "Guardar en Galería" para descargar la imagen');
+    }
+  });
 }
 
 // ==================== OCULUS / CAMERA ====================
@@ -612,6 +658,7 @@ function initAboutModal() {
 async function boot() {
   initTabs();
   initAboutModal();
+  initVitralModal();
   await engine.load();
   checkOracleHealth();
 

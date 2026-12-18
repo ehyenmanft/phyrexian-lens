@@ -105,11 +105,11 @@
               <span class="engraved-mini">^'asm.</span>
               <span class="card-label">Inscripción Phyrexiana</span>
             </div>
-            <div class="card-tools">
+            <div class="card-tools output-tools-row">
               <button id="btn-orientation" class="action-btn active" title="Alternar Vertical / Horizontal">↕ Vertical</button>
               <button id="btn-speak" class="action-btn" title="Escuchar fonética metálica">🔊 Voz</button>
               <button id="btn-copy-phi" class="action-btn" title="Copiar inscripción">📋 Copiar</button>
-              <button id="btn-export-png" class="action-btn gold-btn" title="Guardar cuadro vitral PNG">🖼 Vitral</button>
+              <button id="btn-export-png" class="action-btn gold-btn" title="Ver, guardar o compartir cuadro vitral PNG">🖼 Vitral</button>
             </div>
           </div>
 
@@ -335,6 +335,27 @@
             • Léxico base: <strong>PhyrexianDictionary</strong> (GPL-3.0) y comunidad <code>r/PhyrexianLanguage</code>.<br />
             • Magic: The Gathering y Phyrexia son marcas de Wizards of the Coast. Proyecto fan open-source sin fines de lucro.
           </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vitral PNG Preview & Save/Share Modal -->
+    <div id="vitral-modal" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-backdrop" id="vitral-backdrop"></div>
+      <div class="modal-content card vitral-modal-card">
+        <div class="card-header">
+          <div class="card-title-group">
+            <span class="engraved-mini">^'asm.</span>
+            <span class="card-label">Cuadro Vitral Phyrexiano</span>
+          </div>
+          <button id="btn-close-vitral" class="action-btn icon-only">✕</button>
+        </div>
+        <div class="vitral-preview-wrap">
+          <img id="vitral-preview-img" alt="Vista previa del cuadro vitral Phyrexiano" />
+        </div>
+        <div class="vitral-modal-actions">
+          <button id="btn-vitral-save" class="primary-btn">💾 Guardar en Galería</button>
+          <button id="btn-vitral-share" class="secondary-btn">📤 Compartir</button>
         </div>
       </div>
     </div>
