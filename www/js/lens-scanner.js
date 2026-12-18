@@ -1,13 +1,10 @@
 /**
- * Phyrexian Lens — Google Lens-style Camera & Scanned Image Translator
- * Supports:
- *   1. Live rear/front camera viewfinder with AR reticle & scan beam
- *   2. Image upload / drag-and-drop / clipboard paste
- *   3. Offline canvas contrast enhancement & Phyrexian script region detection
- *   4. Optional Gemini Vision AI (user-supplied API key in localStorage) for
- *      automatic Phyrexian glyph & MTG card recognition + ES/EN translation
- *   5. 100% offline fallback: interactive visual glyph transcriber & MTG card matcher
+ * Oculus Phyrexiano — Visual Camera & Scanned Image Translator
+ * Connects directly to the dedicated Phyrexian Codex Cloud Server for
+ * automatic card/inscription recognition, with full offline fallback.
  */
+
+const CODEX_SERVER_URL = 'https://phyrexian.3-147-129-93.sslip.io';
 
 class PhyrexianLens {
   constructor(engine, callbacks = {}) {
@@ -50,7 +47,7 @@ class PhyrexianLens {
       await this.video.play();
       this.video.classList.remove('hidden');
       this.canvas.classList.add('hidden');
-      this.onStatus('Cámara activa — apunta al texto Phyrexiano y pulsa "Escanear"', 'ok');
+      this.onStatus('Cámara activa — apunta al texto Phyrexiano y pulsa "ESCANEAR"', 'ok');
       return true;
     } catch (err) {
       this.onStatus(`Permiso de cámara denegado o no encontrado (${err.message}). Puedes subir una imagen.`, 'warn');
@@ -83,7 +80,7 @@ class PhyrexianLens {
     this.isFrozen = true;
     this.video.classList.add('hidden');
     this.canvas.classList.remove('hidden');
-    this.lastImageDataUrl = this.canvas.toDataURL('image/jpeg', 0.88);
+    this.lastImageDataUrl = this.canvas.toDataURL('image/jpeg', 0.86);
     this.detectScriptRegions();
     return this.lastImageDataUrl;
   }
@@ -95,7 +92,7 @@ class PhyrexianLens {
         const img = new Image();
         img.onload = () => {
           this.stopCamera();
-          const maxDim = 1400;
+          const maxDim = 1280;
           let w = img.width, h = img.height;
           if (w > maxDim || h > maxDim) {
             const scale = maxDim / Math.max(w, h);
@@ -108,9 +105,9 @@ class PhyrexianLens {
           this.isFrozen = true;
           this.video.classList.add('hidden');
           this.canvas.classList.remove('hidden');
-          this.lastImageDataUrl = this.canvas.toDataURL('image/jpeg', 0.88);
+          this.lastImageDataUrl = this.canvas.toDataURL('image/jpeg', 0.86);
           this.detectScriptRegions();
-          this.onStatus('Imagen cargada — regiones de glifos detectadas.', 'ok');
+          this.onStatus('Imagen cargada — analizando regiones de escritura...', 'ok');
           resolve(this.lastImageDataUrl);
         };
         img.onerror = reject;
@@ -142,9 +139,6 @@ class PhyrexianLens {
     img.src = this.lastImageDataUrl;
   }
 
-  /**
-   * Offline edge-density detector to highlight Phyrexian script regions (AR brackets)
-   */
   detectScriptRegions() {
     const w = this.canvas.width;
     const h = this.canvas.height;
@@ -198,16 +192,14 @@ class PhyrexianLens {
   drawARBrackets(x, y, w, h) {
     const ctx = this.oCtx;
     const len = Math.max(18, Math.min(w, h) * 0.14);
-    ctx.strokeStyle = '#ff2a4b';
+    ctx.strokeStyle = '#f5dc93';
     ctx.lineWidth = Math.max(3, this.overlay.width / 260);
-    ctx.shadowColor = 'rgba(255, 42, 75, 0.85)';
+    ctx.shadowColor = 'rgba(200, 155, 60, 0.85)';
     ctx.shadowBlur = 12;
 
-    // Subtle highlight fill
-    ctx.fillStyle = 'rgba(255, 42, 75, 0.08)';
+    ctx.fillStyle = 'rgba(200, 155, 60, 0.08)';
     ctx.fillRect(x, y, w, h);
 
-    // 4 corner brackets
     const corners = [
       [[x, y + len], [x, y], [x + len, y]],
       [[x + w - len, y], [x + w, y], [x + w, y + len]],
@@ -223,10 +215,6 @@ class PhyrexianLens {
     }
   }
 
-  /**
-   * Analyze the captured/uploaded image via Gemini Vision API (if API key configured)
-   * or guide the user into the Offline Glyph Transcriber + MTG Card Matcher.
-   */
   async analyzeImage() {
     if (!this.lastImageDataUrl) {
       if (this.stream) {
@@ -237,75 +225,34 @@ class PhyrexianLens {
       }
     }
 
-    const apiKey = (localStorage.getItem('phyrexian_gemini_key') || '').trim();
-    if (!apiKey) {
-      this.onStatus('Modo Offline activo: usa el Teclado Visual de Glifos o el Buscador de Cartas MTG abajo, o agrega tu API Key gratuita de Gemini en Ajustes (⚙) para escaneo automático con IA.', 'info');
-      this.onResult({
-        mode: 'offline-assist',
-        title: 'Región de texto Phyrexiano detectada',
-        es: 'Usa el teclado visual de glifos debajo para transcribir los símbolos que ves, o configura una Gemini API Key gratuita en Ajustes (⚙) para traducción visual automática estilo Google Lens.',
-        en: 'Use the visual glyph keyboard below to transcribe the symbols you see, or add a free Gemini API Key in Settings (⚙) for automatic Google Lens-style AI translation.'
-      });
-      return;
-    }
-
-    this.onStatus('Analizando glifos Phyrexianos con Gemini Vision...', 'loading');
+    this.onStatus('Consultando al Oráculo visual del Códice...', 'loading');
     try {
       const base64Data = this.lastImageDataUrl.split(',')[1];
-      const prompt = `You are a Magic: The Gathering Phyrexian language expert (WotC official orthography & r/PhyrexianLanguage linguistics).
-Examine this image carefully. It may contain:
-- A Phyrexian-language Magic: The Gathering card (e.g., Elesh Norn, Sheoldred, Urabrask, Vorinclex, Jin-Gitaxias, Ajani, Tamiyo, Phyrexian Scriptures, Swamp/Plains/Island/Mountain/Forest, etc.)
-- Handwritten, printed, tattooed, or digital Phyrexian vertical/horizontal script
-- Or English/Spanish text to translate into Phyrexian.
+      const res = await fetch(`${CODEX_SERVER_URL}/scan`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ imageBase64: base64Data, mimeType: 'image/jpeg' })
+      });
+      if (!res.ok) throw new Error(`Servidor respondió ${res.status}`);
+      const parsed = await res.json();
+      if (!parsed.ok) throw new Error(parsed.error || 'No se pudo interpretar la imagen');
 
-Respond ONLY with valid JSON (no markdown fences) in this exact schema:
-{
-  "detected_type": "phyrexian_card" | "phyrexian_script" | "latin_text" | "unknown",
-  "card_name": "Name of MTG card if recognized, else empty string",
-  "phyrexian_orthography": "Transcribed or translated text in official WotC lowercase Phyrexian orthography (e.g. xe pe φyrx 'ii)",
-  "ipa": "IPA transcription",
-  "translation_es": "Natural Spanish translation of the text",
-  "translation_en": "Natural English translation of the text",
-  "breakdown": "Brief morpheme-by-morpheme or grammatical explanation in Spanish/English",
-  "confidence": "high" | "medium" | "low"
-}`;
-
-      const res = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{
-              parts: [
-                { text: prompt },
-                { inline_data: { mime_type: 'image/jpeg', data: base64Data } }
-              ]
-            }],
-            generationConfig: { temperature: 0.2 }
-          })
-        }
-      );
-
-      if (!res.ok) {
-        const errText = await res.text();
-        throw new Error(`HTTP ${res.status}: ${errText.slice(0, 140)}`);
-      }
-      const json = await res.json();
-      const rawText = json?.candidates?.[0]?.content?.parts?.[0]?.text || '';
-      const cleaned = rawText.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
-      const parsed = JSON.parse(cleaned);
-
-      this.onStatus('¡Traducción visual completada!', 'ok');
+      this.onStatus('¡Inscripción decodificada por el Oráculo!', 'ok');
       this.onResult({
-        mode: 'ai-vision',
+        mode: 'oracle-vision',
         ...parsed,
         script: this.engine.formatScript(parsed.phyrexian_orthography || '')
       });
     } catch (err) {
-      this.onStatus(`Error de Gemini Vision: ${err.message}. Puedes seguir usando el modo offline.`, 'error');
+      this.onStatus('Sin conexión al Oráculo — modo local activo (usa el teclado de glifos o el catálogo de cartas abajo).', 'warn');
+      this.onResult({
+        mode: 'offline-assist',
+        translation_es: 'Región de texto detectada. Sin conexión al servidor del Oráculo, puedes transcribir los glifos con el teclado visual o buscar entre las 46 cartas MTG locales.',
+        translation_en: 'Script region detected. Offline mode active — use the visual glyph keyboard or 46 local MTG cards below.'
+      });
     }
   }
 }
 
+window.CODEX_SERVER_URL = CODEX_SERVER_URL;
 window.PhyrexianLens = PhyrexianLens;

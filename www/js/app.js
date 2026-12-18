@@ -1,9 +1,8 @@
 /**
- * Phyrexian Lens — Main Application Controller
+ * Códice Phyrexiano — Main Application Controller
  */
 
 const PHYREXIAN_ALPHABET = [
-  // Plosives & Sliced / Clanked
   { ch: "'", ipa: 'ʔ', name: 'Glottal' },
   { ch: 'p', ipa: 'p', name: 'p' },
   { ch: 'π', ipa: "p'", name: 'Clanked p' },
@@ -23,7 +22,6 @@ const PHYREXIAN_ALPHABET = [
   { ch: 'ǧ', ipa: "g'", name: 'Clanked g' },
   { ch: 'q', ipa: 'q', name: 'q' },
   { ch: 'ɢ', ipa: 'ɢ', name: 'Uvular G' },
-  // Fricatives, Affricates & Liquids
   { ch: 's', ipa: 's', name: 's' },
   { ch: 'z', ipa: 'z', name: 'z' },
   { ch: 'š', ipa: 'ʃ', name: 'sh' },
@@ -47,7 +45,6 @@ const PHYREXIAN_ALPHABET = [
   { ch: 'ɴ', ipa: 'ɴ', name: 'Uvular N' },
   { ch: 'w', ipa: 'w', name: 'w' },
   { ch: 'j', ipa: 'j', name: 'y' },
-  // Vowels
   { ch: 'a', ipa: 'a', name: 'a' },
   { ch: 'ɒ', ipa: 'ɒ', name: 'aw' },
   { ch: 'e', ipa: 'e', name: 'e' },
@@ -65,11 +62,12 @@ const synth = new window.PhyrexianAudioSynth();
 let lens = null;
 
 const state = {
-  direction: 'to-phyrexian', // 'to-phyrexian' | 'from-phyrexian'
-  orientation: 'vertical',   // 'vertical' | 'horizontal'
+  direction: 'to-phyrexian',
+  orientation: 'vertical',
   lastResult: null,
   dictCategory: 'all',
-  lastARResult: null
+  lastARResult: null,
+  oracleOnline: false
 };
 
 const $ = (id) => document.getElementById(id);
@@ -79,7 +77,24 @@ function showToast(msg) {
   t.textContent = msg;
   t.classList.remove('hidden');
   clearTimeout(showToast._timer);
-  showToast._timer = setTimeout(() => t.classList.add('hidden'), 2600);
+  showToast._timer = setTimeout(() => t.classList.add('hidden'), 2800);
+}
+
+// ==================== ORACLE HEALTH CHECK ====================
+async function checkOracleHealth() {
+  try {
+    const res = await fetch(`${window.CODEX_SERVER_URL}/health`);
+    const data = await res.json();
+    if (data && data.ok && data.ready) {
+      state.oracleOnline = true;
+      $('oracle-dot').classList.add('online');
+      $('oracle-status-text').textContent = 'Oráculo Activo';
+      return;
+    }
+  } catch (_) {}
+  state.oracleOnline = false;
+  $('oracle-dot').classList.remove('online');
+  $('oracle-status-text').textContent = 'Modo Local';
 }
 
 // ==================== TABS ====================
@@ -114,7 +129,7 @@ function renderTranslation(res) {
   $('out-ipa').innerHTML = `/${res.ipa || ''}/ · <span class="muted">${res.guide || ''}</span>`;
   $('out-confidence-note').textContent = res.notes || '';
 
-  if (res.direction === 'from-phyrexian') {
+  if (res.direction === 'from-phyrexian' || res.showDecoded) {
     $('out-decoded-box').classList.remove('hidden');
     $('out-decoded-es').textContent = `ES: ${res.es}`;
     $('out-decoded-en').textContent = `EN: ${res.en}`;
@@ -143,7 +158,6 @@ function runTranslate() {
     renderTranslation(null);
     return;
   }
-  // Auto-detect Phyrexian glyphs even if user didn't flip the switch
   let res;
   if (state.direction === 'from-phyrexian' || engine.isPhyrexianInput(val)) {
     res = engine.translateFromPhyrexian(val);
@@ -153,16 +167,57 @@ function runTranslate() {
   renderTranslation(res);
 }
 
+async function runDeepOracleTranslate() {
+  const val = $('translator-input').value.trim();
+  if (!val) {
+    showToast('Escribe una frase primero.');
+    return;
+  }
+  const btn = $('btn-deep-translate');
+  btn.disabled = true;
+  btn.textContent = '⏳ Oráculo...';
+  try {
+    const res = await fetch(`${window.CODEX_SERVER_URL}/translate`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: val, direction: state.direction })
+    });
+    const data = await res.json();
+    if (!data.ok) throw new Error(data.error || 'Error del servidor');
+    const ortho = (data.phyrexian_orthography || '').trim();
+    renderTranslation({
+      direction: data.direction || state.direction,
+      showDecoded: true,
+      input: val,
+      phyrexian: ortho,
+      script: engine.formatScript(ortho),
+      ipa: (data.ipa || '').replace(/^\/|\/$/g, ''),
+      guide: window.ipaToGuide ? window.ipaToGuide(data.ipa || '') : ortho,
+      es: data.translation_es || val,
+      en: data.translation_en || val,
+      notes: `✦ Oráculo Compleat · ${data.notes || ''}`,
+      tokens: data.tokens || []
+    });
+    showToast('Traducción contextual completada');
+  } catch (_) {
+    showToast('Oráculo sin conexión — usando motor local');
+    runTranslate();
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '✦ Oráculo';
+  }
+}
+
 function updateDirectionUI() {
   if (state.direction === 'to-phyrexian') {
     $('source-lang-label').textContent = 'Español / English';
     $('target-lang-label').textContent = 'Phyrexiano (Φ)';
-    $('input-hint').textContent = 'Escribe en Español o Inglés (o pega texto Phyrexiano)';
+    $('input-hint').textContent = 'Texto de entrada (ES / EN)';
     $('translator-input').placeholder = "Ej: Todos seremos uno / Great Yawgmoth, Father of Machines";
   } else {
     $('source-lang-label').textContent = 'Phyrexiano (Φ)';
     $('target-lang-label').textContent = 'Español / English';
-    $('input-hint').textContent = 'Escribe o toca glifos Phyrexianos para traducir a Español e Inglés';
+    $('input-hint').textContent = 'Glifos Phyrexianos';
     $('translator-input').placeholder = "Ej: ^xe pe φyrx 'ii. / φyrxkeθəɢð / jɒ'gmo'θ";
   }
   runTranslate();
@@ -185,7 +240,6 @@ function buildGlyphKeyboard(containerEl, targetInputEl, onAfterInsert) {
     });
     containerEl.appendChild(btn);
   }
-  // Space & Backspace
   const sp = document.createElement('button');
   sp.type = 'button';
   sp.className = 'glyph-key';
@@ -222,14 +276,12 @@ async function exportCalligraphyPNG() {
   c.height = h;
   const ctx = c.getContext('2d');
 
-  // Basalt stone background
   const grad = ctx.createRadialGradient(w / 2, h * 0.45, 90, w / 2, h / 2, 900);
   grad.addColorStop(0, '#220b15');
   grad.addColorStop(1, '#070609');
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, w, h);
 
-  // Load Gothic Praetors stained-glass header artwork
   await new Promise((resolve) => {
     const heroImg = new Image();
     heroImg.onload = () => {
@@ -248,22 +300,19 @@ async function exportCalligraphyPNG() {
     heroImg.src = 'assets/cathedral-hero.jpg';
   });
 
-  // Gilded cathedral double frame
   ctx.strokeStyle = '#c89b3c';
   ctx.lineWidth = 5;
   ctx.strokeRect(42, 42, w - 84, h - 84);
-  ctx.strokeStyle = 'rgba(243, 215, 137, 0.35)';
+  ctx.strokeStyle = 'rgba(245, 220, 147, 0.35)';
   ctx.lineWidth = 2;
   ctx.strokeRect(58, 58, w - 116, h - 116);
 
-  // Ornamental divider
-  ctx.fillStyle = '#f3d789';
+  ctx.fillStyle = '#f5dc93';
   ctx.font = 'bold 42px Georgia, serif';
   ctx.textAlign = 'center';
   ctx.fillText('❖  Φ  ❖', w / 2, 640);
 
-  // Phyrexian Script centered in luminous ivory-gold
-  ctx.fillStyle = '#f6efe2';
+  ctx.fillStyle = '#f7f0e4';
   ctx.shadowColor = 'rgba(200, 155, 60, 0.55)';
   ctx.shadowBlur = 22;
   ctx.font = '76px PhiNormal, serif';
@@ -287,28 +336,27 @@ async function exportCalligraphyPNG() {
     ctx.fillText(ln, w / 2, startY + idx * 108);
   });
 
-  // Reset shadow for liturgical metadata
   ctx.shadowBlur = 0;
-  ctx.fillStyle = '#f3d789';
+  ctx.fillStyle = '#f5dc93';
   ctx.font = '26px monospace';
   ctx.fillText(state.lastResult.phyrexian, w / 2, h - 255);
 
-  ctx.fillStyle = '#f6efe2';
+  ctx.fillStyle = '#f7f0e4';
   ctx.font = 'italic 34px Georgia, serif';
   ctx.fillText(`"${state.lastResult.input}"`, w / 2, h - 188);
 
   ctx.fillStyle = '#c89b3c';
   ctx.font = '22px Georgia, serif';
-  ctx.fillText('PHYREXIAN LENS · CÓDICE VITRAL DE LOS PRETORES', w / 2, h - 92);
+  ctx.fillText('CÓDICE PHYREXIANO · VITRAL DE LOS PRETORES', w / 2, h - 92);
 
   const link = document.createElement('a');
-  link.download = 'phyrexian-cathedral-codex.png';
+  link.download = 'codice-phyrexiano-vitral.png';
   link.href = c.toDataURL('image/png');
   link.click();
   showToast('Cuadro vitral PNG descargado');
 }
 
-// ==================== LENS / CAMERA ====================
+// ==================== OCULUS / CAMERA ====================
 function initLens() {
   lens = new window.PhyrexianLens(engine, {
     onStatus: (msg) => {
@@ -319,9 +367,9 @@ function initLens() {
       state.lastARResult = res;
       const card = $('lens-ar-card');
       card.classList.remove('hidden');
-      $('ar-badge').textContent = res.mode === 'ai-vision'
-        ? `IA VISION · ${(res.confidence || 'OK').toUpperCase()}`
-        : 'MODO OFFLINE';
+      $('ar-badge').textContent = res.mode === 'oracle-vision'
+        ? `ORÁCULO VISUAL · ${(res.confidence || 'OK').toUpperCase()}`
+        : 'MODO LOCAL';
       $('ar-script').textContent = res.script || '';
       $('ar-es').textContent = res.translation_es || res.es || '';
       $('ar-en').textContent = res.translation_en || res.en || '';
@@ -389,7 +437,6 @@ function initLens() {
     }
   });
 
-  // Assist sub-tabs (Glyphs vs MTG Cards)
   document.querySelectorAll('[data-assist]').forEach(btn => {
     btn.addEventListener('click', () => {
       const mode = btn.dataset.assist;
@@ -468,7 +515,7 @@ function renderCardCorpus(query) {
 function renderDictionary() {
   const q = $('dict-search').value;
   const results = engine.searchDictionary(q, state.dictCategory);
-  $('dict-count').textContent = `Mostrando ${Math.min(results.length, 120)} de ${results.length} entradas oficiales`;
+  $('dict-count').textContent = `${Math.min(results.length, 120)} / ${results.length}`;
 
   const grid = $('dict-grid');
   grid.innerHTML = '';
@@ -484,8 +531,8 @@ function renderDictionary() {
       <div class="dict-en">${e.en}${e.plural ? ` · pl: ${e.plural}` : ''}</div>
       <div class="dict-meta">${e.phyrexian} · /${e.ipa}/</div>
       <div class="dict-actions">
-        <button class="mini-btn btn-d-speak">🔊</button>
-        <button class="mini-btn btn-d-use">Usar en Traductor</button>
+        <button class="action-btn icon-only btn-d-speak" title="Escuchar">🔊</button>
+        <button class="action-btn btn-d-use">Usar en Traductor</button>
       </div>
     `;
     card.querySelector('.btn-d-speak').addEventListener('click', () => synth.speak(e.phyrexian));
@@ -520,39 +567,25 @@ function renderAlphabetChart() {
   }
 }
 
-// ==================== SETTINGS ====================
-function initSettings() {
-  const modal = $('settings-modal');
-  $('btn-settings').addEventListener('click', () => {
-    $('gemini-key-input').value = localStorage.getItem('phyrexian_gemini_key') || '';
-    modal.classList.remove('hidden');
-  });
+// ==================== ABOUT MODAL ====================
+function initAboutModal() {
+  const modal = $('about-modal');
+  $('btn-about').addEventListener('click', () => modal.classList.remove('hidden'));
   const close = () => modal.classList.add('hidden');
-  $('btn-close-settings').addEventListener('click', close);
+  $('btn-close-about').addEventListener('click', close);
   $('modal-backdrop').addEventListener('click', close);
-
-  $('btn-save-key').addEventListener('click', () => {
-    const val = $('gemini-key-input').value.trim();
-    localStorage.setItem('phyrexian_gemini_key', val);
-    showToast('Gemini Vision API Key guardada localmente');
-    close();
-  });
-  $('btn-clear-key').addEventListener('click', () => {
-    localStorage.removeItem('phyrexian_gemini_key');
-    $('gemini-key-input').value = '';
-    showToast('API Key eliminada');
-  });
 }
 
 // ==================== BOOT ====================
 async function boot() {
   initTabs();
-  initSettings();
+  initAboutModal();
   await engine.load();
+  checkOracleHealth();
 
-  // Translator bindings
   buildGlyphKeyboard($('translator-keyboard'), $('translator-input'), runTranslate);
   $('translator-input').addEventListener('input', runTranslate);
+  $('btn-deep-translate').addEventListener('click', runDeepOracleTranslate);
   $('btn-clear').addEventListener('click', () => {
     $('translator-input').value = '';
     runTranslate();
@@ -594,7 +627,6 @@ async function boot() {
     });
   });
 
-  // Dictionary bindings
   $('dict-search').addEventListener('input', renderDictionary);
   document.querySelectorAll('#dict-filters .chip').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -608,11 +640,9 @@ async function boot() {
   renderDictionary();
   renderAlphabetChart();
 
-  // Initial showcase phrase
   $('translator-input').value = 'All Will Be One';
   runTranslate();
 
-  // Register PWA Service Worker
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register('sw.js').catch(() => {});
   }

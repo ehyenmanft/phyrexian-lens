@@ -1,7 +1,7 @@
 {
-  "name": "phyrexian-lens",
-  "version": "1.0.0",
-  "description": "Bidirectional Phyrexian Language Translator (ES/EN <-> Phyrexian) with Google Lens-style camera scanner, vertical/horizontal WotC script rendering, and Android APK.",
+  "name": "codice-phyrexiano",
+  "version": "1.2.0",
+  "description": "Códice Phyrexiano — Traductor bidireccional ES/EN <-> Phyrexiano (Magic: The Gathering) con identidad vitral gótica, escáner visual Oculus y Android APK.",
   "scripts": {
     "build:lexicon": "node scripts/build-lexicon.js",
     "serve": "npx serve www",

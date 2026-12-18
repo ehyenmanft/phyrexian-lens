@@ -1,11 +1,11 @@
 {
-  "name": "Phyrexian Lens — Traductor Compleat",
-  "short_name": "Phyrexian Lens",
-  "description": "Traductor bidireccional ES/EN ⇄ Phyrexiano (Magic: The Gathering) con escáner de cámara estilo Google Lens.",
+  "name": "Códice Phyrexiano — Traductor Vitral",
+  "short_name": "Códice Φ",
+  "description": "Traductor bidireccional Español / English ⇄ Phyrexiano (Magic: The Gathering) con escáner visual Oculus.",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#08080b",
-  "theme_color": "#e11d48",
+  "background_color": "#070609",
+  "theme_color": "#c89b3c",
   "orientation": "portrait-primary",
   "icons": [
     {

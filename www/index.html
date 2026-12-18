@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#08070a" />
-  <meta name="description" content="Códice Vitral de los Pretores — Traductor bidireccional de idioma Phyrexiano (Magic: The Gathering) con escáner estilo Google Lens." />
-  <title>PHYREXIAN LENS — Códice Vitral Compleat</title>
+  <meta name="description" content="Códice Vitral de los Pretores — Traductor bidireccional de idioma Phyrexiano (Magic: The Gathering) con escáner visual Oculus." />
+  <title>CÓDICE PHYREXIANO — Traductor Vitral</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
   <link rel="stylesheet" href="css/styles.css" />
@@ -17,25 +17,28 @@
       <div class="hero-stained-glass" role="img" aria-label="Vitral gótico renacentista de los cinco Pretores Phyrexianos"></div>
       <div class="hero-vignette"></div>
 
-      <!-- Vertical Engraved Phyrexian Inscriptions on Left & Right Basalt Pillars -->
+      <!-- Vertical Engraved Phyrexian Inscriptions on Basalt Pillars -->
       <div class="pillar-engraving pillar-left" aria-hidden="true">^šχa'θ φyrxkeθəɢð.</div>
       <div class="pillar-engraving pillar-right" aria-hidden="true">^xe pe φyrx 'ii.</div>
 
-      <!-- Top Floating Settings Action -->
+      <!-- Top Cathedral Bar -->
       <div class="hero-top-actions">
-        <span class="cathedral-seal" aria-hidden="true">Φ</span>
-        <button id="btn-settings" class="icon-btn" title="Ajustes / API Key IA" aria-label="Ajustes">⚙</button>
+        <div class="oracle-pill" id="oracle-status-pill" title="Estado del Oráculo en la nube">
+          <span class="oracle-dot" id="oracle-dot"></span>
+          <span id="oracle-status-text">Oráculo</span>
+        </div>
+        <button id="btn-about" class="icon-btn" title="Acerca del Códice" aria-label="Acerca del Códice">Φ</button>
       </div>
 
       <!-- Gilded Renaissance Plaque -->
       <div class="hero-plaque">
         <div class="plaque-phyrexian" aria-hidden="true">^φyrxkeθəɢð ɮɒ'ɣ.</div>
-        <h1>PHYREXIAN <span class="gold-accent">LENS</span></h1>
-        <p class="subtitle">Códice Vitral de los Pretores · ES / EN ⇄ Phyrexiano</p>
+        <h1>CÓDICE <span class="gold-accent">PHYREXIANO</span></h1>
+        <p class="subtitle">Vitral de los Pretores · Español / English ⇄ Φ</p>
       </div>
     </header>
 
-    <!-- Stained-Glass Lancet Navigation Tabs with Phyrexian Engravings -->
+    <!-- Stained-Glass Lancet Navigation Tabs -->
     <nav class="nav-tabs" role="tablist">
       <button class="nav-tab active" data-tab="translate" role="tab">
         <span class="tab-phi">^ɮɒ'ɣ.</span>
@@ -43,11 +46,11 @@
       </button>
       <button class="nav-tab" data-tab="lens" role="tab">
         <span class="tab-phi">^rukm.</span>
-        <span class="tab-label">Lens / Cámara</span>
+        <span class="tab-label">Oculus</span>
       </button>
       <button class="nav-tab" data-tab="dictionary" role="tab">
         <span class="tab-phi">^tekt.</span>
-        <span class="tab-label">Diccionario</span>
+        <span class="tab-label">Léxico</span>
       </button>
       <button class="nav-tab" data-tab="grammar" role="tab">
         <span class="tab-phi">^φyrx.</span>
@@ -71,8 +74,8 @@
         <div class="quick-chips" id="quick-chips">
           <button class="chip" data-phrase="All Will Be One">All Will Be One</button>
           <button class="chip" data-phrase="Gloria a Pirexia">Gloria a Pirexia</button>
-          <button class="chip" data-phrase="Bienvenido a Nueva Pirexia">Bienvenido a Nueva Pirexia</button>
-          <button class="chip" data-phrase="Gran Yawgmoth, Padre de las Máquinas">Padre de las Máquinas</button>
+          <button class="chip" data-phrase="Bienvenido a Nueva Pirexia">Nueva Pirexia</button>
+          <button class="chip" data-phrase="Gran Yawgmoth, Padre de las Máquinas">Yawgmoth</button>
           <button class="chip" data-phrase="Elesh Norn, Madre de las Máquinas">Elesh Norn</button>
         </div>
 
@@ -81,14 +84,15 @@
           <div class="card-header">
             <div class="card-title-group">
               <span class="engraved-mini">^pihš.</span>
-              <span class="card-label" id="input-hint">Escribe en Español o Inglés (o pega texto Phyrexiano)</span>
+              <span class="card-label" id="input-hint">Texto de entrada</span>
             </div>
             <div class="card-tools">
-              <button id="btn-toggle-kb" class="mini-btn" title="Teclado Phyrexiano">⌨ Glifos</button>
-              <button id="btn-clear" class="mini-btn" title="Limpiar">✕</button>
+              <button id="btn-deep-translate" class="action-btn gold-btn" title="Traducción contextual profunda con el Oráculo">✦ Oráculo</button>
+              <button id="btn-toggle-kb" class="action-btn" title="Teclado de glifos Phyrexianos">⌨ Glifos</button>
+              <button id="btn-clear" class="action-btn icon-only" title="Limpiar">✕</button>
             </div>
           </div>
-          <textarea id="translator-input" rows="3" placeholder="Ej: Todos seremos uno / Great Yawgmoth, Father of Machines / xe pe φyrx 'ii"></textarea>
+          <textarea id="translator-input" rows="3" placeholder="Escribe en Español, Inglés o pega glifos Phyrexianos..."></textarea>
 
           <!-- Collapsible Phyrexian Glyph Keyboard -->
           <div id="translator-keyboard" class="glyph-keyboard hidden"></div>
@@ -102,10 +106,10 @@
               <span class="card-label">Inscripción Phyrexiana</span>
             </div>
             <div class="card-tools">
-              <button id="btn-orientation" class="mini-btn active" title="Cambiar orientación Vertical / Horizontal">↕ Vertical</button>
-              <button id="btn-speak" class="mini-btn" title="Escuchar fonética metálica">🔊 Escuchar</button>
-              <button id="btn-copy-phi" class="mini-btn" title="Copiar texto">📋 Copiar</button>
-              <button id="btn-export-png" class="mini-btn" title="Descargar cuadro vitral PNG">🖼 Vitral PNG</button>
+              <button id="btn-orientation" class="action-btn active" title="Alternar Vertical / Horizontal">↕ Vertical</button>
+              <button id="btn-speak" class="action-btn" title="Escuchar fonética metálica">🔊 Voz</button>
+              <button id="btn-copy-phi" class="action-btn" title="Copiar inscripción">📋 Copiar</button>
+              <button id="btn-export-png" class="action-btn gold-btn" title="Guardar cuadro vitral PNG">🖼 Vitral</button>
             </div>
           </div>
 
@@ -118,7 +122,7 @@
           <!-- Dual Translation / Transliteration Readout -->
           <div class="readout-grid">
             <div class="readout-box">
-              <span class="meta-label">Ortografía Oficial WotC</span>
+              <span class="meta-label">Ortografía Oficial</span>
               <div id="out-orthography" class="mono-text">xe pe φyrx 'ii</div>
             </div>
             <div class="readout-box">
@@ -143,7 +147,7 @@
         </div>
       </section>
 
-      <!-- ==================== TAB 2: LENS / CAMERA ==================== -->
+      <!-- ==================== TAB 2: OCULUS / CAMERA ==================== -->
       <section id="tab-lens" class="tab-panel">
         <div class="lens-shell">
           <div class="lens-viewport" id="lens-viewport">
@@ -151,11 +155,17 @@
             <canvas id="lens-canvas" class="hidden"></canvas>
             <canvas id="lens-overlay"></canvas>
 
+            <!-- Ornamental Viewfinder Corners -->
+            <div class="vf-corner vf-tl" aria-hidden="true"></div>
+            <div class="vf-corner vf-tr" aria-hidden="true"></div>
+            <div class="vf-corner vf-bl" aria-hidden="true"></div>
+            <div class="vf-corner vf-br" aria-hidden="true"></div>
+
             <div id="lens-placeholder" class="lens-placeholder">
               <div class="lens-reticle-icon">Φ</div>
               <div class="plaque-phyrexian small-phi">^χtena rukm.</div>
               <h3>Oculus Phyrexiano</h3>
-              <p>Apunta tu cámara a una carta MTG, vitral, tatuaje o inscripción Phyrexiana, o sube una imagen escaneada para traducirla.</p>
+              <p>Apunta la cámara a una carta MTG, vitral, tatuaje o texto en Phyrexiano, o sube una imagen para decodificarla al instante.</p>
               <div class="lens-start-actions">
                 <button id="btn-start-cam" class="primary-btn">📷 Abrir Cámara</button>
                 <label class="secondary-btn file-label">
@@ -171,33 +181,33 @@
             <div id="lens-ar-card" class="lens-ar-card hidden">
               <div class="ar-header">
                 <span id="ar-badge" class="ar-badge">OCULUS AR</span>
-                <button id="btn-close-ar" class="mini-btn">✕</button>
+                <button id="btn-close-ar" class="action-btn icon-only">✕</button>
               </div>
               <div id="ar-script" class="phyrexian-script ar-script"></div>
               <div id="ar-es" class="ar-es"></div>
               <div id="ar-en" class="ar-en"></div>
               <div id="ar-notes" class="ar-notes"></div>
               <div class="ar-actions">
-                <button id="btn-ar-send" class="mini-btn active">Abrir en Traductor →</button>
-                <button id="btn-ar-speak" class="mini-btn">🔊 Escuchar</button>
+                <button id="btn-ar-send" class="action-btn gold-btn">Abrir en Traductor →</button>
+                <button id="btn-ar-speak" class="action-btn">🔊 Voz</button>
               </div>
             </div>
           </div>
 
-          <!-- Lens Controls Bar -->
+          <!-- Oculus Controls Bar -->
           <div class="lens-controls">
-            <button id="btn-lens-cam" class="ctrl-btn" title="Iniciar/Reiniciar cámara">📷 Cámara</button>
-            <button id="btn-lens-switch" class="ctrl-btn" title="Cambiar cámara frontal/trasera">↻ Girar</button>
-            <button id="btn-lens-scan" class="scan-shutter-btn" title="Capturar y Traducir">
-              <span>ESCANEAR</span>
+            <button id="btn-lens-cam" class="ctrl-btn" title="Iniciar cámara">📷 Cámara</button>
+            <button id="btn-lens-switch" class="ctrl-btn" title="Cambiar cámara">↻ Girar</button>
+            <button id="btn-lens-scan" class="scan-shutter-btn" title="Escanear y traducir">
+              <span>✦ ESCANEAR</span>
             </button>
-            <button id="btn-lens-contrast" class="ctrl-btn" title="Filtro Alto Contraste para glifos">◐ Filtro</button>
-            <label class="ctrl-btn file-label" title="Subir imagen escaneada">
+            <button id="btn-lens-contrast" class="ctrl-btn" title="Filtro Alto Contraste">◐ Filtro</button>
+            <label class="ctrl-btn file-label" title="Subir imagen">
               🖼 Galería
               <input type="file" id="lens-file-input-2" accept="image/*" hidden />
             </label>
           </div>
-          <div id="lens-status" class="lens-status">Listo para escanear con cámara o imagen.</div>
+          <div id="lens-status" class="lens-status">Oculus listo — apunta a una carta o sube una imagen.</div>
         </div>
 
         <!-- Offline Visual Assist -->
@@ -205,26 +215,26 @@
           <div class="card-header">
             <div class="card-title-group">
               <span class="engraved-mini">^brøtjt.</span>
-              <span class="card-label">Asistente Visual Offline</span>
+              <span class="card-label">Asistente Visual Local</span>
             </div>
-            <div class="assist-tabs">
-              <button class="mini-btn active" data-assist="glyphs">⌨ Transcribir Glifos</button>
-              <button class="mini-btn" data-assist="cards">🃏 Cartas MTG (46)</button>
+            <div class="card-tools">
+              <button class="action-btn active" data-assist="glyphs">⌨ Glifos</button>
+              <button class="action-btn" data-assist="cards">🃏 Cartas (46)</button>
             </div>
           </div>
 
           <div id="assist-glyphs-panel">
-            <p class="helper-text">Toca los glifos que ves en la imagen escaneada para decodificarlos al instante:</p>
+            <p class="helper-text">Toca los glifos que ves en la imagen para transcribirlos manualmente:</p>
             <div class="lens-transcribe-bar">
-              <input type="text" id="lens-glyph-input" placeholder="Los glifos seleccionados aparecerán aquí..." />
+              <input type="text" id="lens-glyph-input" class="search-input" placeholder="Glifos seleccionados..." />
               <button id="btn-lens-decode" class="primary-btn small-btn">Traducir</button>
-              <button id="btn-lens-clear" class="mini-btn">✕</button>
+              <button id="btn-lens-clear" class="action-btn icon-only">✕</button>
             </div>
             <div id="lens-keyboard" class="glyph-keyboard"></div>
           </div>
 
           <div id="assist-cards-panel" class="hidden">
-            <input type="text" id="card-search-input" class="search-input" placeholder="Buscar carta Phyrexiana (Ej: Elesh Norn, Sheoldred, Ajani, Urabrask, Scriptures)..." />
+            <input type="text" id="card-search-input" class="search-input" placeholder="Buscar carta MTG (Elesh Norn, Sheoldred, Ajani, Urabrask...)" />
             <div id="card-corpus-list" class="card-corpus-list"></div>
           </div>
         </div>
@@ -232,10 +242,17 @@
 
       <!-- ==================== TAB 3: DICTIONARY ==================== -->
       <section id="tab-dictionary" class="tab-panel">
-        <div class="dict-toolbar">
-          <input type="search" id="dict-search" class="search-input" placeholder="Buscar en Español, Inglés, Phyrexiano o IPA..." />
+        <div class="card dict-toolbar-card">
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="engraved-mini">^tekt.</span>
+              <span class="card-label">Léxico Oficial (365+ Entradas)</span>
+            </div>
+            <span id="dict-count" class="note-badge"></span>
+          </div>
+          <input type="search" id="dict-search" class="search-input" placeholder="Buscar palabra (ES, EN, Φ, IPA)..." />
           <div class="filter-row" id="dict-filters">
-            <button class="chip active" data-cat="all">Todos (365)</button>
+            <button class="chip active" data-cat="all">Todos</button>
             <button class="chip" data-cat="noun">Sustantivos</button>
             <button class="chip" data-cat="verb">Verbos</button>
             <button class="chip" data-cat="adjective">Adjetivos</button>
@@ -243,16 +260,19 @@
             <button class="chip" data-cat="phrase">Frases</button>
           </div>
         </div>
-        <div id="dict-count" class="muted-bar"></div>
         <div id="dict-grid" class="dict-grid"></div>
       </section>
 
       <!-- ==================== TAB 4: GRAMMAR & ALPHABET ==================== -->
       <section id="tab-grammar" class="tab-panel">
         <div class="card grammar-card">
-          <div class="plaque-phyrexian small-phi">^sə'mx φyrx ɮɒ'ɣ.</div>
-          <h2>Códice Gramatical Phyrexiano</h2>
-          <p>Diseñado por lingüistas para <em>Magic: The Gathering</em>, el Phyrexiano se graba tradicionalmente de forma <strong>vertical (de arriba hacia abajo)</strong> a lo largo de una espina central continua (<code>stemline</code>) que abre con <code>^</code> y cierra con <code>.</code>.</p>
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="engraved-mini">^sə'mx.</span>
+              <span class="card-label">Códice Gramatical Phyrexiano</span>
+            </div>
+          </div>
+          <p>Diseñado por lingüistas para <em>Magic: The Gathering</em>, el Phyrexiano se graba tradicionalmente de forma <strong>vertical (de arriba hacia abajo)</strong> a lo largo de una espina central continua (<code>stemline</code>) que abre con <code>^</code> y cierra con <code>.</code></p>
           <div class="grammar-rules-grid">
             <div class="rule-box">
               <h4>I. Espina &amp; Separadores</h4>
@@ -260,11 +280,11 @@
             </div>
             <div class="rule-box">
               <h4>II. Plural por Alargamiento</h4>
-              <p>Los sustantivos se pluralizan duplicando su vocal principal: <strong>φe'x</strong> (criatura) → <strong>φee'x</strong> (criaturas), <strong>jɒ'g</strong> (máquina) → <strong>jɒɒ'g</strong> (máquinas).</p>
+              <p>Los sustantivos se pluralizan duplicando su vocal principal: <strong>φe'x</strong> (criatura) → <strong>φee'x</strong> (criaturas), <strong>jɒ'g</strong> → <strong>jɒɒ'g</strong>.</p>
             </div>
             <div class="rule-box">
               <h4>III. Sin Pronombres Personales</h4>
-              <p>Los Phyrexianos rechazan el individualismo ("yo/tú") y usan sustantivos colectivos (<code>porg</code>, <code>φyrx</code>) e infijos relacionales en los verbos.</p>
+              <p>Los Phyrexianos rechazan el individualismo y usan sustantivos colectivos (<code>porg</code>, <code>φyrx</code>) e infijos relacionales en los verbos.</p>
             </div>
             <div class="rule-box">
               <h4>IV. Partículas de Modo</h4>
@@ -274,8 +294,12 @@
         </div>
 
         <div class="card grammar-card">
-          <div class="plaque-phyrexian small-phi">^φyrx ťewn.</div>
-          <h3>Relicario Interactivo de Glifos (Ortografía Oficial WotC)</h3>
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="engraved-mini">^φyrx ťewn.</span>
+              <span class="card-label">Relicario Interactivo de Glifos</span>
+            </div>
+          </div>
           <p class="helper-text">Toca cualquier glifo grabado para escuchar su fonema metálico y copiarlo.</p>
           <div id="alphabet-grid" class="alphabet-grid"></div>
         </div>
@@ -288,29 +312,27 @@
       <div class="footer-caption">ALL WILL BE ONE · BASÍLICA JUSTA DE NUEVA PIREXIA</div>
     </footer>
 
-    <!-- Settings Modal -->
-    <div id="settings-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <!-- About Codex Modal -->
+    <div id="about-modal" class="modal hidden" role="dialog" aria-modal="true">
       <div class="modal-backdrop" id="modal-backdrop"></div>
       <div class="modal-content card">
         <div class="card-header">
-          <h3>⚙ Ajustes del Códice</h3>
-          <button id="btn-close-settings" class="mini-btn">✕</button>
-        </div>
-        <div class="setting-group">
-          <label for="gemini-key-input"><strong>Gemini Vision API Key (Opcional — Escaneo IA)</strong></label>
-          <p class="helper-text">Guarda tu clave gratuita de Google AI Studio localmente en este dispositivo para que la cámara reconozca cartas y glifos automáticamente estilo Google Lens.</p>
-          <input type="password" id="gemini-key-input" class="search-input" placeholder="AIzaSy..." />
-          <div class="setting-actions">
-            <button id="btn-save-key" class="primary-btn small-btn">Guardar Clave</button>
-            <button id="btn-clear-key" class="mini-btn">Borrar Clave</button>
+          <div class="card-title-group">
+            <span class="engraved-mini">^φyrx.</span>
+            <span class="card-label">Acerca del Códice Phyrexiano</span>
           </div>
+          <button id="btn-close-about" class="action-btn icon-only">✕</button>
         </div>
         <div class="setting-group">
-          <label><strong>Créditos &amp; Licencias Open Source</strong></label>
+          <p class="helper-text">
+            <strong>Códice Phyrexiano</strong> combina un diccionario local instantáneo de más de <strong>365 palabras oficiales</strong> y <strong>46 cartas de Magic: The Gathering</strong> con un <strong>Oráculo neuronal en servidor dedicado</strong> para traducción contextual profunda y escaneo visual directo desde la cámara.
+          </p>
+        </div>
+        <div class="setting-group">
           <p class="helper-text">
             • Fuente <strong>Phi Normal 3.1</strong> (SIL OFL 1.1) — Phie / NilsEnevoldsen.<br />
-            • Corpus y léxico base: <strong>PhyrexianDictionary</strong> (GPL-3.0) y comunidad <code>r/PhyrexianLanguage</code>.<br />
-            • Magic: The Gathering y Phyrexia son marcas de Wizards of the Coast. Proyecto fan sin fines de lucro.
+            • Léxico base: <strong>PhyrexianDictionary</strong> (GPL-3.0) y comunidad <code>r/PhyrexianLanguage</code>.<br />
+            • Magic: The Gathering y Phyrexia son marcas de Wizards of the Coast. Proyecto fan open-source sin fines de lucro.
           </p>
         </div>
       </div>

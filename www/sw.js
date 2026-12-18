@@ -1,4 +1,4 @@
-const CACHE_NAME = 'phyrexian-lens-v2-cathedral';
+const CACHE_NAME = 'codice-phyrexiano-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -29,7 +29,7 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
-  if (e.request.url.includes('generativelanguage.googleapis.com')) return;
+  if (e.request.url.includes('sslip.io')) return;
   e.respondWith(
     caches.match(e.request).then(cached => cached || fetch(e.request))
   );

@@ -1,5 +1,5 @@
 /**
- * Phyrexian Metallic Phoneme Audio Synthesizer (Web Audio API)
+ * Phyrexian Metallic Phoneme Audio Synthesizer (Web Audio Engine)
  * Generates eerie, mechanical Phyrexian sounds matching WotC's phonological design:
  * - Sliced consonants (blade-on-sharpener metallic hiss)
  * - Clanked plosives (sharp metallic transient)
