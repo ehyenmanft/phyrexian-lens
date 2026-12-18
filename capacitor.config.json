@@ -1,0 +1,12 @@
+{
+  "appId": "com.phyrexian.lens",
+  "appName": "Phyrexian Lens",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

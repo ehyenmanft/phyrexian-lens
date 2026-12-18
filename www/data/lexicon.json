@@ -1,0 +1,7139 @@
+{
+  "version": "1.0.0",
+  "count": 365,
+  "entries": [
+    {
+      "phyrexian": "'əǆɒnii'",
+      "ipa": "ʔədʒɒniiʔ",
+      "guide": "'uhdzhawnii'",
+      "plural": null,
+      "en": "Ajani",
+      "es": "Ajani",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "ajani"
+      ]
+    },
+    {
+      "phyrexian": "'avričt",
+      "ipa": "ʔavritʃt",
+      "guide": "'avritsht",
+      "plural": null,
+      "en": "Avaricta",
+      "es": "Avaricta",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "avaricta"
+      ]
+    },
+    {
+      "phyrexian": "'elš",
+      "ipa": "ʔelʃ",
+      "guide": "'elsh",
+      "plural": null,
+      "en": "Elesh",
+      "es": "Elesh",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "elesh"
+      ]
+    },
+    {
+      "phyrexian": "ɢytx",
+      "ipa": "ɢytx",
+      "guide": "Gytx",
+      "plural": null,
+      "en": "Gitaxias",
+      "es": "Gitaxias",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "gitaxias"
+      ]
+    },
+    {
+      "phyrexian": "ǆes",
+      "ipa": "dʒes",
+      "guide": "dzhes",
+      "plural": null,
+      "en": "Jace",
+      "es": "Jace",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "jace"
+      ]
+    },
+    {
+      "phyrexian": "ǆi'n",
+      "ipa": "dʒiʔn",
+      "guide": "dzhi'n",
+      "plural": null,
+      "en": "Jin",
+      "es": "Jin",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "jin"
+      ]
+    },
+    {
+      "phyrexian": "ǩərrk",
+      "ipa": "k'ərrk",
+      "guide": "k'uhrrk",
+      "plural": null,
+      "en": "K'rrik",
+      "es": "K'rrik",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "k'rrik"
+      ]
+    },
+    {
+      "phyrexian": "lyku'",
+      "ipa": "lykuʔ",
+      "guide": "lyku'",
+      "plural": null,
+      "en": "Lukka",
+      "es": "Lukka",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "lukka"
+      ]
+    },
+    {
+      "phyrexian": "nhirii'",
+      "ipa": "nhiriiʔ",
+      "guide": "nhirii'",
+      "plural": null,
+      "en": "Nahiri",
+      "es": "Nahiri",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "nahiri"
+      ]
+    },
+    {
+      "phyrexian": "nisə'",
+      "ipa": "nisəʔ",
+      "guide": "nisuh'",
+      "plural": null,
+      "en": "Nissa",
+      "es": "Nissa",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "nissa"
+      ]
+    },
+    {
+      "phyrexian": "norn",
+      "ipa": "norn",
+      "guide": "norn",
+      "plural": null,
+      "en": "Norn",
+      "es": "Norn",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "norn"
+      ]
+    },
+    {
+      "phyrexian": "φyrxkeθəɢð",
+      "ipa": "ɸyrxkeθəɢð",
+      "guide": "fyrxkethuhGdh",
+      "plural": null,
+      "en": "Phyrexia (plane)",
+      "es": "Pirexia (plano)",
+      "root": "φyrx,θəɢð",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "phyrexia",
+        "plane",
+        "pirexia",
+        "plano"
+      ]
+    },
+    {
+      "phyrexian": "šøldrd",
+      "ipa": "ʃøldrd",
+      "guide": "sheuldrd",
+      "plural": null,
+      "en": "Sheoldred",
+      "es": "Sheoldred",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "sheoldred"
+      ]
+    },
+    {
+      "phyrexian": "'urbrask",
+      "ipa": "ʔurbrask",
+      "guide": "'urbrask",
+      "plural": null,
+      "en": "Urabrask",
+      "es": "Urabrask",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "urabrask"
+      ]
+    },
+    {
+      "phyrexian": "vornχlx",
+      "ipa": "vornχlx",
+      "guide": "vornkhlx",
+      "plural": null,
+      "en": "Vorinclex",
+      "es": "Vorinclex",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "vorinclex"
+      ]
+    },
+    {
+      "phyrexian": "vraskə'",
+      "ipa": "vraskəʔ",
+      "guide": "vraskuh'",
+      "plural": null,
+      "en": "Vraska",
+      "es": "Vraska",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "vraska"
+      ]
+    },
+    {
+      "phyrexian": "tam'joo'",
+      "ipa": "tamʔjooʔ",
+      "guide": "tam'joo'",
+      "plural": null,
+      "en": "Tamiyo",
+      "es": "Tamiyo",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "tamiyo"
+      ]
+    },
+    {
+      "phyrexian": "jɒ'gmo'θ",
+      "ipa": "jɒʔgmoʔθ",
+      "guide": "jaw'gmo'th",
+      "plural": null,
+      "en": "Yawgmoth",
+      "es": "Yawgmoth",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "yawgmoth"
+      ]
+    },
+    {
+      "phyrexian": "ɣøπi't",
+      "ipa": "ɣøp'iʔt",
+      "guide": "gheup'i't",
+      "plural": null,
+      "en": "Basic",
+      "es": "Básico",
+      "root": "",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "basic",
+        "básico",
+        "basico"
+      ]
+    },
+    {
+      "phyrexian": "ʁajg",
+      "ipa": "ʁajg",
+      "guide": "ghajg",
+      "plural": null,
+      "en": "Legendary",
+      "es": "Legendario",
+      "root": "ʁajg",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "legendary",
+        "legendario"
+      ]
+    },
+    {
+      "phyrexian": "qxuna'k",
+      "ipa": "qxunaʔk",
+      "guide": "qxuna'k",
+      "plural": "qxunaa'k",
+      "en": "Artifact",
+      "es": "Artefacto",
+      "root": "qxuna'k",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "artifact",
+        "artefacto"
+      ]
+    },
+    {
+      "phyrexian": "φe'x",
+      "ipa": "ɸeʔx",
+      "guide": "fe'x",
+      "plural": "φee'x",
+      "en": "Creature",
+      "es": "Criatura",
+      "root": "φe'x",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "creature",
+        "criatura"
+      ]
+    },
+    {
+      "phyrexian": "myθž",
+      "ipa": "myθʒ",
+      "guide": "mythzh",
+      "plural": "myyθž",
+      "en": "Enchantment",
+      "es": "Encantamiento",
+      "root": "myθž",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "enchantment",
+        "encantamiento"
+      ]
+    },
+    {
+      "phyrexian": "ziklʁums",
+      "ipa": "ziklʁums",
+      "guide": "ziklghums",
+      "plural": "ziklʁuums",
+      "en": "Instant",
+      "es": "Instantáneo",
+      "root": "zikl,ʁums",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "instant",
+        "instantáneo",
+        "instantaneo"
+      ]
+    },
+    {
+      "phyrexian": "kašplʁums",
+      "ipa": "kaʃplʁums",
+      "guide": "kashplghums",
+      "plural": "kašplʁuums",
+      "en": "Sorcery",
+      "es": "Conjuro",
+      "root": "kašpl,ʁums",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "sorcery",
+        "conjuro"
+      ]
+    },
+    {
+      "phyrexian": "θəɢð",
+      "ipa": "θəɢð",
+      "guide": "thuhGdh",
+      "plural": "θəəɢð",
+      "en": "Land",
+      "es": "Tierra",
+      "root": "θəɢð",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "land",
+        "tierra"
+      ]
+    },
+    {
+      "phyrexian": "nmhupment",
+      "ipa": "nmhupment",
+      "guide": "nmhupment",
+      "plural": "nmhupment",
+      "en": "Planeswalker",
+      "es": "Caminante de planos",
+      "root": "ment",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "planeswalker",
+        "caminante de planos"
+      ]
+    },
+    {
+      "phyrexian": "'ičql",
+      "ipa": "ʔitʃql",
+      "guide": "'itshql",
+      "plural": "'iičql",
+      "en": "Plains",
+      "es": "Llanura",
+      "root": "'ičql",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "plains",
+        "llanura"
+      ]
+    },
+    {
+      "phyrexian": "kẅθəɢð",
+      "ipa": "kɯθəɢð",
+      "guide": "koothuhGdh",
+      "plural": "kẅθəəɢð",
+      "en": "Island",
+      "es": "Isla",
+      "root": "θəɢð",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "island",
+        "isla"
+      ]
+    },
+    {
+      "phyrexian": "qaškm",
+      "ipa": "qaʃkm",
+      "guide": "qashkm",
+      "plural": "qaaškm",
+      "en": "Swamp",
+      "es": "Pantano",
+      "root": "qaškm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "swamp",
+        "pantano"
+      ]
+    },
+    {
+      "phyrexian": "ktakx",
+      "ipa": "ktakx",
+      "guide": "ktakx",
+      "plural": "ktaakx",
+      "en": "Mountain",
+      "es": "Montaña",
+      "root": "ktakx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "mountain",
+        "montaña",
+        "montana"
+      ]
+    },
+    {
+      "phyrexian": "'oɢθəsð",
+      "ipa": "ʔoɢθəsð",
+      "guide": "'oGthuhsdh",
+      "plural": "'oɢθəəsð",
+      "en": "Forest",
+      "es": "Bosque",
+      "root": "'oɢθəsð",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "forest",
+        "bosque"
+      ]
+    },
+    {
+      "phyrexian": "pnpe'k",
+      "ipa": "pnpeʔk",
+      "guide": "pnpe'k",
+      "plural": "pnpee'k",
+      "en": "Beast",
+      "es": "Bestia",
+      "root": "pe'k",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "beast",
+        "bestia"
+      ]
+    },
+    {
+      "phyrexian": "dlabzǆfyll",
+      "ipa": "dlabzdʒfyll",
+      "guide": "dlabzdzhfyll",
+      "plural": "dlabzǆfyyll",
+      "en": "Blinkmoth",
+      "es": "Polilla parpadeante",
+      "root": "dlabz,ǆfyll",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "blinkmoth",
+        "polilla parpadeante"
+      ]
+    },
+    {
+      "phyrexian": "jalf",
+      "ipa": "jalf",
+      "guide": "jalf",
+      "plural": "jaalf",
+      "en": "Elf",
+      "es": "Elfo",
+      "root": "jalf",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "elf",
+        "elfo"
+      ]
+    },
+    {
+      "phyrexian": "qipmt",
+      "ipa": "qipmt",
+      "guide": "qipmt",
+      "plural": "qiipmt",
+      "en": "Equipment",
+      "es": "Equipo",
+      "root": "qipmt",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "equipment",
+        "equipo"
+      ]
+    },
+    {
+      "phyrexian": "šχʁɒčx",
+      "ipa": "ʃχʁɒtʃx",
+      "guide": "shkhghawtshx",
+      "plural": "šχʁɒɒčx",
+      "en": "Horror",
+      "es": "Horror",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "solid",
+      "aliases": [
+        "horror"
+      ]
+    },
+    {
+      "phyrexian": "'ønəķ",
+      "ipa": "ʔønəkʰ",
+      "guide": "'eunuhkh",
+      "plural": "'øønəķ",
+      "en": "Human",
+      "es": "Humano",
+      "root": "'ønəķ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "human",
+        "humano"
+      ]
+    },
+    {
+      "phyrexian": "'əqoq'",
+      "ipa": "ʔəqoqʔ",
+      "guide": "'uhqoq'",
+      "plural": "'əqooq'",
+      "en": "Minion",
+      "es": "Esbirro",
+      "root": "qoq'",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "minion",
+        "esbirro"
+      ]
+    },
+    {
+      "phyrexian": "φyrx",
+      "ipa": "ɸyrx",
+      "guide": "fyrx",
+      "plural": "φyyrx",
+      "en": "Phyrexian",
+      "es": "Pirexiano",
+      "root": "φyrx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "phyrexian",
+        "pirexiano",
+        "phyrexia",
+        "pirexia"
+      ]
+    },
+    {
+      "phyrexian": "pxajtr",
+      "ipa": "pxajtr",
+      "guide": "pxajtr",
+      "plural": "pxaajtr",
+      "en": "Praetor",
+      "es": "Pretor",
+      "root": "pxajtr",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "praetor",
+        "pretor"
+      ]
+    },
+    {
+      "phyrexian": "θutlzətč",
+      "ipa": "θutlzəttʃ",
+      "guide": "thutlzuhttsh",
+      "plural": "θutlzəətč",
+      "en": "Rogue",
+      "es": "Pícaro",
+      "root": "θutl,zətč",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "likely",
+      "aliases": [
+        "rogue",
+        "pícaro",
+        "picaro"
+      ]
+    },
+    {
+      "phyrexian": "ǧliŋš",
+      "ipa": "g'liŋʃ",
+      "guide": "g'lingsh",
+      "plural": "ǧliiŋš",
+      "en": "Treasure",
+      "es": "Tesoro",
+      "root": "ǧliŋš",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "treasure",
+        "tesoro"
+      ]
+    },
+    {
+      "phyrexian": "naķmtǆyφt",
+      "ipa": "nakʰmtdʒyɸt",
+      "guide": "nakhmtdzhyft",
+      "plural": "naķmtǆyyφt",
+      "en": "Warrior",
+      "es": "Guerrero",
+      "root": "naķm,tǆyφt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "warrior",
+        "guerrero"
+      ]
+    },
+    {
+      "phyrexian": "plinexs",
+      "ipa": "plinexs",
+      "guide": "plinexs",
+      "plural": null,
+      "en": "Compleated",
+      "es": "Perfeccionado / Compleat",
+      "root": "plinexs",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "compleated",
+        "perfeccionado",
+        "compleat"
+      ]
+    },
+    {
+      "phyrexian": "ɣwiθuqx'əkš",
+      "ipa": "ɣwiθuqxʔəkʃ",
+      "guide": "ghwithuqx'uhksh",
+      "plural": null,
+      "en": "Deathtouch",
+      "es": "Toque mortal",
+      "root": "θuqx,'əkš",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "deathtouch",
+        "toque mortal"
+      ]
+    },
+    {
+      "phyrexian": "qiplt",
+      "ipa": "qiplt",
+      "guide": "qiplt",
+      "plural": null,
+      "en": "Equip",
+      "es": "Equipar",
+      "root": "qiplt",
+      "composition": "",
+      "class": "verb",
+      "native": false,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "equip",
+        "equipar"
+      ]
+    },
+    {
+      "phyrexian": "ɣwiziklʁums",
+      "ipa": "ɣwiziklʁums",
+      "guide": "ghwiziklghums",
+      "plural": null,
+      "en": "Flash",
+      "es": "Destello",
+      "root": "zikl,ʁums",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "flash",
+        "destello"
+      ]
+    },
+    {
+      "phyrexian": "ɣwitøšq",
+      "ipa": "ɣwitøʃq",
+      "guide": "ghwiteushq",
+      "plural": null,
+      "en": "Flying",
+      "es": "Vuela",
+      "root": "tøšq",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "flying",
+        "vuela"
+      ]
+    },
+    {
+      "phyrexian": "ɣwiziklvuwk",
+      "ipa": "ɣwiziklvuwk",
+      "guide": "ghwiziklvuwk",
+      "plural": null,
+      "en": "Haste",
+      "es": "Prisa",
+      "root": "zikl,vuwk",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "haste",
+        "prisa"
+      ]
+    },
+    {
+      "phyrexian": "ɣwiɮəɣð",
+      "ipa": "ɣwiɮəɣð",
+      "guide": "ghwidluhghdh",
+      "plural": null,
+      "en": "Infect",
+      "es": "Infectar",
+      "root": "ɮəɣð",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "infect",
+        "infectar"
+      ]
+    },
+    {
+      "phyrexian": "ɣwinsa'qraφoj",
+      "ipa": "ɣwinsaʔqraɸoj",
+      "guide": "ghwinsa'qrafoj",
+      "plural": null,
+      "en": "Lifelink",
+      "es": "Vínculo vital",
+      "root": "nsa'q,raφj",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "lifelink",
+        "vínculo vital",
+        "vinculo vital"
+      ]
+    },
+    {
+      "phyrexian": "jektlexøq",
+      "ipa": "jektlexøq",
+      "guide": "jektlexeuq",
+      "plural": null,
+      "en": "Proliferate",
+      "es": "Proliferar",
+      "root": "jekt,lexq",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "likely",
+      "aliases": [
+        "proliferate",
+        "proliferar"
+      ]
+    },
+    {
+      "phyrexian": "ɣwiqaškmjment",
+      "ipa": "ɣwiqaʃkmjment",
+      "guide": "ghwiqashkmjment",
+      "plural": null,
+      "en": "Swampwalk",
+      "es": "Cruza pantanos",
+      "root": "qaškm,ment",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "swampwalk",
+        "cruza pantanos"
+      ]
+    },
+    {
+      "phyrexian": "ɣwikfɒǧpan'g",
+      "ipa": "ɣwikfɒg'panʔg",
+      "guide": "ghwikfawg'pan'g",
+      "plural": null,
+      "en": "Trample",
+      "es": "Arrolla",
+      "root": "pan'g",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "trample",
+        "arrolla"
+      ]
+    },
+    {
+      "phyrexian": "ɬaʁq",
+      "ipa": "ɬaʁq",
+      "guide": "hlaghq",
+      "plural": null,
+      "en": "Toxic",
+      "es": "Tóxico",
+      "root": "ɬaʁq",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "toxic",
+        "tóxico",
+        "toxico"
+      ]
+    },
+    {
+      "phyrexian": "ɣwipnrukm",
+      "ipa": "ɣwipnrukm",
+      "guide": "ghwipnrukm",
+      "plural": null,
+      "en": "Vigilance",
+      "es": "Vigilancia",
+      "root": "rukm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "vigilance",
+        "vigilancia"
+      ]
+    },
+    {
+      "phyrexian": "twøǩxθəxt",
+      "ipa": "twøk'xθəxt",
+      "guide": "tweuk'xthuhxt",
+      "plural": "twøǩxθəəxt",
+      "en": "Battlefield",
+      "es": "Campo de batalla",
+      "root": "twøǩx,θəxt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "battlefield",
+        "campo de batalla"
+      ]
+    },
+    {
+      "phyrexian": "čxət'θəxt",
+      "ipa": "tʃxətʔθəxt",
+      "guide": "tshxuht'thuhxt",
+      "plural": "čxət'θəəxt",
+      "en": "Exile (zone)",
+      "es": "Exilio (zona)",
+      "root": "čxət',θəxt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "exile",
+        "zone",
+        "exilio",
+        "zona"
+      ]
+    },
+    {
+      "phyrexian": "θuqxiwwθəxt",
+      "ipa": "θuqxiwwθəxt",
+      "guide": "thuqxiwwthuhxt",
+      "plural": "θuqxiwwθəəxt",
+      "en": "Graveyard",
+      "es": "Cementerio",
+      "root": "θuqx,θəxt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "graveyard",
+        "cementerio"
+      ]
+    },
+    {
+      "phyrexian": "naql",
+      "ipa": "naql",
+      "guide": "naql",
+      "plural": "naaql",
+      "en": "Hand",
+      "es": "Mano",
+      "root": "naql",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "hand",
+        "mano"
+      ]
+    },
+    {
+      "phyrexian": "tektθəxt",
+      "ipa": "tektθəxt",
+      "guide": "tektthuhxt",
+      "plural": "tektθəəxt",
+      "en": "Library",
+      "es": "Biblioteca",
+      "root": "tekt,θəxt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "library",
+        "biblioteca"
+      ]
+    },
+    {
+      "phyrexian": "θəxt",
+      "ipa": "θəxt",
+      "guide": "thuhxt",
+      "plural": "θəəxt",
+      "en": "Zone",
+      "es": "Zona",
+      "root": "θəxt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "zone",
+        "zona"
+      ]
+    },
+    {
+      "phyrexian": "dlabzqpenč",
+      "ipa": "dlabzqpøntʃ",
+      "guide": "dlabzqpeuntsh",
+      "plural": "dlabzqpeenč",
+      "en": "Upkeep",
+      "es": "Mantenimiento",
+      "root": "dlabz,qpenč",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "upkeep",
+        "mantenimiento"
+      ]
+    },
+    {
+      "phyrexian": "twøǩx",
+      "ipa": "twøk'x",
+      "guide": "tweuk'x",
+      "plural": "twøøǩx",
+      "en": "Combat",
+      "es": "Combate",
+      "root": "twøǩx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "combat",
+        "combate"
+      ]
+    },
+    {
+      "phyrexian": "πlnaķmqpenč",
+      "ipa": "p'lnakʰmqkentʃ",
+      "guide": "p'lnakhmqkentsh",
+      "plural": "πlnaķmqpeenč",
+      "en": "End step",
+      "es": "Paso final",
+      "root": "naķm,qpenč",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "end step",
+        "paso final"
+      ]
+    },
+    {
+      "phyrexian": "qpenč",
+      "ipa": "qpentʃ",
+      "guide": "qpentsh",
+      "plural": "qpeenč",
+      "en": "Step",
+      "es": "Paso",
+      "root": "qpenč",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "step",
+        "paso"
+      ]
+    },
+    {
+      "phyrexian": "ronɣ",
+      "ipa": "ronɣ",
+      "guide": "rongh",
+      "plural": "roonɣ",
+      "en": "Turn",
+      "es": "Turno",
+      "root": "ronɣ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "turn",
+        "turno"
+      ]
+    },
+    {
+      "phyrexian": "faxt",
+      "ipa": "faxt",
+      "guide": "faxt",
+      "plural": null,
+      "en": "Black",
+      "es": "Negro",
+      "root": "faxt",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "black",
+        "negro"
+      ]
+    },
+    {
+      "phyrexian": "ɮiww",
+      "ipa": "ɮiww",
+      "guide": "dliww",
+      "plural": null,
+      "en": "Green",
+      "es": "Verde",
+      "root": "ɮiww",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "green",
+        "verde"
+      ]
+    },
+    {
+      "phyrexian": "ɣwi't",
+      "ipa": "ɣwiʔt",
+      "guide": "ghwi't",
+      "plural": "ɣwii't",
+      "en": "Ability",
+      "es": "Habilidad",
+      "root": "ɣwi't",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "ability",
+        "habilidad"
+      ]
+    },
+    {
+      "phyrexian": "gʁičtx",
+      "ipa": "gʁitʃtx",
+      "guide": "gghitshtx",
+      "plural": null,
+      "en": "Attack",
+      "es": "Atacar",
+      "root": "gʁičtx",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "attack",
+        "atacar"
+      ]
+    },
+    {
+      "phyrexian": "kfɒ'ǧ'",
+      "ipa": "kfɒʔg'ʔ",
+      "guide": "kfaw'g''",
+      "plural": null,
+      "en": "Block (action)",
+      "es": "Bloquear",
+      "root": "kfɒ'ǧ'",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "block",
+        "action",
+        "bloquear"
+      ]
+    },
+    {
+      "phyrexian": "ɢwinš",
+      "ipa": "ɢwinʃ",
+      "guide": "Gwinsh",
+      "plural": "ɢwiinš",
+      "en": "Card",
+      "es": "Carta",
+      "root": "ɢwinš",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "card",
+        "carta"
+      ]
+    },
+    {
+      "phyrexian": "ʁums",
+      "ipa": "ʁums",
+      "guide": "ghums",
+      "plural": "ʁuums",
+      "en": "Spell",
+      "es": "Hechizo",
+      "root": "ʁums",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "spell",
+        "hechizo"
+      ]
+    },
+    {
+      "phyrexian": "sopšikt",
+      "ipa": "sopʃikt",
+      "guide": "sopshikt",
+      "plural": "sopšiikt",
+      "en": "Color",
+      "es": "Color",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "solid",
+      "aliases": [
+        "color"
+      ]
+    },
+    {
+      "phyrexian": "qxuπl",
+      "ipa": "qxup'l",
+      "guide": "qxup'l",
+      "plural": null,
+      "en": "Control",
+      "es": "Controlar",
+      "root": "qxuπl",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "control",
+        "controlar"
+      ]
+    },
+    {
+      "phyrexian": "tluxt",
+      "ipa": "tluxt",
+      "guide": "tluxt",
+      "plural": "tluuxt",
+      "en": "Copy",
+      "es": "Copiar",
+      "root": "tluxt",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "copy",
+        "copiar"
+      ]
+    },
+    {
+      "phyrexian": "χanj",
+      "ipa": "χanj",
+      "guide": "khanj",
+      "plural": "χaanj",
+      "en": "Cost",
+      "es": "Coste",
+      "root": "χanj",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "cost",
+        "coste"
+      ]
+    },
+    {
+      "phyrexian": "šuqn",
+      "ipa": "ʃuqn",
+      "guide": "shuqn",
+      "plural": null,
+      "en": "Counter (action)",
+      "es": "Contrarrestar",
+      "root": "šuqn",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "counter",
+        "action",
+        "contrarrestar"
+      ]
+    },
+    {
+      "phyrexian": "juχẅķ",
+      "ipa": "juχɯkʰ",
+      "guide": "jukhookh",
+      "plural": "juuχẅķ",
+      "en": "Counter (marker)",
+      "es": "Contador",
+      "root": "juχẅķ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "counter",
+        "marker",
+        "contador"
+      ]
+    },
+    {
+      "phyrexian": "naǩm",
+      "ipa": "nak'm",
+      "guide": "nak'm",
+      "plural": null,
+      "en": "Create",
+      "es": "Crear",
+      "root": "naǩm",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "create",
+        "crear"
+      ]
+    },
+    {
+      "phyrexian": "ðpačk",
+      "ipa": "ðpatʃk",
+      "guide": "dhpatshk",
+      "plural": null,
+      "en": "Damage",
+      "es": "Daño",
+      "root": "ðpačk",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "damage",
+        "daño",
+        "dano"
+      ]
+    },
+    {
+      "phyrexian": "qab'",
+      "ipa": "qabʔ",
+      "guide": "qab'",
+      "plural": null,
+      "en": "Kill",
+      "es": "Matar",
+      "root": "qab'",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "kill",
+        "matar"
+      ]
+    },
+    {
+      "phyrexian": "šteǧʁ",
+      "ipa": "ʃteg'ʁ",
+      "guide": "shteg'gh",
+      "plural": null,
+      "en": "Discard",
+      "es": "Descartar",
+      "root": "šteǧʁ",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "discard",
+        "descartar"
+      ]
+    },
+    {
+      "phyrexian": "mprasw",
+      "ipa": "mprasw",
+      "guide": "mprasw",
+      "plural": null,
+      "en": "Draw",
+      "es": "Robar (carta)",
+      "root": "mprasw",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "draw",
+        "robar",
+        "carta"
+      ]
+    },
+    {
+      "phyrexian": "čkalakm",
+      "ipa": "tʃkalakm",
+      "guide": "tshkalakm",
+      "plural": "čkalaakm",
+      "en": "Emblem",
+      "es": "Emblema",
+      "root": "čkalakm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "emblem",
+        "emblema"
+      ]
+    },
+    {
+      "phyrexian": "čxət'",
+      "ipa": "tʃxətʔ",
+      "guide": "tshxuht'",
+      "plural": null,
+      "en": "Exile/Reject",
+      "es": "Exiliar / Rechazar",
+      "root": "čxət'",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "exile",
+        "reject",
+        "exiliar",
+        "rechazar"
+      ]
+    },
+    {
+      "phyrexian": "φ'kitv",
+      "ipa": "ɸʔkitv",
+      "guide": "f'kitv",
+      "plural": null,
+      "en": "Foil",
+      "es": "Brillante / Foil",
+      "root": "φ'kitv",
+      "composition": "",
+      "class": "adjective,noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "foil",
+        "brillante"
+      ]
+    },
+    {
+      "phyrexian": "huqtkeɴyt",
+      "ipa": "huqtkeɴyt",
+      "guide": "huqtkeNyt",
+      "plural": null,
+      "en": "Loyalty",
+      "es": "Lealtad",
+      "root": "huqt,keɴt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "loyalty",
+        "lealtad"
+      ]
+    },
+    {
+      "phyrexian": "ma'n",
+      "ipa": "maʔn",
+      "guide": "ma'n",
+      "plural": "maa'n",
+      "en": "Mana",
+      "es": "Maná",
+      "root": "ma'n",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "mana",
+        "maná"
+      ]
+    },
+    {
+      "phyrexian": "ẅəpk",
+      "ipa": "ɯəpk",
+      "guide": "oouhpk",
+      "plural": null,
+      "en": "Mill",
+      "es": "Moler",
+      "root": "ẅəpk",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "mill",
+        "moler"
+      ]
+    },
+    {
+      "phyrexian": "əxnɒqč",
+      "ipa": "əxnɒqtʃ",
+      "guide": "uhxnawqtsh",
+      "plural": "əxnɒɒqč",
+      "en": "Opponent",
+      "es": "Oponente",
+      "root": "nɒqč",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "opponent",
+        "oponente"
+      ]
+    },
+    {
+      "phyrexian": "naķmkeφe'x",
+      "ipa": "nakʰmkeɸeʔx",
+      "guide": "nakhmkefe'x",
+      "plural": "naķmkeφee'x",
+      "en": "Owner/Herder",
+      "es": "Propietario / Pastor",
+      "root": "naķm,φe'x",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "owner",
+        "herder",
+        "propietario",
+        "pastor"
+      ]
+    },
+    {
+      "phyrexian": "huqɬgøťt",
+      "ipa": "huqɬgøt't",
+      "guide": "huqhlgeut't",
+      "plural": null,
+      "en": "Pay",
+      "es": "Pagar",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "pay",
+        "pagar"
+      ]
+    },
+    {
+      "phyrexian": "'astiww",
+      "ipa": "ʔastiww",
+      "guide": "'astiww",
+      "plural": "'astiiww",
+      "en": "Permanent",
+      "es": "Permanente",
+      "root": "'ast",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "permanent",
+        "permanente"
+      ]
+    },
+    {
+      "phyrexian": "bukð",
+      "ipa": "bukð",
+      "guide": "bukdh",
+      "plural": null,
+      "en": "Play/Cast",
+      "es": "Jugar / Lanzar",
+      "root": "bukð",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "play",
+        "cast",
+        "jugar",
+        "lanzar"
+      ]
+    },
+    {
+      "phyrexian": "nɒqč",
+      "ipa": "nɒqtʃ",
+      "guide": "nawqtsh",
+      "plural": "nɒɒqč",
+      "en": "Player",
+      "es": "Jugador",
+      "root": "nɒqč",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "player",
+        "jugador"
+      ]
+    },
+    {
+      "phyrexian": "ʁiheɬɬ",
+      "ipa": "ʁiheɬɬ",
+      "guide": "ghihehlhl",
+      "plural": "ʁiheeɬɬ",
+      "en": "Poison",
+      "es": "Veneno",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "likely",
+      "aliases": [
+        "poison",
+        "veneno"
+      ]
+    },
+    {
+      "phyrexian": "nu'f",
+      "ipa": "nuʔf",
+      "guide": "nu'f",
+      "plural": "nuu'f",
+      "en": "Power",
+      "es": "Poder / Fuerza",
+      "root": "nu'f",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "power",
+        "poder",
+        "fuerza"
+      ]
+    },
+    {
+      "phyrexian": "krepg",
+      "ipa": "krepg",
+      "guide": "krepg",
+      "plural": null,
+      "en": "Reveal",
+      "es": "Mostrar / Revelar",
+      "root": "krepg",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "reveal",
+        "mostrar",
+        "revelar"
+      ]
+    },
+    {
+      "phyrexian": "no'b'ugm",
+      "ipa": "noʔbʔugm",
+      "guide": "no'b'ugm",
+      "plural": null,
+      "en": "Sacrifice",
+      "es": "Sacrificar",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "sacrifice",
+        "sacrificar"
+      ]
+    },
+    {
+      "phyrexian": "ɣypm",
+      "ipa": "ɣypm",
+      "guide": "ghypm",
+      "plural": null,
+      "en": "Tap/Turn",
+      "es": "Girar",
+      "root": "ɣypm",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "tap",
+        "turn",
+        "girar"
+      ]
+    },
+    {
+      "phyrexian": "žyxt",
+      "ipa": "ʒyxt",
+      "guide": "zhyxt",
+      "plural": null,
+      "en": "Target",
+      "es": "Objetivo",
+      "root": "žyxt",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "target",
+        "objetivo"
+      ]
+    },
+    {
+      "phyrexian": "fa'ipθ",
+      "ipa": "faʔipθ",
+      "guide": "fa'ipth",
+      "plural": "fa'iipθ",
+      "en": "Token",
+      "es": "Ficha",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "token",
+        "ficha"
+      ]
+    },
+    {
+      "phyrexian": "ǩažð",
+      "ipa": "k'aʒð",
+      "guide": "k'azhdh",
+      "plural": null,
+      "en": "Trigger",
+      "es": "Disparar / Activar",
+      "root": "ǩažð",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "trigger",
+        "disparar",
+        "activar"
+      ]
+    },
+    {
+      "phyrexian": "πøkk",
+      "ipa": "p'økk",
+      "guide": "p'eukk",
+      "plural": "πøøkk",
+      "en": "Type",
+      "es": "Tipo",
+      "root": "πøkk",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "type",
+        "tipo"
+      ]
+    },
+    {
+      "phyrexian": "asərθ",
+      "ipa": "asərθ",
+      "guide": "asuhrth",
+      "plural": "asəərθ",
+      "en": "Number",
+      "es": "Número",
+      "root": "asərθ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "number",
+        "número",
+        "numero"
+      ]
+    },
+    {
+      "phyrexian": "'ii",
+      "ipa": "ʔii",
+      "guide": "'ii",
+      "plural": null,
+      "en": "One",
+      "es": "Uno",
+      "root": "'ii",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "number",
+      "confidence": "solid",
+      "aliases": [
+        "one",
+        "uno"
+      ]
+    },
+    {
+      "phyrexian": "ķu",
+      "ipa": "kʰu",
+      "guide": "khu",
+      "plural": null,
+      "en": "Two",
+      "es": "Dos",
+      "root": "ķu",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "number",
+      "confidence": "solid",
+      "aliases": [
+        "two",
+        "dos"
+      ]
+    },
+    {
+      "phyrexian": "ķi",
+      "ipa": "kʰi",
+      "guide": "khi",
+      "plural": null,
+      "en": "Three",
+      "es": "Tres",
+      "root": "ķi",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "number",
+      "confidence": "solid",
+      "aliases": [
+        "three",
+        "tres"
+      ]
+    },
+    {
+      "phyrexian": "ķus'ər",
+      "ipa": "kʰusʔər",
+      "guide": "khus'uhr",
+      "plural": null,
+      "en": "Twice",
+      "es": "Dos veces",
+      "root": "ķu,s'ər",
+      "composition": "",
+      "class": "adverb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "twice",
+        "dos veces"
+      ]
+    },
+    {
+      "phyrexian": "əxķus'ər",
+      "ipa": "əxkʰusʔər",
+      "guide": "uhxkhus'uhr",
+      "plural": null,
+      "en": "Half",
+      "es": "Mitad",
+      "root": "ķu,s'ər",
+      "composition": "",
+      "class": "adverb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "half",
+        "mitad"
+      ]
+    },
+    {
+      "phyrexian": "vižǥ",
+      "ipa": "viižǥ",
+      "guide": "viižǥ",
+      "plural": "vižǥ",
+      "en": "Access",
+      "es": "Acceso",
+      "root": "vižǥ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "access",
+        "acceso"
+      ]
+    },
+    {
+      "phyrexian": "čtəčpliɣn",
+      "ipa": "tʃtətʃpliɣn",
+      "guide": "tshtuhtshplighn",
+      "plural": null,
+      "en": "Activate",
+      "es": "Activar",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "activate",
+        "activar"
+      ]
+    },
+    {
+      "phyrexian": "babg",
+      "ipa": "babg",
+      "guide": "babg",
+      "plural": null,
+      "en": "Add",
+      "es": "Añadir",
+      "root": "babg",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "add",
+        "añadir",
+        "anadir"
+      ]
+    },
+    {
+      "phyrexian": "ganwr",
+      "ipa": "ganwr",
+      "guide": "ganwr",
+      "plural": "gaanwr",
+      "en": "Agent",
+      "es": "Agente",
+      "root": "ganwr",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "agent",
+        "agente"
+      ]
+    },
+    {
+      "phyrexian": "naķmnsa'q",
+      "ipa": "nakʰmnsaʔq",
+      "guide": "nakhmnsa'q",
+      "plural": "naķmnsaa'q",
+      "en": "Animist",
+      "es": "Animista",
+      "root": "naķm,nsa'q",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "animist",
+        "animista"
+      ]
+    },
+    {
+      "phyrexian": "ǩlətkk",
+      "ipa": "k'lətkk",
+      "guide": "k'luhtkk",
+      "plural": "ǩləətkk",
+      "en": "Annex",
+      "es": "Anexo",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "solid",
+      "aliases": [
+        "annex",
+        "anexo"
+      ]
+    },
+    {
+      "phyrexian": "niťamg",
+      "ipa": "nit'amg",
+      "guide": "nit'amg",
+      "plural": "niťaamg",
+      "en": "Apocalypse",
+      "es": "Apocalipsis",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "apocalypse",
+        "apocalipsis"
+      ]
+    },
+    {
+      "phyrexian": "qab'θəxt",
+      "ipa": "qabʔθəxt",
+      "guide": "qab'thuhxt",
+      "plural": "qab'θəəxt",
+      "en": "Arena",
+      "es": "Arena",
+      "root": "qab',θəxt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "arena"
+      ]
+    },
+    {
+      "phyrexian": "pnmenθ",
+      "ipa": "pnmenθ",
+      "guide": "pnmenth",
+      "plural": null,
+      "en": "Ascended",
+      "es": "Ascendido",
+      "root": "menθ",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "ascended",
+        "ascendido"
+      ]
+    },
+    {
+      "phyrexian": "pn'ətsxn",
+      "ipa": "pnʔətsxn",
+      "guide": "pn'uhtsxn",
+      "plural": null,
+      "en": "Beg",
+      "es": "Rogar / Suplicar",
+      "root": "'ətsxn",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "beg",
+        "rogar",
+        "suplicar"
+      ]
+    },
+    {
+      "phyrexian": "'iixtfu'q",
+      "ipa": "ʔiixtfuʔq",
+      "guide": "'iixtfu'q",
+      "plural": "'iixtfuu'q",
+      "en": "Beginning",
+      "es": "Comienzo / Inicio",
+      "root": "'ii",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "beginning",
+        "comienzo",
+        "inicio"
+      ]
+    },
+    {
+      "phyrexian": "χtena",
+      "ipa": "χtena",
+      "guide": "khtena",
+      "plural": null,
+      "en": "Behold",
+      "es": "Contemplar / He aquí",
+      "root": "χten",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "behold",
+        "contemplar",
+        "he aquí",
+        "he aqui"
+      ]
+    },
+    {
+      "phyrexian": "πnokx",
+      "ipa": "p'nokx",
+      "guide": "p'nokx",
+      "plural": "πnokx",
+      "en": "Betrayal",
+      "es": "Traición",
+      "root": "πnokx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "betrayal",
+        "traición",
+        "traicion"
+      ]
+    },
+    {
+      "phyrexian": "ɮzətɣð",
+      "ipa": "ɮzətɣð",
+      "guide": "dlzuhtghdh",
+      "plural": null,
+      "en": "Blighted",
+      "es": "Marchito / Infectado",
+      "root": "",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "solid",
+      "aliases": [
+        "blighted",
+        "marchito",
+        "infectado"
+      ]
+    },
+    {
+      "phyrexian": "huqt",
+      "ipa": "huqt",
+      "guide": "huqt",
+      "plural": null,
+      "en": "Blood",
+      "es": "Sangre",
+      "root": "huqt",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "blood",
+        "sangre"
+      ]
+    },
+    {
+      "phyrexian": "tekt",
+      "ipa": "tekt",
+      "guide": "tekt",
+      "plural": "teekt",
+      "en": "Book",
+      "es": "Libro",
+      "root": "tekt",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "book",
+        "libro"
+      ]
+    },
+    {
+      "phyrexian": "ǩeǆylqitsodrm",
+      "ipa": "k'edʒylqitsodrm",
+      "guide": "k'edzhylqitsodrm",
+      "plural": null,
+      "en": "Bottom",
+      "es": "Fondo / Parte inferior",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "bottom",
+        "fondo",
+        "parte inferior"
+      ]
+    },
+    {
+      "phyrexian": "keɴyt",
+      "ipa": "keɴyt",
+      "guide": "keNyt",
+      "plural": null,
+      "en": "Bound",
+      "es": "Atado / Vinculado",
+      "root": "keɴyt",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "bound",
+        "atado",
+        "vinculado"
+      ]
+    },
+    {
+      "phyrexian": "pən'g",
+      "ipa": "pənʔg",
+      "guide": "puhn'g",
+      "plural": null,
+      "en": "Break",
+      "es": "Romper",
+      "root": "pən'g",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "break",
+        "romper"
+      ]
+    },
+    {
+      "phyrexian": "sər",
+      "ipa": "sər",
+      "guide": "suhr",
+      "plural": null,
+      "en": "By",
+      "es": "Por",
+      "root": "",
+      "composition": "",
+      "class": "preposition",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "solid",
+      "aliases": [
+        "by",
+        "por"
+      ]
+    },
+    {
+      "phyrexian": "ǆønobt",
+      "ipa": "dʒønobt",
+      "guide": "dzheunobt",
+      "plural": "ǆønoobt",
+      "en": "Cenobite",
+      "es": "Cenobita",
+      "root": "ǆønobt",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "cenobite",
+        "cenobita"
+      ]
+    },
+    {
+      "phyrexian": "ʁšθakɴ",
+      "ipa": "ʁʃθakɴ",
+      "guide": "ghshthakN",
+      "plural": null,
+      "en": "Choose",
+      "es": "Elegir",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "choose",
+        "elegir"
+      ]
+    },
+    {
+      "phyrexian": "'aliθt",
+      "ipa": "ʔaliθt",
+      "guide": "'alitht",
+      "plural": null,
+      "en": "Cleanse",
+      "es": "Purificar / Limpiar",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "cleanse",
+        "purificar",
+        "limpiar"
+      ]
+    },
+    {
+      "phyrexian": "močq",
+      "ipa": "motʃq",
+      "guide": "motshq",
+      "plural": null,
+      "en": "Come",
+      "es": "Venir",
+      "root": "močq",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "come",
+        "venir"
+      ]
+    },
+    {
+      "phyrexian": "φlnaķm",
+      "ipa": "ɸlnakʰm",
+      "guide": "flnakhm",
+      "plural": null,
+      "en": "Complete",
+      "es": "Completar / Perfecto",
+      "root": "naķm",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "complete",
+        "completar",
+        "perfecto"
+      ]
+    },
+    {
+      "phyrexian": "bwedn",
+      "ipa": "bwedn",
+      "guide": "bwedn",
+      "plural": "bweedn",
+      "en": "Crawler",
+      "es": "Reptador",
+      "root": "bwedn",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "crawler",
+        "reptador"
+      ]
+    },
+    {
+      "phyrexian": "θuqx",
+      "ipa": "θuqx",
+      "guide": "thuqx",
+      "plural": "θuuqx",
+      "en": "Death",
+      "es": "Muerte",
+      "root": "θuqx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "death",
+        "muerte"
+      ]
+    },
+    {
+      "phyrexian": "čəxkefa'qsemr",
+      "ipa": "tʃəxkefaʔqsemr",
+      "guide": "tshuhxkefa'qsemr",
+      "plural": null,
+      "en": "Dismember",
+      "es": "Desmembrar",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "likely",
+      "aliases": [
+        "dismember",
+        "desmembrar"
+      ]
+    },
+    {
+      "phyrexian": "χɬkevk",
+      "ipa": "χɬkevk",
+      "guide": "khhlkevk",
+      "plural": null,
+      "en": "Distribute",
+      "es": "Distribuir",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "solid",
+      "aliases": [
+        "distribute",
+        "distribuir"
+      ]
+    },
+    {
+      "phyrexian": "aχəw'",
+      "ipa": "aχəwʔ",
+      "guide": "akhuhw'",
+      "plural": null,
+      "en": "Each",
+      "es": "Cada",
+      "root": "aχəw'",
+      "composition": "",
+      "class": "adverb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "each",
+        "cada"
+      ]
+    },
+    {
+      "phyrexian": "xɬiwj",
+      "ipa": "xɬiwj",
+      "guide": "xhliwj",
+      "plural": null,
+      "en": "Early",
+      "es": "Temprano",
+      "root": "xɬiwj",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "early",
+        "temprano"
+      ]
+    },
+    {
+      "phyrexian": "ɢţrɒsd",
+      "ipa": "ɢtʰrɒsd",
+      "guide": "Gthrawsd",
+      "plural": "ɢţrɒɒsd",
+      "en": "Embrace",
+      "es": "Abrazo / Abrazar",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "solid",
+      "aliases": [
+        "embrace",
+        "abrazo",
+        "abrazar"
+      ]
+    },
+    {
+      "phyrexian": "ǆ'ynpp",
+      "ipa": "dʒʔynpp",
+      "guide": "dzh'ynpp",
+      "plural": null,
+      "en": "Equal",
+      "es": "Igual",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "solid",
+      "aliases": [
+        "equal",
+        "igual"
+      ]
+    },
+    {
+      "phyrexian": "ɢiss",
+      "ipa": "ɢiss",
+      "guide": "Giss",
+      "plural": "ɢiiss",
+      "en": "Evolution",
+      "es": "Evolución",
+      "root": "ɢiss",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "evolution",
+        "evolución",
+        "evolucion"
+      ]
+    },
+    {
+      "phyrexian": "ķoɮǩm",
+      "ipa": "kʰoɮk'm",
+      "guide": "khodlk'm",
+      "plural": null,
+      "en": "Fall",
+      "es": "Caer",
+      "root": "ķoɮǩm",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "fall",
+        "caer"
+      ]
+    },
+    {
+      "phyrexian": "zikl",
+      "ipa": "zikl",
+      "guide": "zikl",
+      "plural": "zikl",
+      "en": "Fast",
+      "es": "Rápido",
+      "root": "zikl",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "fast",
+        "rápido",
+        "rapido"
+      ]
+    },
+    {
+      "phyrexian": "mo'θ",
+      "ipa": "moʔθ",
+      "guide": "mo'th",
+      "plural": "moo'θ",
+      "en": "Father",
+      "es": "Padre",
+      "root": "mo'θ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "father",
+        "padre"
+      ]
+    },
+    {
+      "phyrexian": "jɒ'gmo'yθ",
+      "ipa": "jɒʔgmoʔyθ",
+      "guide": "jaw'gmo'yth",
+      "plural": "jɒ'gmoo'yθ",
+      "en": "Father of Machines",
+      "es": "Padre de las Máquinas",
+      "root": "jɒ'g,mo'θ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "father of machines",
+        "padre de las máquinas",
+        "padre de las maquinas"
+      ]
+    },
+    {
+      "phyrexian": "xwixč",
+      "ipa": "xwixtʃ",
+      "guide": "xwixtsh",
+      "plural": "xwiixč",
+      "en": "Fear",
+      "es": "Miedo / Temor",
+      "root": "xwixč",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "fear",
+        "miedo",
+        "temor"
+      ]
+    },
+    {
+      "phyrexian": "ķuɮaθǩv",
+      "ipa": "kʰuɮaθk'v",
+      "guide": "khudlathk'v",
+      "plural": null,
+      "en": "February",
+      "es": "Febrero",
+      "root": "ķu,ɮaθǩv",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "february",
+        "febrero"
+      ]
+    },
+    {
+      "phyrexian": "bɬølπ",
+      "ipa": "bɬølp'",
+      "guide": "bhleulp'",
+      "plural": null,
+      "en": "Fill",
+      "es": "Llenar",
+      "root": "bɬølπ",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "fill",
+        "llenar"
+      ]
+    },
+    {
+      "phyrexian": "ɣɒzɢ",
+      "ipa": "ɣɒzɢ",
+      "guide": "ghawzG",
+      "plural": null,
+      "en": "Flay",
+      "es": "Desollar",
+      "root": "ɣɒzɢ",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "flay",
+        "desollar"
+      ]
+    },
+    {
+      "phyrexian": "'əpyrx",
+      "ipa": "ʔəpyrx",
+      "guide": "'uhpyrx",
+      "plural": "'əpyyrx",
+      "en": "Flesh",
+      "es": "Carne",
+      "root": "pyrx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "flesh",
+        "carne"
+      ]
+    },
+    {
+      "phyrexian": "tapq",
+      "ipa": "tapq",
+      "guide": "tapq",
+      "plural": null,
+      "en": "Get",
+      "es": "Obtener / Recibir",
+      "root": "tapq",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "get",
+        "obtener",
+        "recibir"
+      ]
+    },
+    {
+      "phyrexian": "ɢytx",
+      "ipa": "ɢytx",
+      "guide": "Gytx",
+      "plural": "ɢyytx",
+      "en": "Gitaxian",
+      "es": "Gitaxiano",
+      "root": "ɢytx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "gitaxian",
+        "gitaxiano"
+      ]
+    },
+    {
+      "phyrexian": "φ'kitv",
+      "ipa": "ɸʔkitv",
+      "guide": "f'kitv",
+      "plural": null,
+      "en": "Glisten",
+      "es": "Brillar / Relucir",
+      "root": "φ'kitv",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "glisten",
+        "brillar",
+        "relucir"
+      ]
+    },
+    {
+      "phyrexian": "'ɒjbť",
+      "ipa": "ʔɒjbt'",
+      "guide": "'awjbt'",
+      "plural": "'ɒɒjbť",
+      "en": "Glory",
+      "es": "Gloria",
+      "root": "'ɒjbť",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "moderate",
+      "aliases": [
+        "glory",
+        "gloria"
+      ]
+    },
+    {
+      "phyrexian": "πllupsθəxt",
+      "ipa": "p'llupsθəxt",
+      "guide": "p'llupsthuhxt",
+      "plural": "πllupsθəəxt",
+      "en": "Goal",
+      "es": "Meta / Objetivo",
+      "root": "lups,θəxt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "goal",
+        "meta",
+        "objetivo"
+      ]
+    },
+    {
+      "phyrexian": "šχa'θ",
+      "ipa": "ʃχaʔθ",
+      "guide": "shkha'th",
+      "plural": null,
+      "en": "Great",
+      "es": "Gran / Grande",
+      "root": "šχa'θ",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "great",
+        "gran",
+        "grande"
+      ]
+    },
+    {
+      "phyrexian": "ɴk'ykg",
+      "ipa": "ɴkʔykg",
+      "guide": "Nk'ykg",
+      "plural": "ɴk'yykg",
+      "en": "Heretic",
+      "es": "Hereje",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "solid",
+      "aliases": [
+        "heretic",
+        "hereje"
+      ]
+    },
+    {
+      "phyrexian": "əxťeķibrs",
+      "ipa": "əxt'ekʰibrs",
+      "guide": "uhxt'ekhibrs",
+      "plural": null,
+      "en": "Hidden",
+      "es": "Oculto",
+      "root": "",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "hidden",
+        "oculto"
+      ]
+    },
+    {
+      "phyrexian": "gegg",
+      "ipa": "gegg",
+      "guide": "gegg",
+      "plural": "geegg",
+      "en": "Hunger",
+      "es": "Hambre",
+      "root": "gegg",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "hunger",
+        "hambre"
+      ]
+    },
+    {
+      "phyrexian": "ɣwiəxťeθuqx",
+      "ipa": "ɣwiəxt'eθuqx",
+      "guide": "ghwiuhxt'ethuqx",
+      "plural": null,
+      "en": "Immortality",
+      "es": "Inmortalidad",
+      "root": "θuqx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "immortality",
+        "inmortalidad"
+      ]
+    },
+    {
+      "phyrexian": "əxtunm",
+      "ipa": "əxtunm",
+      "guide": "uhxtunm",
+      "plural": "əxtuunm",
+      "en": "Impurity",
+      "es": "Impureza",
+      "root": "tunm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "impurity",
+        "impureza"
+      ]
+    },
+    {
+      "phyrexian": "grmɒɣg",
+      "ipa": "grmɒɣg",
+      "guide": "grmawghg",
+      "plural": null,
+      "en": "Less than (fewer)",
+      "es": "Menos que",
+      "root": "mɒɣg",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "less than",
+        "fewer",
+        "menos que"
+      ]
+    },
+    {
+      "phyrexian": "nsa'q",
+      "ipa": "nsaʔq",
+      "guide": "nsa'q",
+      "plural": "nsaa'q",
+      "en": "Life",
+      "es": "Vida",
+      "root": "nsa'q",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "life",
+        "vida"
+      ]
+    },
+    {
+      "phyrexian": "jɒ'g",
+      "ipa": "jɒʔg",
+      "guide": "jaw'g",
+      "plural": "jɒɒ'g",
+      "en": "Machine",
+      "es": "Máquina",
+      "root": "jɒ'g",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "machine",
+        "máquina",
+        "maquina"
+      ]
+    },
+    {
+      "phyrexian": "naķm",
+      "ipa": "nakʰm",
+      "guide": "nakhm",
+      "plural": "naaķm",
+      "en": "Make, Work",
+      "es": "Hacer / Trabajar / Obra",
+      "root": "naķm",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "make",
+        "work",
+        "hacer",
+        "trabajar",
+        "obra"
+      ]
+    },
+    {
+      "phyrexian": "təɮirt",
+      "ipa": "təɮirt",
+      "guide": "tuhdlirt",
+      "plural": "təɮiirt",
+      "en": "Mind",
+      "es": "Mente",
+      "root": "ɮirt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "mind",
+        "mente"
+      ]
+    },
+    {
+      "phyrexian": "mrodn",
+      "ipa": "mrodn",
+      "guide": "mrodn",
+      "plural": "mroodn",
+      "en": "Mirrodin",
+      "es": "Mirrodin",
+      "root": "mrodn",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "mirrodin"
+      ]
+    },
+    {
+      "phyrexian": "korxgr",
+      "ipa": "korxgr",
+      "guide": "korxgr",
+      "plural": null,
+      "en": "More (than)",
+      "es": "Más (que)",
+      "root": "korx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "more",
+        "than",
+        "más",
+        "mas",
+        "que"
+      ]
+    },
+    {
+      "phyrexian": "žɒðʁ",
+      "ipa": "ʒɒðʁ",
+      "guide": "zhawdhgh",
+      "plural": "žɒɒðʁ",
+      "en": "Mother",
+      "es": "Madre",
+      "root": "žɒðʁ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "mother",
+        "madre"
+      ]
+    },
+    {
+      "phyrexian": "jɒ'gžɒðʁ",
+      "ipa": "jɒʔgʒɒðʁ",
+      "guide": "jaw'gzhawdhgh",
+      "plural": "jɒ'gžɒɒðʁ",
+      "en": "Mother of Machines (title)",
+      "es": "Madre de las Máquinas",
+      "root": "jɒ'g,žɒðʁ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "mother of machines",
+        "title",
+        "madre de las máquinas",
+        "madre de las maquinas"
+      ]
+    },
+    {
+      "phyrexian": "vuwk",
+      "ipa": "vuwk",
+      "guide": "vuwk",
+      "plural": null,
+      "en": "Move",
+      "es": "Mover",
+      "root": "vuwk",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "move",
+        "mover"
+      ]
+    },
+    {
+      "phyrexian": "ǆfyll",
+      "ipa": "dʒfyll",
+      "guide": "dzhfyll",
+      "plural": "ǆfyyll",
+      "en": "Moth",
+      "es": "Polilla",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "solid",
+      "aliases": [
+        "moth",
+        "polilla"
+      ]
+    },
+    {
+      "phyrexian": "ɢnagɮ",
+      "ipa": "ɢnagɮ",
+      "guide": "Gnagdl",
+      "plural": null,
+      "en": "Next",
+      "es": "Siguiente",
+      "root": "ɢnagɮ",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "next",
+        "siguiente"
+      ]
+    },
+    {
+      "phyrexian": "šoprapt",
+      "ipa": "ʃoprapt",
+      "guide": "shoprapt",
+      "plural": null,
+      "en": "New",
+      "es": "Nuevo",
+      "root": "",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "new",
+        "nuevo"
+      ]
+    },
+    {
+      "phyrexian": "'əqd",
+      "ipa": "ʔəqd",
+      "guide": "'uhqd",
+      "plural": "'əqd",
+      "en": "Nexus",
+      "es": "Nexo",
+      "root": "'əqd",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "nexus",
+        "nexo"
+      ]
+    },
+    {
+      "phyrexian": "rukx",
+      "ipa": "rukx",
+      "guide": "rukx",
+      "plural": "rukx",
+      "en": "Note",
+      "es": "Nota",
+      "root": "rukx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "note",
+        "nota"
+      ]
+    },
+    {
+      "phyrexian": "rukxtekt",
+      "ipa": "rukxtekt",
+      "guide": "rukxtekt",
+      "plural": "rukxtekt",
+      "en": "Notebook",
+      "es": "Cuaderno",
+      "root": "rukx,tekt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "notebook",
+        "cuaderno"
+      ]
+    },
+    {
+      "phyrexian": "'ug'əχw",
+      "ipa": "ʔugʔəχw",
+      "guide": "'ug'uhkhw",
+      "plural": "ug'əəχw",
+      "en": "Offer",
+      "es": "Ofrecer / Ofrenda",
+      "root": "",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "offer",
+        "ofrecer",
+        "ofrenda"
+      ]
+    },
+    {
+      "phyrexian": "sall",
+      "ipa": "sall",
+      "guide": "sall",
+      "plural": null,
+      "en": "Other",
+      "es": "Otro",
+      "root": "sall",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "other",
+        "otro"
+      ]
+    },
+    {
+      "phyrexian": "jnaķm",
+      "ipa": "jnakʰm",
+      "guide": "jnakhm",
+      "plural": null,
+      "en": "Perfect(ion)",
+      "es": "Perfección / Perfecto",
+      "root": "naķm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "perfect",
+        "ion",
+        "perfección",
+        "perfeccion",
+        "perfecto"
+      ]
+    },
+    {
+      "phyrexian": "qpenčodrm",
+      "ipa": "qpentʃodrm",
+      "guide": "qpentshodrm",
+      "plural": "qpenčoodrm",
+      "en": "Process",
+      "es": "Proceso",
+      "root": "qpenč",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "process",
+        "proceso"
+      ]
+    },
+    {
+      "phyrexian": "ŋeǩydm",
+      "ipa": "ŋek'ydm",
+      "guide": "ngek'ydm",
+      "plural": null,
+      "en": "Produce",
+      "es": "Producir",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "produce",
+        "producir"
+      ]
+    },
+    {
+      "phyrexian": "jiǥgɣwi'v",
+      "ipa": "jigʰgɣwiʔv",
+      "guide": "jighgghwi'v",
+      "plural": "jiǥgɣwii'v",
+      "en": "Psychosis",
+      "es": "Psicosis",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "psychosis",
+        "psicosis"
+      ]
+    },
+    {
+      "phyrexian": "ţə''",
+      "ipa": "tʰəʔʔ",
+      "guide": "thuh''",
+      "plural": null,
+      "en": "Put",
+      "es": "Poner",
+      "root": "ţə''",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "put",
+        "poner"
+      ]
+    },
+    {
+      "phyrexian": "mɒɣg",
+      "ipa": "mɒɣg",
+      "guide": "mawghg",
+      "plural": null,
+      "en": "Reduce",
+      "es": "Reducir",
+      "root": "mɒɣg",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "reduce",
+        "reducir"
+      ]
+    },
+    {
+      "phyrexian": "qẅrɮwi'g",
+      "ipa": "qɯrɮwiʔg",
+      "guide": "qoordlwi'g",
+      "plural": "qẅrɮwii'g",
+      "en": "Resistence",
+      "es": "Resistencia",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "resistence",
+        "resistencia"
+      ]
+    },
+    {
+      "phyrexian": "'iţpənn",
+      "ipa": "ʔitʰpənn",
+      "guide": "'ithpuhnn",
+      "plural": null,
+      "en": "Return",
+      "es": "Regresar / Volver",
+      "root": "pənn",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "return",
+        "regresar",
+        "volver"
+      ]
+    },
+    {
+      "phyrexian": "hfwežφ",
+      "ipa": "hfweʒɸ",
+      "guide": "hfwezhf",
+      "plural": "hfweežφ",
+      "en": "Ruin",
+      "es": "Ruina",
+      "root": "hfwežφ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "ruin",
+        "ruina"
+      ]
+    },
+    {
+      "phyrexian": "føvɣ",
+      "ipa": "føvɣ",
+      "guide": "feuvgh",
+      "plural": "føøvɣ",
+      "en": "Sage",
+      "es": "Sabio",
+      "root": "føvɣ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "sage",
+        "sabio"
+      ]
+    },
+    {
+      "phyrexian": "ɮportt",
+      "ipa": "ɮportt",
+      "guide": "dlportt",
+      "plural": "ɮpoortt",
+      "en": "Sective",
+      "es": "Secta / Sectario",
+      "root": "ɮportt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "sective",
+        "secta",
+        "sectario"
+      ]
+    },
+    {
+      "phyrexian": "rukm",
+      "ipa": "rukm",
+      "guide": "rukm",
+      "plural": null,
+      "en": "See",
+      "es": "Ver",
+      "root": "rukm",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "see",
+        "ver"
+      ]
+    },
+    {
+      "phyrexian": "txš",
+      "ipa": "txʃ",
+      "guide": "txsh",
+      "plural": null,
+      "en": "Skin",
+      "es": "Piel",
+      "root": "txš",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "skin",
+        "piel"
+      ]
+    },
+    {
+      "phyrexian": "'i'l",
+      "ipa": "ʔiʔl",
+      "guide": "'i'l",
+      "plural": "'ii'l",
+      "en": "Son",
+      "es": "Hijo",
+      "root": "'i'l",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "son",
+        "hijo"
+      ]
+    },
+    {
+      "phyrexian": "θwiχš",
+      "ipa": "θwiχʃ",
+      "guide": "thwikhsh",
+      "plural": null,
+      "en": "Sow",
+      "es": "Sembrar",
+      "root": "θwiχš",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "sow",
+        "sembrar"
+      ]
+    },
+    {
+      "phyrexian": "hisp",
+      "ipa": "hisp",
+      "guide": "hisp",
+      "plural": null,
+      "en": "Spend",
+      "es": "Gastar",
+      "root": "hisp",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "spend",
+        "gastar"
+      ]
+    },
+    {
+      "phyrexian": "čpan'g",
+      "ipa": "tʃpanʔg",
+      "guide": "tshpan'g",
+      "plural": null,
+      "en": "Splinter",
+      "es": "Astilla / Astillar",
+      "root": "pan'g",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "splinter",
+        "astilla",
+        "astillar"
+      ]
+    },
+    {
+      "phyrexian": "'af'",
+      "ipa": "ʔafʔ",
+      "guide": "'af'",
+      "plural": "'aaf'",
+      "en": "Sting",
+      "es": "Aguijón / Picar",
+      "root": "'af'",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "sting",
+        "aguijón",
+        "aguijon",
+        "picar"
+      ]
+    },
+    {
+      "phyrexian": "lups",
+      "ipa": "lups",
+      "guide": "lups",
+      "plural": null,
+      "en": "Stop",
+      "es": "Detener / Parar",
+      "root": "lups",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "stop",
+        "detener",
+        "parar"
+      ]
+    },
+    {
+      "phyrexian": "zťøsǆ",
+      "ipa": "zt'øsdʒ",
+      "guide": "zt'eusdzh",
+      "plural": null,
+      "en": "Subscribe",
+      "es": "Suscribir",
+      "root": "zťøsǆ",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "subscribe",
+        "suscribir"
+      ]
+    },
+    {
+      "phyrexian": "pnsča'θ",
+      "ipa": "pnstʃaʔθ",
+      "guide": "pnstsha'th",
+      "plural": null,
+      "en": "Surrender",
+      "es": "Rendir / Rendirse",
+      "root": "sča'θ",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "surrender",
+        "rendir",
+        "rendirse"
+      ]
+    },
+    {
+      "phyrexian": "χherukm",
+      "ipa": "χheruk'm",
+      "guide": "khheruk'm",
+      "plural": "χheruuǩm",
+      "en": "Surveilance",
+      "es": "Vigilancia / Espionaje",
+      "root": "rukm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "surveilance",
+        "vigilancia",
+        "espionaje"
+      ]
+    },
+    {
+      "phyrexian": "wtultm",
+      "ipa": "wtultm",
+      "guide": "wtultm",
+      "plural": null,
+      "en": "Suspect",
+      "es": "Sospechar",
+      "root": "wtultm",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "suspect",
+        "sospechar"
+      ]
+    },
+    {
+      "phyrexian": "fedχstsqylm",
+      "ipa": "fedχstsqylm",
+      "guide": "fedkhstsqylm",
+      "plural": "fedχstsqyylm",
+      "en": "Testament",
+      "es": "Testamento",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "testament",
+        "testamento"
+      ]
+    },
+    {
+      "phyrexian": "tøwp",
+      "ipa": "tøwp",
+      "guide": "teuwp",
+      "plural": null,
+      "en": "Times (multiplication)",
+      "es": "Veces",
+      "root": "tøwp",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "times",
+        "multiplication",
+        "veces"
+      ]
+    },
+    {
+      "phyrexian": "ŋyqχ",
+      "ipa": "ŋyqχ",
+      "guide": "ngyqkh",
+      "plural": "ŋyyqχ",
+      "en": "Unforgiving",
+      "es": "Implacable",
+      "root": "ŋyqχ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "unforgiving",
+        "implacable"
+      ]
+    },
+    {
+      "phyrexian": "xutšv",
+      "ipa": "xutʃv",
+      "guide": "xutshv",
+      "plural": "xuutšv",
+      "en": "Voice",
+      "es": "Voz",
+      "root": "xutšv",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "voice",
+        "voz"
+      ]
+    },
+    {
+      "phyrexian": "əixiww",
+      "ipa": "əixiww",
+      "guide": "uhixiww",
+      "plural": "əixiiww",
+      "en": "Void",
+      "es": "Vacío",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "void",
+        "vacío",
+        "vacio"
+      ]
+    },
+    {
+      "phyrexian": "ment",
+      "ipa": "ment",
+      "guide": "ment",
+      "plural": null,
+      "en": "Walk",
+      "es": "Caminar",
+      "root": "ment",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "walk",
+        "caminar"
+      ]
+    },
+    {
+      "phyrexian": "šdeχd",
+      "ipa": "ʃdeχd",
+      "guide": "shdekhd",
+      "plural": "šdeeχd",
+      "en": "Welcome",
+      "es": "Bienvenido / Bienvenida",
+      "root": "šdeχd",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "welcome",
+        "bienvenido",
+        "bienvenida"
+      ]
+    },
+    {
+      "phyrexian": "'iǆe't",
+      "ipa": "ʔidʒeʔt",
+      "guide": "'idzhe't",
+      "plural": "'iǆee't",
+      "en": "Whisper",
+      "es": "Susurrar / Susurro",
+      "root": "",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "whisper",
+        "susurrar",
+        "susurro"
+      ]
+    },
+    {
+      "phyrexian": "keθəɢð",
+      "ipa": "keθəɢð",
+      "guide": "kethuhGdh",
+      "plural": "keθəəɢð",
+      "en": "World",
+      "es": "Mundo",
+      "root": "θəɢð",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "world",
+        "mundo"
+      ]
+    },
+    {
+      "phyrexian": "čkaqq",
+      "ipa": "tʃkaqq",
+      "guide": "tshkaqq",
+      "plural": "čkaaqq",
+      "en": "Biomechanical being",
+      "es": "Ser biomecánico",
+      "root": "čkaqq",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "biomechanical being",
+        "ser biomecánico",
+        "ser biomecanico"
+      ]
+    },
+    {
+      "phyrexian": "mɴyrx",
+      "ipa": "mɴyrx",
+      "guide": "mNyrx",
+      "plural": "mɴyyrx",
+      "en": "Fire/Spread",
+      "es": "Fuego / Propagar",
+      "root": "mɴyrx",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "fire",
+        "spread",
+        "fuego",
+        "propagar"
+      ]
+    },
+    {
+      "phyrexian": "tøšq",
+      "ipa": "tøʃq",
+      "guide": "teushq",
+      "plural": null,
+      "en": "Fly",
+      "es": "Volar",
+      "root": "tøšq",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "fly",
+        "volar"
+      ]
+    },
+    {
+      "phyrexian": "χiɢɬ",
+      "ipa": "χiɢɬ",
+      "guide": "khiGhl",
+      "plural": "χiiɢɬ",
+      "en": "Furnace",
+      "es": "Horno / Forja",
+      "root": "χiɢɬ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "furnace",
+        "horno",
+        "forja"
+      ]
+    },
+    {
+      "phyrexian": "ǆko'χ",
+      "ipa": "dʒkoʔχ",
+      "guide": "dzhko'kh",
+      "plural": null,
+      "en": "Heal",
+      "es": "Sanar / Curar",
+      "root": "ǆko'χ",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "moderate",
+      "aliases": [
+        "heal",
+        "sanar",
+        "curar"
+      ]
+    },
+    {
+      "phyrexian": "ɮɒ'ɣ",
+      "ipa": "ɮɒʔɣ",
+      "guide": "dlaw'gh",
+      "plural": "ɮɒɒ'ɣ",
+      "en": "Language",
+      "es": "Idioma / Lenguaje",
+      "root": "ɮɒ'ɣ",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "language",
+        "idioma",
+        "lenguaje"
+      ]
+    },
+    {
+      "phyrexian": "'oparxχ",
+      "ipa": "ʔoparxχ",
+      "guide": "'oparxkh",
+      "plural": "'opaarxχ",
+      "en": "Limit",
+      "es": "Límite",
+      "root": "",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "unclear",
+      "confidence": "likely",
+      "aliases": [
+        "limit",
+        "límite",
+        "limite"
+      ]
+    },
+    {
+      "phyrexian": "raφoj",
+      "ipa": "raɸoj",
+      "guide": "rafoj",
+      "plural": "raaφoj",
+      "en": "Link",
+      "es": "Vínculo / Enlace",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "link",
+        "vínculo",
+        "vinculo",
+        "enlace"
+      ]
+    },
+    {
+      "phyrexian": "dlabz",
+      "ipa": "dlabz",
+      "guide": "dlabz",
+      "plural": "dlaabz",
+      "en": "Oil",
+      "es": "Aceite",
+      "root": "dlabz",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "oil",
+        "aceite"
+      ]
+    },
+    {
+      "phyrexian": "təmn",
+      "ipa": "təmn",
+      "guide": "tuhmn",
+      "plural": "təəmn",
+      "en": "Organic being",
+      "es": "Ser orgánico",
+      "root": "təmn",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "organic being",
+        "ser orgánico",
+        "ser organico"
+      ]
+    },
+    {
+      "phyrexian": "ǩytπt",
+      "ipa": "k'ytp't",
+      "guide": "k'ytp't",
+      "plural": "ǩyytπt",
+      "en": "Progress",
+      "es": "Progreso",
+      "root": "ǩytπt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "progress",
+        "progreso"
+      ]
+    },
+    {
+      "phyrexian": "tunm",
+      "ipa": "tunm",
+      "guide": "tunm",
+      "plural": null,
+      "en": "Pure",
+      "es": "Puro",
+      "root": "tunm",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "pure",
+        "puro"
+      ]
+    },
+    {
+      "phyrexian": "kyžn",
+      "ipa": "kyʒn",
+      "guide": "kyzhn",
+      "plural": "kyyžn",
+      "en": "Ring",
+      "es": "Anillo",
+      "root": "kyžn",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "ring",
+        "anillo"
+      ]
+    },
+    {
+      "phyrexian": "vešt",
+      "ipa": "veʃt",
+      "guide": "vesht",
+      "plural": null,
+      "en": "Sleeper",
+      "es": "Durmiente",
+      "root": "vešt",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "sleeper",
+        "durmiente"
+      ]
+    },
+    {
+      "phyrexian": "kašpl",
+      "ipa": "kaʃpl",
+      "guide": "kashpl",
+      "plural": null,
+      "en": "Slow",
+      "es": "Lento",
+      "root": "kašpl",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "slow",
+        "lento"
+      ]
+    },
+    {
+      "phyrexian": "solm",
+      "ipa": "solm",
+      "guide": "solm",
+      "plural": null,
+      "en": "Smash/Hit",
+      "es": "Aplastar / Golpear",
+      "root": "solm",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "smash",
+        "hit",
+        "aplastar",
+        "golpear"
+      ]
+    },
+    {
+      "phyrexian": "φarθ",
+      "ipa": "ɸarθ",
+      "guide": "farth",
+      "plural": "φaarθ",
+      "en": "Sun",
+      "es": "Sol",
+      "root": "φarθ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "moderate",
+      "aliases": [
+        "sun",
+        "sol"
+      ]
+    },
+    {
+      "phyrexian": "'əkš",
+      "ipa": "ʔəkʃ",
+      "guide": "'uhksh",
+      "plural": "'əəkš",
+      "en": "Touch",
+      "es": "Tocar / Toque",
+      "root": "'əkš",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "touch",
+        "tocar",
+        "toque"
+      ]
+    },
+    {
+      "phyrexian": "koqšqle't",
+      "ipa": "koqʃqleʔt",
+      "guide": "koqshqle't",
+      "plural": "koqšqlee't",
+      "en": "Toughness",
+      "es": "Resistencia / Dureza",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "toughness",
+        "resistencia",
+        "dureza"
+      ]
+    },
+    {
+      "phyrexian": "grjəťrk",
+      "ipa": "grjət'rk",
+      "guide": "grjuht'rk",
+      "plural": "grjəəťrk",
+      "en": "Tyrant",
+      "es": "Tirano",
+      "root": "grjəťrk",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "tyrant",
+        "tirano"
+      ]
+    },
+    {
+      "phyrexian": "tǆyφt",
+      "ipa": "tdʒyɸt",
+      "guide": "tdzhyft",
+      "plural": "tǆyyφt",
+      "en": "War",
+      "es": "Guerra",
+      "root": "tǆyφt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "war",
+        "guerra"
+      ]
+    },
+    {
+      "phyrexian": "twøφt",
+      "ipa": "twøɸt",
+      "guide": "tweuft",
+      "plural": "twøøφt",
+      "en": "Weapon",
+      "es": "Arma",
+      "root": "twøφt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "weapon",
+        "arma"
+      ]
+    },
+    {
+      "phyrexian": "bə'l",
+      "ipa": "bəʔl",
+      "guide": "buh'l",
+      "plural": "bəə'l",
+      "en": "Advice",
+      "es": "Consejo",
+      "root": "bə'l",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "advice",
+        "consejo"
+      ]
+    },
+    {
+      "phyrexian": "θyjǆəbɴ",
+      "ipa": "θyjdʒəbɴ",
+      "guide": "thyjdzhuhbN",
+      "plural": "θyjǆəəbɴ",
+      "en": "Agony",
+      "es": "Agonía",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "agony",
+        "agonía",
+        "agonia"
+      ]
+    },
+    {
+      "phyrexian": "'ətsxn",
+      "ipa": "ʔətsxn",
+      "guide": "'uhtsxn",
+      "plural": null,
+      "en": "Ask",
+      "es": "Preguntar / Pedir",
+      "root": "ʔətsxn",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "ask",
+        "preguntar",
+        "pedir"
+      ]
+    },
+    {
+      "phyrexian": "'uɬč",
+      "ipa": "ʔuɬtʃ",
+      "guide": "'uhltsh",
+      "plural": "'uuɬč",
+      "en": "Astray",
+      "es": "Extraviado / Perdido",
+      "root": "'uɬč",
+      "composition": "",
+      "class": "adjective,noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "astray",
+        "extraviado",
+        "perdido"
+      ]
+    },
+    {
+      "phyrexian": "dekp",
+      "ipa": "dekp",
+      "guide": "dekp",
+      "plural": "deekp",
+      "en": "Blame",
+      "es": "Culpa",
+      "root": "dekp",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "blame",
+        "culpa"
+      ]
+    },
+    {
+      "phyrexian": "fuɢx",
+      "ipa": "fuɢx",
+      "guide": "fuGx",
+      "plural": null,
+      "en": "Boil",
+      "es": "Hervir",
+      "root": "fuɢx",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "boil",
+        "hervir"
+      ]
+    },
+    {
+      "phyrexian": "naķmpənn",
+      "ipa": "nakʰmpənn",
+      "guide": "nakhmpuhnn",
+      "plural": "naķmpəənn",
+      "en": "Carrier",
+      "es": "Portador",
+      "root": "pənn",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "carrier",
+        "portador"
+      ]
+    },
+    {
+      "phyrexian": "pənn",
+      "ipa": "pənn",
+      "guide": "puhnn",
+      "plural": null,
+      "en": "Carry",
+      "es": "Llevar / Portar",
+      "root": "pənn",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "carry",
+        "llevar",
+        "portar"
+      ]
+    },
+    {
+      "phyrexian": "xørnš",
+      "ipa": "xørnʃ",
+      "guide": "xeurnsh",
+      "plural": "xøørnš",
+      "en": "Cave",
+      "es": "Cueva",
+      "root": "xørnš",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "cave",
+        "cueva"
+      ]
+    },
+    {
+      "phyrexian": "hibd",
+      "ipa": "hibd",
+      "guide": "hibd",
+      "plural": "hiibd",
+      "en": "Circle",
+      "es": "Círculo",
+      "root": "hibd",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "circle",
+        "círculo",
+        "circulo"
+      ]
+    },
+    {
+      "phyrexian": "ždičp",
+      "ipa": "ʒditʃp",
+      "guide": "zhditshp",
+      "plural": "ždiičp",
+      "en": "City",
+      "es": "Ciudad",
+      "root": "ždičp",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "city",
+        "ciudad"
+      ]
+    },
+    {
+      "phyrexian": "'ipθ",
+      "ipa": "ʔipθ",
+      "guide": "'ipth",
+      "plural": "'iipθ",
+      "en": "Child/Newt",
+      "es": "Niño / Cría",
+      "root": "'ipθ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "child",
+        "newt",
+        "niño",
+        "nino",
+        "cría",
+        "cria"
+      ]
+    },
+    {
+      "phyrexian": "'uxq",
+      "ipa": "ʔuxq",
+      "guide": "'uxq",
+      "plural": "'uuxq",
+      "en": "Command",
+      "es": "Orden / Mandar",
+      "root": "'uxq",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "command",
+        "orden",
+        "mandar"
+      ]
+    },
+    {
+      "phyrexian": "θuqxiww",
+      "ipa": "θuqxiww",
+      "guide": "thuqxiww",
+      "plural": "θuqxiiww",
+      "en": "Corpse",
+      "es": "Cadáver",
+      "root": "θuqx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "corpse",
+        "cadáver",
+        "cadaver"
+      ]
+    },
+    {
+      "phyrexian": "ɮəɣð",
+      "ipa": "ɮəɣð",
+      "guide": "dluhghdh",
+      "plural": null,
+      "en": "Corrupt",
+      "es": "Corromper",
+      "root": "ɮəɣð",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "corrupt",
+        "corromper"
+      ]
+    },
+    {
+      "phyrexian": "χivšŋaǩrimqɢɬ",
+      "ipa": "χivʃŋakʔrimqɢɬ",
+      "guide": "khivshngak'rimqGhl",
+      "plural": null,
+      "en": "Creation",
+      "es": "Creación",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "moderate",
+      "aliases": [
+        "creation",
+        "creación",
+        "creacion"
+      ]
+    },
+    {
+      "phyrexian": "sxɬəčj",
+      "ipa": "sxɬətʃj",
+      "guide": "sxhluhtshj",
+      "plural": "sxɬəəčj",
+      "en": "Day",
+      "es": "Día",
+      "root": "sxɬəčj",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "day",
+        "día",
+        "dia"
+      ]
+    },
+    {
+      "phyrexian": "wjətls",
+      "ipa": "wjətls",
+      "guide": "wjuhtls",
+      "plural": "wjəətls",
+      "en": "Debris",
+      "es": "Escombros",
+      "root": "wjətls",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "debris",
+        "escombros"
+      ]
+    },
+    {
+      "phyrexian": "zept",
+      "ipa": "zept",
+      "guide": "zept",
+      "plural": null,
+      "en": "Defile",
+      "es": "Profanar",
+      "root": "zept",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "defile",
+        "profanar"
+      ]
+    },
+    {
+      "phyrexian": "naķmzept",
+      "ipa": "nakʰmzept",
+      "guide": "nakhmzept",
+      "plural": "nakʰmzeept",
+      "en": "Defiler",
+      "es": "Profanador",
+      "root": "naķm,zept",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "defiler",
+        "profanador"
+      ]
+    },
+    {
+      "phyrexian": "čmo'n",
+      "ipa": "tʃmoʔn",
+      "guide": "tshmo'n",
+      "plural": "čmoo'n",
+      "en": "Demon",
+      "es": "Demonio",
+      "root": "čmo'n",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "demon",
+        "demonio"
+      ]
+    },
+    {
+      "phyrexian": "x'uφənx",
+      "ipa": "xʔuφənx",
+      "guide": "x'uφuhnx",
+      "plural": null,
+      "en": "Destroy",
+      "es": "Destruir",
+      "root": "φənx",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "destroy",
+        "destruir"
+      ]
+    },
+    {
+      "phyrexian": "pnpl",
+      "ipa": "pnpl",
+      "guide": "pnpl",
+      "plural": null,
+      "en": "Doomed",
+      "es": "Condenado",
+      "root": "pnpl",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "doomed",
+        "condenado"
+      ]
+    },
+    {
+      "phyrexian": "pnplštɬiɬq",
+      "ipa": "pnplʃtɬiɬq",
+      "guide": "pnplshthlihlq",
+      "plural": "pnplʃtɬiiɬq",
+      "en": "Doomsday",
+      "es": "Día del juicio",
+      "root": "pnpl,ʃtɬiiɬq",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "doomsday",
+        "día del juicio",
+        "dia del juicio"
+      ]
+    },
+    {
+      "phyrexian": "nwi'n",
+      "ipa": "nwiʔn",
+      "guide": "nwi'n",
+      "plural": "nwii'n",
+      "en": "Energy",
+      "es": "Energía",
+      "root": "nwi'n",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "energy",
+        "energía",
+        "energia"
+      ]
+    },
+    {
+      "phyrexian": "ɮiwx",
+      "ipa": "ɮiwx",
+      "guide": "dliwx",
+      "plural": "ɮiiwx",
+      "en": "Engine",
+      "es": "Motor",
+      "root": "ɮiwx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "engine",
+        "motor"
+      ]
+    },
+    {
+      "phyrexian": "ʁaχǧ",
+      "ipa": "ʁaχg'",
+      "guide": "ghakhg'",
+      "plural": "ʁaaχǧ",
+      "en": "Faith (belief)",
+      "es": "Fe (creencia)",
+      "root": "ʁaχǧ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "faith",
+        "belief",
+        "fe",
+        "creencia"
+      ]
+    },
+    {
+      "phyrexian": "wija'x",
+      "ipa": "wijaʔx",
+      "guide": "wija'x",
+      "plural": "wijaa'x",
+      "en": "Faith (trust)",
+      "es": "Confianza",
+      "root": "wija'x",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "faith",
+        "trust",
+        "confianza"
+      ]
+    },
+    {
+      "phyrexian": "kezn",
+      "ipa": "kezn",
+      "guide": "kezn",
+      "plural": "keezn",
+      "en": "Family",
+      "es": "Familia",
+      "root": "kezn",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "family",
+        "familia"
+      ]
+    },
+    {
+      "phyrexian": "koɣt",
+      "ipa": "koɣt",
+      "guide": "koght",
+      "plural": null,
+      "en": "Forged",
+      "es": "Forjado",
+      "root": "koɣt",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "forged",
+        "forjado"
+      ]
+    },
+    {
+      "phyrexian": "'ečel'",
+      "ipa": "ʔetʃelʔ",
+      "guide": "'etshel'",
+      "plural": "'ečeel'",
+      "en": "Glory",
+      "es": "Gloria",
+      "root": "'ečel'",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "glory",
+        "gloria"
+      ]
+    },
+    {
+      "phyrexian": "'atn",
+      "ipa": "ʔatn",
+      "guide": "'atn",
+      "plural": null,
+      "en": "Greet",
+      "es": "Saludar / Hola",
+      "root": "'atn",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "greet",
+        "saludar",
+        "hola"
+      ]
+    },
+    {
+      "phyrexian": "porg",
+      "ipa": "porg",
+      "guide": "porg",
+      "plural": "poorg",
+      "en": "Group",
+      "es": "Grupo",
+      "root": "porg",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "group",
+        "grupo"
+      ]
+    },
+    {
+      "phyrexian": "ɢabn",
+      "ipa": "ɢabn",
+      "guide": "Gabn",
+      "plural": "ɢaabn",
+      "en": "Guard",
+      "es": "Guardia / Proteger",
+      "root": "ɢabn",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "guard",
+        "guardia",
+        "proteger"
+      ]
+    },
+    {
+      "phyrexian": "mǆno'χ",
+      "ipa": "mdʒnoʔχ",
+      "guide": "mdzhno'kh",
+      "plural": null,
+      "en": "Heal",
+      "es": "Sanar / Curar",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "heal",
+        "sanar",
+        "curar"
+      ]
+    },
+    {
+      "phyrexian": "'əbə'w",
+      "ipa": "ʔəbəʔw",
+      "guide": "'uhbuh'w",
+      "plural": "əbəə'w",
+      "en": "Heart",
+      "es": "Corazón",
+      "root": "bə'w",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "heart",
+        "corazón",
+        "corazon"
+      ]
+    },
+    {
+      "phyrexian": "keφe'x",
+      "ipa": "keφeʔx",
+      "guide": "keφe'x",
+      "plural": "keφee'x",
+      "en": "Herd/Stock",
+      "es": "Rebaño / Ganado",
+      "root": "φe'x",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "herd",
+        "stock",
+        "rebaño",
+        "rebano",
+        "ganado"
+      ]
+    },
+    {
+      "phyrexian": "nsonq",
+      "ipa": "nsonq",
+      "guide": "nsonq",
+      "plural": "nsoonq",
+      "en": "Hulk",
+      "es": "Mole / Coloso",
+      "root": "nsonq",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "hulk",
+        "mole",
+        "coloso"
+      ]
+    },
+    {
+      "phyrexian": "φørw",
+      "ipa": "φørw",
+      "guide": "φeurw",
+      "plural": "φøørw",
+      "en": "Ichor",
+      "es": "Icor",
+      "root": "φørw",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "ichor",
+        "icor"
+      ]
+    },
+    {
+      "phyrexian": "əxťeθuqx",
+      "ipa": "əxt'eθuqx",
+      "guide": "uhxt'ethuqx",
+      "plural": null,
+      "en": "Immortal",
+      "es": "Inmortal",
+      "root": "θuqx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "immortal",
+        "inmortal"
+      ]
+    },
+    {
+      "phyrexian": "mijens",
+      "ipa": "mijens",
+      "guide": "mijens",
+      "plural": null,
+      "en": "Imprison",
+      "es": "Encarcelar",
+      "root": "jens",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "imprison",
+        "encarcelar"
+      ]
+    },
+    {
+      "phyrexian": "vriθkv",
+      "ipa": "vriθkv",
+      "guide": "vrithkv",
+      "plural": null,
+      "en": "Inevitable",
+      "es": "Inevitable",
+      "root": "vriθkv",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "inevitable"
+      ]
+    },
+    {
+      "phyrexian": "bən'",
+      "ipa": "bənʔ",
+      "guide": "buhn'",
+      "plural": null,
+      "en": "Intelligent",
+      "es": "Inteligente",
+      "root": "bən'",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "intelligent",
+        "inteligente"
+      ]
+    },
+    {
+      "phyrexian": "'ohux",
+      "ipa": "ʔohux",
+      "guide": "'ohux",
+      "plural": "'oohux",
+      "en": "Knight",
+      "es": "Caballero",
+      "root": "'ohx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "knight",
+        "caballero"
+      ]
+    },
+    {
+      "phyrexian": "kont",
+      "ipa": "kont",
+      "guide": "kont",
+      "plural": null,
+      "en": "Leave",
+      "es": "Dejar / Salir",
+      "root": "kont",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "leave",
+        "dejar",
+        "salir"
+      ]
+    },
+    {
+      "phyrexian": "xro'd",
+      "ipa": "xroʔd",
+      "guide": "xro'd",
+      "plural": "xrooʔd",
+      "en": "Level",
+      "es": "Nivel",
+      "root": "xro'd",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "level",
+        "nivel"
+      ]
+    },
+    {
+      "phyrexian": "ťewn",
+      "ipa": "t'ewn",
+      "guide": "t'ewn",
+      "plural": "ťeewn",
+      "en": "List",
+      "es": "Lista",
+      "root": "ťewn",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "list",
+        "lista"
+      ]
+    },
+    {
+      "phyrexian": "samk",
+      "ipa": "samk",
+      "guide": "samk",
+      "plural": null,
+      "en": "Long",
+      "es": "Largo",
+      "root": "samk",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "long",
+        "largo"
+      ]
+    },
+    {
+      "phyrexian": "žɒðk",
+      "ipa": "ʒɒðk",
+      "guide": "zhawdhk",
+      "plural": "žɒɒðk",
+      "en": "Matrix",
+      "es": "Matriz",
+      "root": "žɒðk",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "matrix",
+        "matriz"
+      ]
+    },
+    {
+      "phyrexian": "koqšq",
+      "ipa": "koqʃq",
+      "guide": "koqshq",
+      "plural": "kooqšq",
+      "en": "Metal",
+      "es": "Metal",
+      "root": "koqšq",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "metal"
+      ]
+    },
+    {
+      "phyrexian": "fxarl",
+      "ipa": "fxarl",
+      "guide": "fxarl",
+      "plural": "fxaarl",
+      "en": "Monster",
+      "es": "Monstruo",
+      "root": "fxarl",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "monster",
+        "monstruo"
+      ]
+    },
+    {
+      "phyrexian": "ťeθuqx",
+      "ipa": "t'eθuqx",
+      "guide": "t'ethuqx",
+      "plural": "ťeθuuqx",
+      "en": "Mortal",
+      "es": "Mortal",
+      "root": "θuqx",
+      "composition": "",
+      "class": "adjective,noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "mortal"
+      ]
+    },
+    {
+      "phyrexian": "kšiπχ",
+      "ipa": "kʃiπχ",
+      "guide": "kshiπkh",
+      "plural": null,
+      "en": "Obliterate",
+      "es": "Aniquilar / Obliterar",
+      "root": "kšiπχ",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "obliterate",
+        "aniquilar",
+        "obliterar"
+      ]
+    },
+    {
+      "phyrexian": "'ə'wgwəww",
+      "ipa": "ʔəʔwgwəww",
+      "guide": "'uh'wgwuhww",
+      "plural": "'ə'wgwəəww",
+      "en": "Orthodox",
+      "es": "Ortodoxo",
+      "root": "",
+      "composition": "",
+      "class": "adjective,noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "orthodox",
+        "ortodoxo"
+      ]
+    },
+    {
+      "phyrexian": "'ɴuŋəža",
+      "ipa": "ʔɴuŋəža",
+      "guide": "'Nunguhža",
+      "plural": null,
+      "en": "Persistent",
+      "es": "Persistente",
+      "root": "ŋəža",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "persistent",
+        "persistente"
+      ]
+    },
+    {
+      "phyrexian": "ǆøzkǩ",
+      "ipa": "dʒøzkǩ",
+      "guide": "dzheuzkǩ",
+      "plural": "ǆøøzkǩ",
+      "en": "Practice",
+      "es": "Práctica / Practicar",
+      "root": "ǆøzkǩ",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "practice",
+        "práctica",
+        "practica",
+        "practicar"
+      ]
+    },
+    {
+      "phyrexian": "mǥeţǧx",
+      "ipa": "mgʰetʰg'x",
+      "guide": "mghethg'x",
+      "plural": "mǥeeţǧx",
+      "en": "Predator",
+      "es": "Depredador",
+      "root": "mǥeţǧx",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "predator",
+        "depredador"
+      ]
+    },
+    {
+      "phyrexian": "'emqrukm",
+      "ipa": "ʔemqrukm",
+      "guide": "'emqrukm",
+      "plural": "'emqruukm",
+      "en": "Prediction",
+      "es": "Predicción",
+      "root": "'emq,rukm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "prediction",
+        "predicción",
+        "prediccion"
+      ]
+    },
+    {
+      "phyrexian": "ǧytπt",
+      "ipa": "g'ytp't",
+      "guide": "g'ytp't",
+      "plural": "ǧyytπt",
+      "en": "Progress",
+      "es": "Progreso",
+      "root": "ǩytπt",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "progress",
+        "progreso"
+      ]
+    },
+    {
+      "phyrexian": "ežkatm",
+      "ipa": "eʒkatm",
+      "guide": "ezhkatm",
+      "plural": "ežkaatm",
+      "en": "Raid",
+      "es": "Incursión / Asalto",
+      "root": "katm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "raid",
+        "incursión",
+        "incursion",
+        "asalto"
+      ]
+    },
+    {
+      "phyrexian": "kiǆkø'χ",
+      "ipa": "kidʒkøʔχ",
+      "guide": "kidzhkeu'kh",
+      "plural": "kiǆkøø'χ",
+      "en": "Repair",
+      "es": "Reparar",
+      "root": "ǆkø'χ",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "repair",
+        "reparar"
+      ]
+    },
+    {
+      "phyrexian": "brøtjt",
+      "ipa": "brøtjt",
+      "guide": "breutjt",
+      "plural": "brøøtjt",
+      "en": "Research",
+      "es": "Investigación / Investigar",
+      "root": "brøtjt",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "research",
+        "investigación",
+        "investigacion",
+        "investigar"
+      ]
+    },
+    {
+      "phyrexian": "ŋulžm",
+      "ipa": "ŋulʒm",
+      "guide": "ngulzhm",
+      "plural": null,
+      "en": "Rest",
+      "es": "Descanso / Descansar",
+      "root": "ŋulžm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "rest",
+        "descanso",
+        "descansar"
+      ]
+    },
+    {
+      "phyrexian": "ǥo'θ",
+      "ipa": "ǥoʔθ",
+      "guide": "ǥo'th",
+      "plural": "ǥoo'θ",
+      "en": "Sister",
+      "es": "Hermana",
+      "root": "ǥo'θ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "sister",
+        "hermana"
+      ]
+    },
+    {
+      "phyrexian": "klesk",
+      "ipa": "klesk",
+      "guide": "klesk",
+      "plural": "kleesk",
+      "en": "Snow",
+      "es": "Nieve",
+      "root": "klesk",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "snow",
+        "nieve"
+      ]
+    },
+    {
+      "phyrexian": "weɢw",
+      "ipa": "weɢw",
+      "guide": "weGw",
+      "plural": null,
+      "en": "Soft",
+      "es": "Suave / Blando",
+      "root": "weɢw",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "soft",
+        "suave",
+        "blando"
+      ]
+    },
+    {
+      "phyrexian": "'eǆe't",
+      "ipa": "ʔedʒeʔt",
+      "guide": "'edzhe't",
+      "plural": "'eǆe't",
+      "en": "Song",
+      "es": "Canción / Canto",
+      "root": "ǆe't",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "song",
+        "canción",
+        "cancion",
+        "canto"
+      ]
+    },
+    {
+      "phyrexian": "ɴŋexx",
+      "ipa": "ʔɴŋexx",
+      "guide": "'Nngexx",
+      "plural": "'ɴŋeexx",
+      "en": "Source",
+      "es": "Fuente / Origen",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "source",
+        "fuente",
+        "origen"
+      ]
+    },
+    {
+      "phyrexian": "pihš",
+      "ipa": "pihʃ",
+      "guide": "pihsh",
+      "plural": null,
+      "en": "Speak",
+      "es": "Hablar",
+      "root": "pihš",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "speak",
+        "hablar"
+      ]
+    },
+    {
+      "phyrexian": "naķmpihš",
+      "ipa": "nakʰmpihʃ",
+      "guide": "nakhmpihsh",
+      "plural": "naķmpiihš",
+      "en": "Speaker",
+      "es": "Orador / Hablante",
+      "root": "naķm,pihš",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "speaker",
+        "orador",
+        "hablante"
+      ]
+    },
+    {
+      "phyrexian": "na'istz",
+      "ipa": "naʔistz",
+      "guide": "na'istz",
+      "plural": "na'iistz",
+      "en": "Stone",
+      "es": "Piedra",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "stone",
+        "piedra"
+      ]
+    },
+    {
+      "phyrexian": "φə'q",
+      "ipa": "φəʔq",
+      "guide": "φuh'q",
+      "plural": "φəə'q",
+      "en": "Study",
+      "es": "Estudiar / Estudio",
+      "root": "φə'q",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "study",
+        "estudiar",
+        "estudio"
+      ]
+    },
+    {
+      "phyrexian": "'iəbniθbš",
+      "ipa": "ʔiəbniθbʃ",
+      "guide": "'iuhbnithbsh",
+      "plural": "'iəbniiθbš",
+      "en": "Synthesis",
+      "es": "Síntesis",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "synthesis",
+        "síntesis",
+        "sintesis"
+      ]
+    },
+    {
+      "phyrexian": "gẅəww",
+      "ipa": "gɯəww",
+      "guide": "goouhww",
+      "plural": null,
+      "en": "Think (inorganic)",
+      "es": "Pensar (máquina)",
+      "root": "gẅəww",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "think",
+        "inorganic",
+        "pensar",
+        "máquina",
+        "maquina"
+      ]
+    },
+    {
+      "phyrexian": "ɮirt",
+      "ipa": "ɮirt",
+      "guide": "dlirt",
+      "plural": null,
+      "en": "Think (organic)",
+      "es": "Pensar (orgánico)",
+      "root": "ɮirt",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "think",
+        "organic",
+        "pensar",
+        "orgánico",
+        "organico"
+      ]
+    },
+    {
+      "phyrexian": "šxẅonɣ",
+      "ipa": "ʃxɯonɣ",
+      "guide": "shxooongh",
+      "plural": "šxẅoonɣ",
+      "en": "Time",
+      "es": "Tiempo",
+      "root": "šxẅonɣ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "time",
+        "tiempo"
+      ]
+    },
+    {
+      "phyrexian": "naǆɢ",
+      "ipa": "nadʒɢ",
+      "guide": "nadzhG",
+      "plural": "naaǆɢ",
+      "en": "Torture",
+      "es": "Tortura",
+      "root": "naǆɢ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "torture",
+        "tortura"
+      ]
+    },
+    {
+      "phyrexian": "xušv",
+      "ipa": "xuʃv",
+      "guide": "xushv",
+      "plural": "xuušv",
+      "en": "Voice",
+      "es": "Voz",
+      "root": "xušv",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "voice",
+        "voz"
+      ]
+    },
+    {
+      "phyrexian": "bə'l",
+      "ipa": "bəʔl",
+      "guide": "buh'l",
+      "plural": "bə'l",
+      "en": "Vow",
+      "es": "Voto / Juramento",
+      "root": "bə'l",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "vow",
+        "voto",
+        "juramento"
+      ]
+    },
+    {
+      "phyrexian": "sodrm",
+      "ipa": "sodrm",
+      "guide": "sodrm",
+      "plural": "soodrm",
+      "en": "Way",
+      "es": "Camino / Vía",
+      "root": "sodrm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "way",
+        "camino",
+        "vía",
+        "via"
+      ]
+    },
+    {
+      "phyrexian": "xweq",
+      "ipa": "xweq",
+      "guide": "xweq",
+      "plural": null,
+      "en": "Will",
+      "es": "Voluntad",
+      "root": "xweq",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "will",
+        "voluntad"
+      ]
+    },
+    {
+      "phyrexian": "θpoŋkp",
+      "ipa": "θpoŋkp",
+      "guide": "thpongkp",
+      "plural": null,
+      "en": "Worship",
+      "es": "Adorar / Culto",
+      "root": "θpoŋkp",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "worship",
+        "adorar",
+        "culto"
+      ]
+    },
+    {
+      "phyrexian": "dmənr",
+      "ipa": "dmənr",
+      "guide": "dmuhnr",
+      "plural": null,
+      "en": "Dominaria",
+      "es": "Dominaria",
+      "root": "dmənr",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "name",
+      "confidence": "solid",
+      "aliases": [
+        "dominaria"
+      ]
+    },
+    {
+      "phyrexian": "sylx",
+      "ipa": "sylx",
+      "guide": "sylx",
+      "plural": "syylx",
+      "en": "Sylex",
+      "es": "Sylex",
+      "root": "sylx",
+      "composition": "",
+      "class": "noun",
+      "native": false,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "sylex"
+      ]
+    },
+    {
+      "phyrexian": "sə'mx",
+      "ipa": "səʔmx",
+      "guide": "suh'mx",
+      "plural": "səə'mx",
+      "en": "Rule",
+      "es": "Regla / Gobernar",
+      "root": "sə'mx",
+      "composition": "",
+      "class": "noun,verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "rule",
+        "regla",
+        "gobernar"
+      ]
+    },
+    {
+      "phyrexian": "θtatlmi'l",
+      "ipa": "θtatlmiʔl",
+      "guide": "thtatlmi'l",
+      "plural": "θtatlmii'l",
+      "en": "Commandment",
+      "es": "Mandamiento",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "commandment",
+        "mandamiento"
+      ]
+    },
+    {
+      "phyrexian": "šotm",
+      "ipa": "ʃotm",
+      "guide": "shotm",
+      "plural": "šootm",
+      "en": "Apostle",
+      "es": "Apóstol",
+      "root": "šotm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "apostle",
+        "apóstol",
+        "apostol"
+      ]
+    },
+    {
+      "phyrexian": "vqitz",
+      "ipa": "vqitz",
+      "guide": "vqitz",
+      "plural": null,
+      "en": "Rise",
+      "es": "Alzarse / Surgir",
+      "root": "vqitz",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "rise",
+        "alzarse",
+        "surgir"
+      ]
+    },
+    {
+      "phyrexian": "ẅ'uzɮšķiɴţk",
+      "ipa": "ɯʔuzɮʃkʰiɴtʰk",
+      "guide": "oo'uzdlshkhiNthk",
+      "plural": null,
+      "en": "Fair Basilica",
+      "es": "Basílica Justa",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "fair basilica",
+        "basílica justa",
+        "basilica justa"
+      ]
+    },
+    {
+      "phyrexian": "ķøvxǆav'ɴt",
+      "ipa": "kʰøvxdʒavʔɴt",
+      "guide": "kheuvxdzhav'Nt",
+      "plural": null,
+      "en": "Surgical Bay",
+      "es": "Bahía Quirúrgica",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "solid",
+      "aliases": [
+        "surgical bay",
+        "bahía quirúrgica",
+        "bahia quirurgica"
+      ]
+    },
+    {
+      "phyrexian": "natlč",
+      "ipa": "natltʃ",
+      "guide": "natltsh",
+      "plural": "naatlč",
+      "en": "Face",
+      "es": "Rostro / Cara",
+      "root": "natlč",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "solid",
+      "aliases": [
+        "face",
+        "rostro",
+        "cara"
+      ]
+    },
+    {
+      "phyrexian": "'asm",
+      "ipa": "ʔasm",
+      "guide": "'asm",
+      "plural": "'aasm",
+      "en": "Decree",
+      "es": "Decreto",
+      "root": "'asm",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "decree",
+        "decreto"
+      ]
+    },
+    {
+      "phyrexian": "keqxǆuɣp",
+      "ipa": "keqxdʒuɣp",
+      "guide": "keqxdzhughp",
+      "plural": null,
+      "en": "Stun",
+      "es": "Aturdir",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "likely",
+      "aliases": [
+        "stun",
+        "aturdir"
+      ]
+    },
+    {
+      "phyrexian": "prosj",
+      "ipa": "prosj",
+      "guide": "prosj",
+      "plural": null,
+      "en": "Allow/Ignore",
+      "es": "Permitir / Ignorar",
+      "root": "prosj",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "moderate",
+      "aliases": [
+        "allow",
+        "ignore",
+        "permitir",
+        "ignorar"
+      ]
+    },
+    {
+      "phyrexian": "čɣəwθ",
+      "ipa": "tʃɣəwθ",
+      "guide": "tshghuhwth",
+      "plural": "čɣəəwθ",
+      "en": "Effect",
+      "es": "Efecto",
+      "root": "čɣəwθ",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "moderate",
+      "aliases": [
+        "effect",
+        "efecto"
+      ]
+    },
+    {
+      "phyrexian": "džəɬɢt",
+      "ipa": "dʒəɬɢt",
+      "guide": "dzhuhhlGt",
+      "plural": null,
+      "en": "Happen",
+      "es": "Suceder / Ocurrir",
+      "root": "džəɬɢt",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "moderate",
+      "aliases": [
+        "happen",
+        "suceder",
+        "ocurrir"
+      ]
+    },
+    {
+      "phyrexian": "'iitč",
+      "ipa": "ʔiittʃ",
+      "guide": "'iittsh",
+      "plural": null,
+      "en": "First",
+      "es": "Primero",
+      "root": "'ii",
+      "composition": "",
+      "class": "adverb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "likely",
+      "aliases": [
+        "first",
+        "primero"
+      ]
+    },
+    {
+      "phyrexian": "ķutč",
+      "ipa": "kʰuttʃ",
+      "guide": "khuttsh",
+      "plural": null,
+      "en": "Second",
+      "es": "Segundo",
+      "root": "ķu",
+      "composition": "",
+      "class": "adverb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "moderate",
+      "aliases": [
+        "second",
+        "segundo"
+      ]
+    },
+    {
+      "phyrexian": "ķitč",
+      "ipa": "kʰittʃ",
+      "guide": "khittsh",
+      "plural": null,
+      "en": "Third",
+      "es": "Tercero",
+      "root": "ķi",
+      "composition": "",
+      "class": "adverb",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "moderate",
+      "aliases": [
+        "third",
+        "tercero"
+      ]
+    },
+    {
+      "phyrexian": "geft",
+      "ipa": "geft",
+      "guide": "geft",
+      "plural": null,
+      "en": "Remaining",
+      "es": "Restante",
+      "root": "geft",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "moderate",
+      "aliases": [
+        "remaining",
+        "restante"
+      ]
+    },
+    {
+      "phyrexian": "kšaπɢždɒ'ķ",
+      "ipa": "kʃaπɢʒdɒ'kʰ",
+      "guide": "kshaπGzhdaw'kh",
+      "plural": null,
+      "en": "Batteskull",
+      "es": "Cráneo de batalla",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "likely",
+      "aliases": [
+        "batteskull",
+        "cráneo de batalla",
+        "craneo de batalla"
+      ]
+    },
+    {
+      "phyrexian": "ɬšeɴazv",
+      "ipa": "ɬʃeɴazv",
+      "guide": "hlsheNazv",
+      "plural": "ɬʃeɴaazv",
+      "en": "Mistake",
+      "es": "Error",
+      "root": "",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "composite",
+      "confidence": "likely",
+      "aliases": [
+        "mistake",
+        "error"
+      ]
+    },
+    {
+      "phyrexian": "'uɮč",
+      "ipa": "ʔuɮtʃ",
+      "guide": "'udltsh",
+      "plural": null,
+      "en": "Lose",
+      "es": "Perder",
+      "root": "",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "lose",
+        "perder"
+      ]
+    },
+    {
+      "phyrexian": "dlik",
+      "ipa": "dlik",
+      "guide": "dlik",
+      "plural": null,
+      "en": "Despite",
+      "es": "A pesar de",
+      "root": "dlik",
+      "composition": "",
+      "class": "noun",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "moderate",
+      "aliases": [
+        "despite",
+        "a pesar de"
+      ]
+    },
+    {
+      "phyrexian": "bytp",
+      "ipa": "bytp",
+      "guide": "bytp",
+      "plural": null,
+      "en": "False",
+      "es": "Falso",
+      "root": "bytp",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "false",
+        "falso"
+      ]
+    },
+    {
+      "phyrexian": "lu'f",
+      "ipa": "luʔf",
+      "guide": "lu'f",
+      "plural": null,
+      "en": "Power/Energize",
+      "es": "Potenciar / Energizar",
+      "root": "lu'f",
+      "composition": "",
+      "class": "verb",
+      "native": true,
+      "notes": "",
+      "type": "root",
+      "confidence": "likely",
+      "aliases": [
+        "power",
+        "energize",
+        "potenciar",
+        "energizar"
+      ]
+    },
+    {
+      "phyrexian": "xe",
+      "ipa": "xe",
+      "guide": "xe",
+      "plural": null,
+      "en": "is / are (indicative)",
+      "es": "es / son (indicativo)",
+      "root": "xe",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Indicative mood marker — opens factual statements.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "is",
+        "are",
+        "be",
+        "ser",
+        "estar",
+        "es",
+        "son",
+        "indicative"
+      ]
+    },
+    {
+      "phyrexian": "xə",
+      "ipa": "xə",
+      "guide": "xuh",
+      "plural": null,
+      "en": "do! (imperative)",
+      "es": "¡haz! (imperativo)",
+      "root": "xə",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Imperative mood marker — opens commands and decrees.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "do",
+        "must",
+        "imperative",
+        "orden",
+        "haz"
+      ]
+    },
+    {
+      "phyrexian": "ba",
+      "ipa": "ba",
+      "guide": "ba",
+      "plural": null,
+      "en": "if",
+      "es": "si (condicional)",
+      "root": "ba",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Conditional mood particle.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "if",
+        "si",
+        "whether"
+      ]
+    },
+    {
+      "phyrexian": "wa",
+      "ipa": "wa",
+      "guide": "wa",
+      "plural": null,
+      "en": "when / whenever",
+      "es": "cuando / siempre que",
+      "root": "wa",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Temporal conditional particle.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "when",
+        "whenever",
+        "cuando",
+        "siempre"
+      ]
+    },
+    {
+      "phyrexian": "pi",
+      "ipa": "pi",
+      "guide": "pi",
+      "plural": null,
+      "en": "may / can",
+      "es": "puede / poder",
+      "root": "pi",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Permissive / potential mood marker.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "may",
+        "can",
+        "could",
+        "puede",
+        "puedo",
+        "poder"
+      ]
+    },
+    {
+      "phyrexian": "ni",
+      "ipa": "ni",
+      "guide": "ni",
+      "plural": null,
+      "en": "not / no",
+      "es": "no (negación)",
+      "root": "ni",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Negation particle.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "not",
+        "no",
+        "never",
+        "nunca",
+        "sin",
+        "without"
+      ]
+    },
+    {
+      "phyrexian": "ta",
+      "ipa": "ta",
+      "guide": "ta",
+      "plural": null,
+      "en": "was / were (past narrative)",
+      "es": "fue / era (pasado narrativo)",
+      "root": "ta",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Past-narrative tense marker (as in Phyrexian Scriptures).",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "was",
+        "were",
+        "did",
+        "fue",
+        "era",
+        "habia",
+        "past"
+      ]
+    },
+    {
+      "phyrexian": "ko",
+      "ipa": "ko",
+      "guide": "ko",
+      "plural": null,
+      "en": "will / shall (future)",
+      "es": "será / futuro",
+      "root": "ko",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Future / inevitability marker.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "will",
+        "shall",
+        "future",
+        "sera",
+        "seran",
+        "va"
+      ]
+    },
+    {
+      "phyrexian": "ka",
+      "ipa": "ka",
+      "guide": "ka",
+      "plural": null,
+      "en": "must",
+      "es": "debe / deber",
+      "root": "ka",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Obligative mood marker.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "must",
+        "should",
+        "debe",
+        "deber",
+        "hay que"
+      ]
+    },
+    {
+      "phyrexian": "lo",
+      "ipa": "lo",
+      "guide": "lo",
+      "plural": null,
+      "en": "or",
+      "es": "o",
+      "root": "lo",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Disjunction particle.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "or",
+        "o",
+        "u"
+      ]
+    },
+    {
+      "phyrexian": "na",
+      "ipa": "na",
+      "guide": "na",
+      "plural": null,
+      "en": "and",
+      "es": "y / e",
+      "root": "na",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Conjunction particle.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "and",
+        "y",
+        "e",
+        "with",
+        "con"
+      ]
+    },
+    {
+      "phyrexian": "pe",
+      "ipa": "pe",
+      "guide": "pe",
+      "plural": null,
+      "en": "all / every",
+      "es": "todo / todos",
+      "root": "pe",
+      "composition": "",
+      "class": "adjective",
+      "native": true,
+      "notes": "Universal quantifier (\"All Will Be One\").",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "all",
+        "every",
+        "everything",
+        "everyone",
+        "todo",
+        "todos",
+        "toda",
+        "todas"
+      ]
+    },
+    {
+      "phyrexian": "θi",
+      "ipa": "θi",
+      "guide": "thi",
+      "plural": null,
+      "en": "this / that",
+      "es": "este / esto / ese",
+      "root": "θi",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Demonstrative particle.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "this",
+        "that",
+        "these",
+        "those",
+        "este",
+        "esta",
+        "esto",
+        "ese",
+        "esa",
+        "eso"
+      ]
+    },
+    {
+      "phyrexian": "mə",
+      "ipa": "mə",
+      "guide": "muh",
+      "plural": null,
+      "en": "in / into / to",
+      "es": "en / hacia / a",
+      "root": "mə",
+      "composition": "",
+      "class": "preposition",
+      "native": true,
+      "notes": "Locative / directional particle.",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "in",
+        "into",
+        "to",
+        "at",
+        "from",
+        "en",
+        "a",
+        "hacia",
+        "de",
+        "desde",
+        "para"
+      ]
+    },
+    {
+      "phyrexian": "ke",
+      "ipa": "ke",
+      "guide": "ke",
+      "plural": null,
+      "en": "of / collective",
+      "es": "de / colectivo",
+      "root": "ke",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Collective / possessive prefix (e.g. keθəɢð = world, collection of lands).",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "of",
+        "de",
+        "del"
+      ]
+    },
+    {
+      "phyrexian": "əx",
+      "ipa": "əx",
+      "guide": "uhx",
+      "plural": null,
+      "en": "un- / non- / opposite",
+      "es": "des- / in- / opuesto",
+      "root": "əx",
+      "composition": "",
+      "class": "particle",
+      "native": true,
+      "notes": "Antonym / inversion prefix (e.g. əxtunm = impurity).",
+      "type": "particle",
+      "confidence": "solid",
+      "aliases": [
+        "un",
+        "non",
+        "anti",
+        "against",
+        "contra"
+      ]
+    },
+    {
+      "phyrexian": "xə šdeχd",
+      "ipa": "xə ʃdeχd",
+      "guide": "xuh shdekhd",
+      "plural": null,
+      "en": "Hello / Welcome",
+      "es": "Hola / Bienvenido",
+      "root": "xə šdeχd",
+      "composition": "",
+      "class": "phrase",
+      "native": true,
+      "notes": "Imperative greeting: \"Be welcomed!\"",
+      "type": "phrase",
+      "confidence": "solid",
+      "aliases": [
+        "hello",
+        "hi",
+        "greetings",
+        "hola",
+        "saludos",
+        "bienvenido",
+        "bienvenida"
+      ]
+    },
+    {
+      "phyrexian": "xe pe φyrx 'ii",
+      "ipa": "xe pe ɸyrx ʔii",
+      "guide": "xe pe fyrx 'ii",
+      "plural": null,
+      "en": "All Will Be One",
+      "es": "Todos Seremos Uno",
+      "root": "xe pe φyrx 'ii",
+      "composition": "",
+      "class": "phrase",
+      "native": true,
+      "notes": "Iconic mantra of New Phyrexia.",
+      "type": "phrase",
+      "confidence": "solid",
+      "aliases": [
+        "all will be one",
+        "todos seremos uno",
+        "todo sera uno"
+      ]
+    },
+    {
+      "phyrexian": "xə 'ečel' mə φyrxkeθəɢð",
+      "ipa": "xə ʔetʃelʔ mə ɸyrxkeθəɢð",
+      "guide": "xuh 'etshel' muh fyrxkethuhGdh",
+      "plural": null,
+      "en": "Glory to Phyrexia",
+      "es": "Gloria a Pirexia",
+      "root": "xə 'ečel' mə φyrxkeθəɢð",
+      "composition": "",
+      "class": "phrase",
+      "native": true,
+      "notes": "Ceremonial Phyrexian salute.",
+      "type": "phrase",
+      "confidence": "solid",
+      "aliases": [
+        "glory to phyrexia",
+        "gloria a pirexia",
+        "gloria a phyrexia"
+      ]
+    },
+    {
+      "phyrexian": "šχa'θ jɒ'gmo'θ jɒ'gmo'yθ",
+      "ipa": "ʃχaʔθ jɒʔgmoʔθ jɒʔgmoʔyθ",
+      "guide": "shkha'th jaw'gmo'th jaw'gmo'yth",
+      "plural": null,
+      "en": "Great Yawgmoth, Father of Machines",
+      "es": "Gran Yawgmoth, Padre de las Máquinas",
+      "root": "šχa'θ jɒ'gmo'θ jɒ'gmo'yθ",
+      "composition": "",
+      "class": "phrase",
+      "native": true,
+      "notes": "From the Phyrexian Scriptures.",
+      "type": "phrase",
+      "confidence": "solid",
+      "aliases": [
+        "yawgmoth father of machines",
+        "padre de las maquinas"
+      ]
+    }
+  ]
+}

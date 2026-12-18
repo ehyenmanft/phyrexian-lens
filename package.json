@@ -1,0 +1,18 @@
+{
+  "name": "phyrexian-lens",
+  "version": "1.0.0",
+  "description": "Bidirectional Phyrexian Language Translator (ES/EN <-> Phyrexian) with Google Lens-style camera scanner, vertical/horizontal WotC script rendering, and Android APK.",
+  "scripts": {
+    "build:lexicon": "node scripts/build-lexicon.js",
+    "serve": "npx serve www",
+    "cap:sync": "npx cap sync android"
+  },
+  "license": "GPL-3.0",
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

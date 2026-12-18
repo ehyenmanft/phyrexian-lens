@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Phyrexian Lens</string>
+    <string name="title_activity_main">Phyrexian Lens</string>
+    <string name="package_name">com.phyrexian.lens</string>
+    <string name="custom_url_scheme">com.phyrexian.lens</string>
+</resources>

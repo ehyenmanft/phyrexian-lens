@@ -1,0 +1,18 @@
+{
+  "name": "Phyrexian Lens — Traductor Compleat",
+  "short_name": "Phyrexian Lens",
+  "description": "Traductor bidireccional ES/EN ⇄ Phyrexiano (Magic: The Gathering) con escáner de cámara estilo Google Lens.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#08080b",
+  "theme_color": "#e11d48",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
