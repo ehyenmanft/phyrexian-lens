@@ -53,6 +53,22 @@ button, input, textarea, label.secondary-btn, label.ctrl-btn, .file-label {
 
 .hidden { display: none !important; }
 
+.phy-svg {
+  width: 22px;
+  height: 22px;
+  display: inline-block;
+  vertical-align: middle;
+}
+.inline-phy {
+  width: 15px;
+  height: 15px;
+  margin-top: -2px;
+}
+.reticle-phy {
+  width: 42px;
+  height: 42px;
+}
+
 /* ==================== GOTHIC CATHEDRAL STAINED-GLASS HERO ==================== */
 .cathedral-hero {
   position: relative;

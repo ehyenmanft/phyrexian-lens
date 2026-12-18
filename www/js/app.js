@@ -210,14 +210,16 @@ async function runDeepOracleTranslate() {
   }
 }
 
+const PHY_ICON_SVG = '<svg class="phy-svg inline-phy" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3 L36 14 L35 50 L32 61 L29 50 L28 14 Z" fill="currentColor"/><path d="M32 13 C20.5 13 13 21.5 13 32 C13 42.5 20.5 51 32 51 C43.5 51 51 42.5 51 32 C51 21.5 43.5 13 32 13 Z M32 20 C39.2 20 44 25.2 44 32 C44 38.8 39.2 44 32 44 C24.8 44 20 38.8 20 32 C20 25.2 24.8 20 32 20 Z" fill="currentColor"/></svg>';
+
 function updateDirectionUI() {
   if (state.direction === 'to-phyrexian') {
     $('source-lang-label').textContent = 'Español / English';
-    $('target-lang-label').textContent = 'Phyrexiano (Φ)';
+    $('target-lang-label').innerHTML = `Phyrexiano ${PHY_ICON_SVG}`;
     $('input-hint').textContent = 'Texto de entrada (ES / EN)';
     $('translator-input').placeholder = "Ej: Todos seremos uno / Great Yawgmoth, Father of Machines";
   } else {
-    $('source-lang-label').textContent = 'Phyrexiano (Φ)';
+    $('source-lang-label').innerHTML = `Phyrexiano ${PHY_ICON_SVG}`;
     $('target-lang-label').textContent = 'Español / English';
     $('input-hint').textContent = 'Glifos Phyrexianos';
     $('translator-input').placeholder = "Ej: ^xe pe φyrx 'ii. / φyrxkeθəɢð / jɒ'gmo'θ";
@@ -270,6 +272,56 @@ function buildGlyphKeyboard(containerEl, targetInputEl, onAfterInsert) {
  *   - aceite  : Glistening Phyrexian Oil Engraved on Stone
  *   - maquina : Laser-Etched Brushed Metal Armor Plate
  */
+/**
+ * Draw authentic Magic: The Gathering Phyrexian Symbol (NOT Greek Phi)
+ * Tapered vertical obsidian/gold spear piercing a bold Phyrexian ring.
+ */
+function drawPhyrexianSymbol(ctx, cx, cy, size, opts = {}) {
+  const { fill = '#f5dc93', stroke = null, strokeWidth = 2.5, shadowColor = null, shadowBlur = 0 } = opts;
+  ctx.save();
+  ctx.translate(cx, cy);
+  const rOuter = size * 0.44;
+  const rInner = size * 0.27;
+  const spearHalfH = size * 0.72;
+  const spearHalfW = size * 0.085;
+
+  if (shadowColor && shadowBlur) {
+    ctx.shadowColor = shadowColor;
+    ctx.shadowBlur = shadowBlur;
+  }
+
+  // Outer-to-inner Phyrexian ring with subtle top/bottom taper
+  ctx.beginPath();
+  ctx.arc(0, 0, rOuter, 0, Math.PI * 2, false);
+  ctx.arc(0, 0, rInner, 0, Math.PI * 2, true);
+  ctx.closePath();
+  ctx.fillStyle = fill;
+  ctx.fill();
+  if (stroke) {
+    ctx.strokeStyle = stroke;
+    ctx.lineWidth = strokeWidth;
+    ctx.stroke();
+  }
+
+  // Sharp tapered Phyrexian vertical spear piercing through the ring
+  ctx.beginPath();
+  ctx.moveTo(0, -spearHalfH);
+  ctx.lineTo(spearHalfW, -spearHalfH * 0.62);
+  ctx.lineTo(spearHalfW * 0.82, spearHalfH * 0.62);
+  ctx.lineTo(0, spearHalfH);
+  ctx.lineTo(-spearHalfW * 0.82, spearHalfH * 0.62);
+  ctx.lineTo(-spearHalfW, -spearHalfH * 0.62);
+  ctx.closePath();
+  ctx.fillStyle = fill;
+  ctx.fill();
+  if (stroke) {
+    ctx.strokeStyle = stroke;
+    ctx.lineWidth = strokeWidth;
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
 function wrapCanvasLines(ctx, text, maxWidth) {
   const words = (text || '').split(' ');
   const lines = [];
@@ -369,8 +421,10 @@ async function renderVitralCanvas(styleName) {
     ctx.strokeStyle = '#c89b3c'; ctx.lineWidth = 6; ctx.strokeRect(42, 42, w - 84, h - 84);
     ctx.strokeStyle = 'rgba(245, 220, 147, 0.4)'; ctx.lineWidth = 2; ctx.strokeRect(58, 58, w - 116, h - 116);
 
-    ctx.fillStyle = '#f5dc93'; ctx.font = 'bold 42px Georgia, serif'; ctx.textAlign = 'center';
-    ctx.fillText('❖  Φ  ❖', w / 2, 648);
+    ctx.fillStyle = '#f5dc93'; ctx.font = 'bold 30px Georgia, serif'; ctx.textAlign = 'center';
+    ctx.fillText('❖', w / 2 - 74, 650);
+    ctx.fillText('❖', w / 2 + 74, 650);
+    drawPhyrexianSymbol(ctx, w / 2, 640, 62, { fill: '#f5dc93', stroke: '#9f1239', strokeWidth: 2, shadowColor: 'rgba(245, 220, 147, 0.55)', shadowBlur: 14 });
 
     ctx.fillStyle = '#f7f0e4';
     ctx.shadowColor = 'rgba(245, 220, 147, 0.6)'; ctx.shadowBlur = 24;
@@ -398,11 +452,10 @@ async function renderVitralCanvas(styleName) {
     ctx.strokeStyle = 'rgba(230,225,215,0.26)'; ctx.lineWidth = 3; ctx.strokeRect(58, 58, w - 116, h - 116);
     ctx.strokeStyle = 'rgba(0,0,0,0.5)'; ctx.lineWidth = 2; ctx.strokeRect(76, 76, w - 152, h - 152);
 
-    // Carved stone Phi emblem at top
+    // Carved stone Phyrexian emblem at top
     ctx.textAlign = 'center';
-    ctx.font = 'bold 120px Georgia, serif';
-    ctx.fillStyle = 'rgba(255,255,255,0.22)'; ctx.fillText('Φ', w / 2 + 3, 253);
-    ctx.fillStyle = '#121114'; ctx.fillText('Φ', w / 2, 250);
+    drawPhyrexianSymbol(ctx, w / 2 + 4, 214, 130, { fill: 'rgba(235, 230, 220, 0.24)' });
+    drawPhyrexianSymbol(ctx, w / 2, 210, 130, { fill: '#111013', stroke: 'rgba(0,0,0,0.85)', strokeWidth: 3 });
 
     // Chiseled Phyrexian script (embossed/engraved depth effect)
     ctx.font = '82px PhiNormal, serif';
@@ -461,16 +514,13 @@ async function renderVitralCanvas(styleName) {
     ctx.strokeStyle = 'rgba(56, 189, 248, 0.25)'; ctx.lineWidth = 4; ctx.strokeRect(44, 44, w - 88, h - 88);
     ctx.strokeStyle = 'rgba(225, 29, 72, 0.32)'; ctx.lineWidth = 2; ctx.strokeRect(58, 58, w - 116, h - 116);
 
-    // Iridescent Oil Phi emblem
+    // Iridescent Oil Phyrexian emblem
     ctx.textAlign = 'center';
-    const phiGrad = ctx.createLinearGradient(w / 2 - 60, 150, w / 2 + 60, 280);
+    const phiGrad = ctx.createLinearGradient(w / 2 - 60, 140, w / 2 + 60, 290);
     phiGrad.addColorStop(0, '#38bdf8');
     phiGrad.addColorStop(0.5, '#c084fc');
     phiGrad.addColorStop(1, '#f43f5e');
-    ctx.font = 'bold 118px Georgia, serif';
-    ctx.fillStyle = '#040406'; ctx.shadowColor = 'rgba(192, 132, 252, 0.55)'; ctx.shadowBlur = 24;
-    ctx.fillText('Φ', w / 2, 260);
-    ctx.strokeStyle = phiGrad; ctx.lineWidth = 2.5; ctx.strokeText('Φ', w / 2, 260);
+    drawPhyrexianSymbol(ctx, w / 2, 218, 132, { fill: '#040406', stroke: phiGrad, strokeWidth: 3.2, shadowColor: 'rgba(192, 132, 252, 0.6)', shadowBlur: 24 });
 
     // Glossy oil-on-stone Phyrexian calligraphy
     ctx.font = '82px PhiNormal, serif';
@@ -530,9 +580,8 @@ async function renderVitralCanvas(styleName) {
     ctx.beginPath(); ctx.moveTo(90, h - 320); ctx.lineTo(w - 90, h - 320); ctx.stroke();
 
     ctx.textAlign = 'center';
-    ctx.font = 'bold 112px sans-serif';
-    ctx.fillStyle = '#e2e8f0'; ctx.shadowColor = 'rgba(244, 63, 94, 0.5)'; ctx.shadowBlur = 18;
-    ctx.fillText('Φ', w / 2, 255);
+    drawPhyrexianSymbol(ctx, w / 2 + 3, 217, 128, { fill: '#090b0e' });
+    drawPhyrexianSymbol(ctx, w / 2, 214, 128, { fill: '#e2e8f0', stroke: '#f43f5e', strokeWidth: 2, shadowColor: 'rgba(244, 63, 94, 0.5)', shadowBlur: 18 });
 
     // Laser-etched metallic Phyrexian script
     ctx.font = '82px PhiNormal, serif';
@@ -550,7 +599,7 @@ async function renderVitralCanvas(styleName) {
     ctx.shadowBlur = 0;
     ctx.fillStyle = '#fb7185'; ctx.font = '26px monospace'; ctx.fillText(orthoText, w / 2, h - 250);
     ctx.fillStyle = '#e2e8f0'; ctx.font = '600 32px monospace'; ctx.fillText(quoteText, w / 2, h - 184);
-    ctx.fillStyle = '#94a3b8'; ctx.font = '20px monospace'; ctx.fillText('ORTODOXIA MAQUINAL · GRABADO SOBRE METAL // UNIT-Φ', w / 2, h - 98);
+    ctx.fillStyle = '#94a3b8'; ctx.font = '20px monospace'; ctx.fillText('ORTODOXIA MAQUINAL · GRABADO SOBRE METAL // PHYREXIA', w / 2, h - 98);
   }
 
   const dataUrl = c.toDataURL('image/png');
