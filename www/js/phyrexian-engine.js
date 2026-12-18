@@ -630,7 +630,7 @@ class PhyrexianEngine {
       moodParticle = { source: '[indicative]', phyrexian: 'xe', ipa: 'xe', en: '(indicative)', es: '(indicativo)', status: 'particle', class: 'particle' };
     }
 
-    const rawWords = raw.split(/\s+/).filter(Boolean);
+    const rawWords = raw.replace(/\([^)]*\)/g, ' ').replace(/\//g, ' ').split(/\s+/).filter(Boolean);
     const tokens = [];
     if (moodParticle) tokens.push(moodParticle);
 
@@ -695,8 +695,8 @@ class PhyrexianEngine {
       en: raw,
       es: raw,
       notes: ratio === 1
-        ? '100% attested Phyrexian vocabulary & grammar.'
-        : `${Math.round(ratio * 100)}% attested Phyrexian roots; remaining terms adapted via WotC loanword phonology.`,
+        ? '100% vocabulario y gramática Phyrexiana oficial.'
+        : `${Math.round(ratio * 100)}% raíces Phyrexianas oficiales; el resto adaptado fonéticamente.`,
       tokens,
       attestedRatio: ratio
     };
@@ -731,8 +731,40 @@ class PhyrexianEngine {
       }
     }
 
-    // 2. Token-by-token Phyrexian orthography decoding
+    // 2. Check canonical Phyrexian phrases for clean round-trip translation
     const cleaned = raw.replace(/[\^.,!?|]/g, ' ').replace(/\s+/g, ' ').trim();
+    const normPhi = cleaned.toLowerCase();
+    for (const fp of FAMOUS_PHRASES) {
+      if (fp.phyrexian.toLowerCase() === normPhi) {
+        const parts = fp.phyrexian.split(/\s+/).map(p => {
+          const e = this.byPhyrexian.get(p) || this.byPlural.get(p);
+          return {
+            source: p,
+            phyrexian: p,
+            ipa: e ? e.ipa : p,
+            en: e ? e.en : p,
+            es: e ? e.es : p,
+            status: e && e.type === 'particle' ? 'particle' : 'attested',
+            class: e ? e.class : 'root'
+          };
+        });
+        return {
+          direction: 'from-phyrexian',
+          input: raw,
+          phyrexian: fp.phyrexian,
+          script: this.formatScript(fp.phyrexian),
+          ipa: fp.ipa,
+          guide: ipaToGuide(fp.ipa),
+          en: fp.en,
+          es: fp.es,
+          notes: 'Frase canónica oficial de Nueva Pirexia.',
+          tokens: parts,
+          attestedRatio: 1
+        };
+      }
+    }
+
+    // 3. Token-by-token Phyrexian orthography decoding
     const parts = cleaned.split(/\s+/).filter(Boolean);
     const tokens = [];
 
@@ -787,8 +819,21 @@ class PhyrexianEngine {
       }
     }
 
-    const enSentence = tokens.map(t => t.en).join(' ');
-    const esSentence = tokens.map(t => t.es).join(' ');
+    const cleanGloss = (str) => (str || '')
+      .replace(/\([^)]*\)/g, '')
+      .split('/')[0]
+      .trim();
+
+    const enSentence = tokens
+      .filter(t => t.status !== 'particle' || !['xe', 'xə'].includes(t.phyrexian))
+      .map(t => cleanGloss(t.en))
+      .filter(Boolean)
+      .join(' ');
+    const esSentence = tokens
+      .filter(t => t.status !== 'particle' || !['xe', 'xə'].includes(t.phyrexian))
+      .map(t => cleanGloss(t.es))
+      .filter(Boolean)
+      .join(' ');
     const ipaString = tokens.map(t => t.ipa).join(' ');
     const attestedCount = tokens.filter(t => t.status !== 'unknown').length;
     const ratio = tokens.length ? attestedCount / tokens.length : 0;
@@ -800,9 +845,9 @@ class PhyrexianEngine {
       script: this.formatScript(cleaned),
       ipa: ipaString,
       guide: ipaToGuide(ipaString),
-      en: enSentence,
-      es: esSentence,
-      notes: `${attestedCount}/${tokens.length} Phyrexian morphemes identified in lexicon.`,
+      en: enSentence || tokens.map(t => t.en).join(' '),
+      es: esSentence || tokens.map(t => t.es).join(' '),
+      notes: `${attestedCount}/${tokens.length} morfemas Phyrexianos identificados en el léxico.`,
       tokens,
       attestedRatio: ratio
     };

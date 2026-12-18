@@ -214,13 +214,13 @@ const PHY_ICON_SVG = '<svg class="phy-svg inline-phy" viewBox="0 0 64 64" aria-h
 
 function updateDirectionUI() {
   if (state.direction === 'to-phyrexian') {
-    $('source-lang-label').textContent = 'Español / English';
+    $('source-lang-label').textContent = 'Español · EN';
     $('target-lang-label').innerHTML = `Phyrexiano ${PHY_ICON_SVG}`;
     $('input-hint').textContent = 'Texto de entrada (ES / EN)';
     $('translator-input').placeholder = "Ej: Todos seremos uno / Great Yawgmoth, Father of Machines";
   } else {
     $('source-lang-label').innerHTML = `Phyrexiano ${PHY_ICON_SVG}`;
-    $('target-lang-label').textContent = 'Español / English';
+    $('target-lang-label').textContent = 'Español · EN';
     $('input-hint').textContent = 'Glifos Phyrexianos';
     $('translator-input').placeholder = "Ej: ^xe pe φyrx 'ii. / φyrxkeθəɢð / jɒ'gmo'θ";
   }
