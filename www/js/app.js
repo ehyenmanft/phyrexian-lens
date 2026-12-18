@@ -674,6 +674,141 @@ function initVitralModal() {
 }
 
 // ==================== OCULUS / CAMERA ====================
+function renderLensResult(res) {
+  state.lastARResult = res;
+  const card = $('lens-ar-card');
+  card.classList.remove('hidden');
+
+  // Badge label by mode & direction
+  let badgeText = 'OCULUS TRADUCTOR';
+  if (res.mode === 'oracle-vision') {
+    const dirLabel = res.direction === 'to-phyrexian' ? 'TEXTO → PHYREXIANO' : 'PHYREXIANO → ES/EN';
+    badgeText = `ORÁCULO · ${dirLabel}`;
+  } else if (res.mode === 'offline-ocr') {
+    badgeText = 'OCR LOCAL · CARACTERES SEPARADOS';
+  } else if (res.mode === 'no-text') {
+    badgeText = 'ORÁCULO · SIN TEXTO LEGIBLE';
+  } else if (res.mode === 'offline-glyphs') {
+    badgeText = 'DECODIFICADO';
+  } else if (res.mode === 'corpus') {
+    badgeText = `CARTA LOCAL · ${res.card_name || 'MTG'}`;
+  } else {
+    badgeText = 'MODO OFFLINE';
+  }
+  $('ar-badge').textContent = badgeText;
+
+  $('ar-script').textContent = res.script || '';
+  $('ar-script').classList.toggle('hidden', !res.script);
+
+  // Orthography + IPA readout
+  const orthoRow = $('ar-ortho-row');
+  if (res.phyrexian_orthography) {
+    orthoRow.classList.remove('hidden');
+    $('ar-ortho').textContent = res.phyrexian_orthography;
+    $('ar-ipa').textContent = res.ipa ? `/${res.ipa}/${res.guide ? ` · ${res.guide}` : ''}` : '';
+  } else {
+    orthoRow.classList.add('hidden');
+  }
+
+  $('ar-es').textContent = res.translation_es || res.es || '';
+  $('ar-en').textContent = res.translation_en || res.en || '';
+  $('ar-notes').textContent = [res.card_name ? `Carta: ${res.card_name}` : '', res.breakdown || ''].filter(Boolean).join(' · ');
+
+  // Separated individual characters strip
+  const charsSection = $('ar-chars-section');
+  const charsStrip = $('ar-chars-strip');
+  charsStrip.innerHTML = '';
+  const chars = res.characters || [];
+  if (chars.length > 0) {
+    charsSection.classList.remove('hidden');
+    const segNote = res.segmentedCount ? ` (${res.segmentedCount} cajas en foto)` : '';
+    $('ar-chars-count').textContent = `${chars.length} caracteres${segNote}`;
+    let lastWordIdx = 0;
+    chars.forEach((c, idx) => {
+      if (idx > 0 && c.wordIndex !== lastWordIdx) {
+        const sep = document.createElement('span');
+        sep.className = 'ar-word-sep';
+        sep.title = 'Separador de palabra';
+        sep.textContent = '|';
+        charsStrip.appendChild(sep);
+        lastWordIdx = c.wordIndex;
+      }
+      const tile = document.createElement('button');
+      tile.type = 'button';
+      tile.className = 'ar-char-tile';
+      tile.title = `${c.name} (/${c.ipa}/) — Toca para escuchar`;
+      tile.innerHTML = `
+        <span class="ar-char-idx">${idx + 1}</span>
+        <span class="ar-char-phi">${c.ch}</span>
+        <span class="ar-char-lat">${c.ch}</span>
+        <span class="ar-char-ipa">/${c.ipa}/</span>
+      `;
+      tile.addEventListener('click', () => {
+        synth.speak(c.ch);
+        showToast(`Glifo #${idx + 1}: "${c.ch}" (/${c.ipa}/ · ${c.name})`);
+      });
+      charsStrip.appendChild(tile);
+    });
+  } else {
+    charsSection.classList.add('hidden');
+  }
+
+  // Separated words / morphemes breakdown
+  const morphSection = $('ar-morphemes-section');
+  const morphList = $('ar-morpheme-list');
+  morphList.innerHTML = '';
+  const tokens = res.tokens || [];
+  if (tokens.length > 0) {
+    morphSection.classList.remove('hidden');
+    for (const tok of tokens) {
+      const pill = document.createElement('div');
+      pill.className = `morpheme-pill ${tok.status || 'attested'}`;
+      pill.title = tok.notes || tok.class || '';
+      pill.innerHTML = `
+        <span class="m-glyph">${tok.phyrexian}</span>
+        <span class="m-ortho">${tok.phyrexian}</span>
+        <span class="m-gloss">${tok.es || tok.en}</span>
+      `;
+      morphList.appendChild(pill);
+    }
+  } else {
+    morphSection.classList.add('hidden');
+  }
+
+  // Render offline suggested MTG card chips when offline
+  const matchBox = $('ar-offline-matches');
+  matchBox.innerHTML = '';
+  if (res.offlineMatches && res.offlineMatches.length) {
+    matchBox.classList.remove('hidden');
+    for (const c of res.offlineMatches) {
+      const btn = document.createElement('button');
+      btn.className = 'chip';
+      btn.textContent = `🃏 ${c.name}`;
+      btn.addEventListener('click', () => {
+        const tr = engine.translateToPhyrexian(c.english.split('.')[0]);
+        const ortho = tr ? tr.phyrexian : '';
+        renderLensResult({
+          mode: 'corpus',
+          direction: 'from-phyrexian',
+          card_name: c.name,
+          phyrexian_orthography: ortho,
+          script: tr ? tr.script : '',
+          ipa: tr ? tr.ipa : '',
+          guide: tr ? tr.guide : '',
+          translation_es: c.english,
+          translation_en: c.notes || '',
+          breakdown: c.breakdown,
+          characters: lens ? lens.buildCharacterSeparation(ortho) : [],
+          tokens: tr ? tr.tokens : []
+        });
+      });
+      matchBox.appendChild(btn);
+    }
+  } else {
+    matchBox.classList.add('hidden');
+  }
+}
+
 function initLens() {
   lens = new window.PhyrexianLens(engine, {
     onStatus: (msg) => {
@@ -681,48 +816,7 @@ function initLens() {
     },
     onResult: (res) => {
       $('lens-beam').classList.add('hidden');
-      state.lastARResult = res;
-      const card = $('lens-ar-card');
-      card.classList.remove('hidden');
-      $('ar-badge').textContent = res.mode === 'oracle-vision'
-        ? `ORÁCULO VISUAL · ${(res.confidence || 'OK').toUpperCase()}`
-        : 'MODO OFFLINE';
-      $('ar-script').textContent = res.script || '';
-      $('ar-es').textContent = res.translation_es || res.es || '';
-      $('ar-en').textContent = res.translation_en || res.en || '';
-      $('ar-notes').textContent = [res.card_name ? `Carta: ${res.card_name}` : '', res.breakdown || ''].filter(Boolean).join(' · ');
-
-      // Render offline suggested MTG card chips when offline
-      const matchBox = $('ar-offline-matches');
-      matchBox.innerHTML = '';
-      if (res.offlineMatches && res.offlineMatches.length) {
-        matchBox.classList.remove('hidden');
-        for (const c of res.offlineMatches) {
-          const btn = document.createElement('button');
-          btn.className = 'chip';
-          btn.textContent = `🃏 ${c.name}`;
-          btn.addEventListener('click', () => {
-            const tr = engine.translateToPhyrexian(c.english.split('.')[0]);
-            state.lastARResult = {
-              mode: 'corpus',
-              card_name: c.name,
-              phyrexian_orthography: tr ? tr.phyrexian : '',
-              script: tr ? tr.script : '',
-              translation_es: c.english,
-              translation_en: c.notes || '',
-              breakdown: c.breakdown
-            };
-            $('ar-badge').textContent = `CARTA LOCAL · ${c.name}`;
-            $('ar-script').textContent = tr ? tr.script : '';
-            $('ar-es').textContent = c.english;
-            $('ar-en').textContent = c.notes || '';
-            $('ar-notes').textContent = c.breakdown || '';
-          });
-          matchBox.appendChild(btn);
-        }
-      } else {
-        matchBox.classList.add('hidden');
-      }
+      renderLensResult(res);
     }
   });
 
@@ -749,7 +843,7 @@ function initLens() {
       lens.captureFromCamera();
     }
     if (!lens.lastImageDataUrl) {
-      showToast('Abre la cámara o sube una imagen primero.');
+      showToast('Abre la cámara, toma una foto o sube una imagen primero.');
       return;
     }
     $('lens-beam').classList.remove('hidden');
@@ -769,20 +863,46 @@ function initLens() {
 
   $('lens-file-input').addEventListener('change', handleFile);
   $('lens-file-input-2').addEventListener('change', handleFile);
+  const camInput = $('lens-camera-input');
+  if (camInput) camInput.addEventListener('change', handleFile);
 
   $('btn-close-ar').addEventListener('click', () => $('lens-ar-card').classList.add('hidden'));
   $('btn-ar-speak').addEventListener('click', () => {
     if (state.lastARResult?.phyrexian_orthography) {
       synth.speak(state.lastARResult.phyrexian_orthography);
+    } else {
+      showToast('No hay inscripción Phyrexiana para pronunciar.');
+    }
+  });
+  $('btn-ar-copy').addEventListener('click', () => {
+    const r = state.lastARResult;
+    if (!r) return;
+    const parts = [
+      r.script,
+      r.phyrexian_orthography ? `${r.phyrexian_orthography}${r.ipa ? ` (/${r.ipa}/)` : ''}` : '',
+      r.translation_es ? `ES: ${r.translation_es}` : '',
+      r.translation_en ? `EN: ${r.translation_en}` : ''
+    ].filter(Boolean);
+    navigator.clipboard?.writeText(parts.join('\n')).then(() => showToast('Traducción copiada al portapapeles'));
+  });
+  $('btn-ar-retake').addEventListener('click', async () => {
+    $('lens-ar-card').classList.add('hidden');
+    if (lens.stream) {
+      await lens.resumeCamera();
+    } else {
+      await startCamHandler();
     }
   });
   $('btn-ar-send').addEventListener('click', () => {
     if (!state.lastARResult) return;
-    const text = state.lastARResult.phyrexian_orthography || state.lastARResult.translation_es || '';
+    const r = state.lastARResult;
+    const usePhi = Boolean(r.phyrexian_orthography);
+    const text = usePhi ? r.phyrexian_orthography : (r.translation_es || r.translation_en || '');
     if (text) {
+      state.direction = usePhi ? 'from-phyrexian' : 'to-phyrexian';
       $('translator-input').value = text;
       document.querySelector('.nav-tab[data-tab="translate"]').click();
-      runTranslate();
+      updateDirectionUI();
     }
   });
 
@@ -802,20 +922,19 @@ function initLens() {
     if (!val) return;
     const res = engine.translateFromPhyrexian(val);
     if (res) {
-      state.lastARResult = {
+      renderLensResult({
         mode: 'offline-glyphs',
+        direction: 'from-phyrexian',
         phyrexian_orthography: res.phyrexian,
         script: res.script,
+        ipa: res.ipa,
+        guide: res.guide,
         translation_es: res.es,
         translation_en: res.en,
-        breakdown: res.notes
-      };
-      $('lens-ar-card').classList.remove('hidden');
-      $('ar-badge').textContent = 'DECODIFICADO';
-      $('ar-script').textContent = res.script;
-      $('ar-es').textContent = res.es;
-      $('ar-en').textContent = res.en;
-      $('ar-notes').textContent = res.notes;
+        breakdown: res.notes,
+        characters: lens.buildCharacterSeparation(res.phyrexian),
+        tokens: res.tokens || []
+      });
     }
   });
 
@@ -839,21 +958,22 @@ function renderCardCorpus(query) {
       <div class="corpus-break">${c.breakdown || ''}</div>
     `;
     item.addEventListener('click', () => {
-      state.lastARResult = {
+      const tr = engine.translateToPhyrexian(c.english.split('.')[0]);
+      const ortho = tr ? tr.phyrexian : '';
+      renderLensResult({
         mode: 'corpus',
+        direction: 'from-phyrexian',
         card_name: c.name,
-        phyrexian_orthography: '',
-        script: '',
+        phyrexian_orthography: ortho,
+        script: tr ? tr.script : '',
+        ipa: tr ? tr.ipa : '',
+        guide: tr ? tr.guide : '',
         translation_es: c.english,
         translation_en: c.notes || '',
-        breakdown: c.breakdown
-      };
-      $('lens-ar-card').classList.remove('hidden');
-      $('ar-badge').textContent = `CARTA MTG · ${c.name}`;
-      $('ar-script').textContent = '';
-      $('ar-es').textContent = c.english;
-      $('ar-en').textContent = c.notes || '';
-      $('ar-notes').textContent = c.breakdown || '';
+        breakdown: c.breakdown,
+        characters: lens ? lens.buildCharacterSeparation(ortho) : [],
+        tokens: tr ? tr.tokens : []
+      });
       showToast(`Carta ${c.name} cargada`);
     });
     list.appendChild(item);

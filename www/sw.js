@@ -1,4 +1,4 @@
-const CACHE_NAME = 'codice-phyrexiano-v3';
+const CACHE_NAME = 'codice-phyrexiano-v4';
 const ASSETS = [
   './',
   './index.html',

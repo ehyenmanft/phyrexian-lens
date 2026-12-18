@@ -165,11 +165,15 @@
               <div class="lens-reticle-icon"><svg class="phy-svg reticle-phy" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3 L36 14 L35 50 L32 61 L29 50 L28 14 Z" fill="currentColor"/><path d="M32 13 C20.5 13 13 21.5 13 32 C13 42.5 20.5 51 32 51 C43.5 51 51 42.5 51 32 C51 21.5 43.5 13 32 13 Z M32 20 C39.2 20 44 25.2 44 32 C44 38.8 39.2 44 32 44 C24.8 44 20 38.8 20 32 C20 25.2 24.8 20 32 20 Z" fill="currentColor"/></svg></div>
               <div class="plaque-phyrexian small-phi">^χtena rukm.</div>
               <h3>Oculus Phyrexiano</h3>
-              <p>Apunta la cámara a una carta MTG, vitral, tatuaje o texto en Phyrexiano, o sube una imagen para decodificarla al instante.</p>
+              <p>Apunta la cámara, toma una fotografía o sube una imagen de texto Phyrexiano, cartas MTG o texto en ES/EN para reconocer, separar caracteres y traducir al instante.</p>
               <div class="lens-start-actions">
-                <button id="btn-start-cam" class="primary-btn">📷 Abrir Cámara</button>
+                <button id="btn-start-cam" class="primary-btn">📷 Cámara en Vivo</button>
                 <label class="secondary-btn file-label">
-                  🖼 Subir Imagen
+                  📸 Tomar Foto
+                  <input type="file" id="lens-camera-input" accept="image/*" capture="environment" hidden />
+                </label>
+                <label class="secondary-btn file-label">
+                  🖼 Galería
                   <input type="file" id="lens-file-input" accept="image/*" hidden />
                 </label>
               </div>
@@ -178,20 +182,44 @@
             <div id="lens-beam" class="lens-beam hidden"></div>
           </div>
 
-          <!-- Decoded Result Reliquary Panel (cleanly below viewfinder so card stays visible) -->
+          <!-- Decoded Result Reliquary Panel (Full Visual Translator with Character Separation) -->
           <div id="lens-ar-card" class="lens-ar-card hidden">
             <div class="ar-header">
-              <span id="ar-badge" class="ar-badge">OCULUS AR</span>
-              <button id="btn-close-ar" class="action-btn icon-only">✕</button>
+              <span id="ar-badge" class="ar-badge">OCULUS TRADUCTOR</span>
+              <button id="btn-close-ar" class="action-btn icon-only" title="Cerrar resultado">✕</button>
             </div>
             <div id="ar-script" class="phyrexian-script ar-script"></div>
+            <div id="ar-ortho-row" class="ar-ortho-row hidden">
+              <span id="ar-ortho" class="mono-text"></span>
+              <span id="ar-ipa" class="ar-ipa"></span>
+            </div>
             <div id="ar-es" class="ar-es"></div>
             <div id="ar-en" class="ar-en"></div>
+
+            <!-- Separated Characters Strip -->
+            <div id="ar-chars-section" class="ar-breakdown-block hidden">
+              <div class="ar-sub-header">
+                <span class="meta-label">Caracteres Reconocidos y Separados</span>
+                <span id="ar-chars-count" class="note-badge"></span>
+              </div>
+              <div id="ar-chars-strip" class="ar-chars-strip"></div>
+            </div>
+
+            <!-- Separated Words / Morphemes Translation -->
+            <div id="ar-morphemes-section" class="ar-breakdown-block hidden">
+              <div class="ar-sub-header">
+                <span class="meta-label">Traducción por Palabra / Morfema</span>
+              </div>
+              <div id="ar-morpheme-list" class="morpheme-list"></div>
+            </div>
+
             <div id="ar-notes" class="ar-notes"></div>
             <div id="ar-offline-matches" class="quick-chips hidden"></div>
             <div class="ar-actions">
               <button id="btn-ar-send" class="action-btn gold-btn">Abrir en Traductor →</button>
               <button id="btn-ar-speak" class="action-btn">🔊 Voz</button>
+              <button id="btn-ar-copy" class="action-btn">📋 Copiar</button>
+              <button id="btn-ar-retake" class="action-btn">📷 Nueva Foto</button>
             </div>
           </div>
 
