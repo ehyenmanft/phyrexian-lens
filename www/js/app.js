@@ -67,7 +67,9 @@ const state = {
   lastResult: null,
   dictCategory: 'all',
   lastARResult: null,
-  oracleOnline: false
+  oracleOnline: false,
+  vitralStyle: 'vitral',
+  lastVitralDataUrl: null
 };
 
 const $ = (id) => document.getElementById(id);
@@ -262,67 +264,19 @@ function buildGlyphKeyboard(containerEl, targetInputEl, onAfterInsert) {
 }
 
 /**
- * Export Gothic Renaissance Stained-Glass Cathedral PNG Poster
+ * Multi-Style Phyrexian Poster Renderer (1080x1350):
+ *   - vitral  : Gothic Renaissance Cathedral Stained Glass
+ *   - piedra  : Carved Monolithic Basalt Stone Tablet
+ *   - aceite  : Glistening Phyrexian Oil Engraved on Stone
+ *   - maquina : Laser-Etched Brushed Metal Armor Plate
  */
-async function exportCalligraphyPNG() {
-  if (!state.lastResult || !state.lastResult.script) {
-    showToast('Traduce una frase primero para exportar.');
-    return;
-  }
-  await document.fonts.ready;
-  const c = $('export-canvas');
-  const w = 1080, h = 1350;
-  c.width = w;
-  c.height = h;
-  const ctx = c.getContext('2d');
-
-  const grad = ctx.createRadialGradient(w / 2, h * 0.45, 90, w / 2, h / 2, 900);
-  grad.addColorStop(0, '#220b15');
-  grad.addColorStop(1, '#070609');
-  ctx.fillStyle = grad;
-  ctx.fillRect(0, 0, w, h);
-
-  await new Promise((resolve) => {
-    const heroImg = new Image();
-    heroImg.onload = () => {
-      ctx.save();
-      ctx.globalAlpha = 0.88;
-      ctx.drawImage(heroImg, 44, 44, w - 88, 540);
-      ctx.restore();
-      const fade = ctx.createLinearGradient(0, 360, 0, 590);
-      fade.addColorStop(0, 'rgba(7,6,9,0)');
-      fade.addColorStop(1, 'rgba(11,8,13,1)');
-      ctx.fillStyle = fade;
-      ctx.fillRect(44, 360, w - 88, 230);
-      resolve();
-    };
-    heroImg.onerror = resolve;
-    heroImg.src = 'assets/cathedral-hero.jpg';
-  });
-
-  ctx.strokeStyle = '#c89b3c';
-  ctx.lineWidth = 5;
-  ctx.strokeRect(42, 42, w - 84, h - 84);
-  ctx.strokeStyle = 'rgba(245, 220, 147, 0.35)';
-  ctx.lineWidth = 2;
-  ctx.strokeRect(58, 58, w - 116, h - 116);
-
-  ctx.fillStyle = '#f5dc93';
-  ctx.font = 'bold 42px Georgia, serif';
-  ctx.textAlign = 'center';
-  ctx.fillText('❖  Φ  ❖', w / 2, 640);
-
-  ctx.fillStyle = '#f7f0e4';
-  ctx.shadowColor = 'rgba(200, 155, 60, 0.55)';
-  ctx.shadowBlur = 22;
-  ctx.font = '76px PhiNormal, serif';
-  const scriptText = state.lastResult.script;
-  const words = scriptText.split(' ');
+function wrapCanvasLines(ctx, text, maxWidth) {
+  const words = (text || '').split(' ');
   const lines = [];
   let line = '';
   for (const wd of words) {
     const test = line ? `${line} ${wd}` : wd;
-    if (ctx.measureText(test).width > w - 180 && line) {
+    if (ctx.measureText(test).width > maxWidth && line) {
       lines.push(line);
       line = wd;
     } else {
@@ -330,28 +284,287 @@ async function exportCalligraphyPNG() {
     }
   }
   if (line) lines.push(line);
+  return lines;
+}
 
-  const startY = 820 - ((lines.length - 1) * 52);
-  lines.forEach((ln, idx) => {
-    ctx.fillText(ln, w / 2, startY + idx * 108);
-  });
+function drawStoneGrain(ctx, w, h, darkBase, speckLight, speckDark, cracks = true) {
+  ctx.fillStyle = darkBase;
+  ctx.fillRect(0, 0, w, h);
+  // Procedural mineral noise
+  for (let i = 0; i < 4500; i++) {
+    const x = (Math.sin(i * 12.9898) * 43758.5453 % 1 + 1) % 1 * w;
+    const y = (Math.sin(i * 78.233) * 43758.5453 % 1 + 1) % 1 * h;
+    const r = (i % 3) + 1;
+    ctx.fillStyle = i % 2 === 0 ? speckLight : speckDark;
+    ctx.fillRect(x, y, r, r);
+  }
+  if (cracks) {
+    ctx.strokeStyle = 'rgba(0, 0, 0, 0.42)';
+    ctx.lineWidth = 2;
+    const crackPaths = [
+      [[80, 140], [160, 210], [140, 290], [210, 350]],
+      [[980, 220], [910, 280], [935, 390], [870, 440]],
+      [[120, 1140], [210, 1080], [270, 1120]],
+      [[960, 1060], [880, 1130], [910, 1210]]
+    ];
+    for (const pts of crackPaths) {
+      ctx.beginPath();
+      ctx.moveTo(pts[0][0], pts[0][1]);
+      for (let j = 1; j < pts.length; j++) ctx.lineTo(pts[j][0], pts[j][1]);
+      ctx.stroke();
+    }
+  }
+}
 
-  ctx.shadowBlur = 0;
-  ctx.fillStyle = '#f5dc93';
-  ctx.font = '26px monospace';
-  ctx.fillText(state.lastResult.phyrexian, w / 2, h - 255);
+async function renderVitralCanvas(styleName) {
+  if (!state.lastResult || !state.lastResult.script) return null;
+  await document.fonts.ready;
+  const style = styleName || state.vitralStyle || 'vitral';
+  const c = $('export-canvas');
+  const w = 1080, h = 1350;
+  c.width = w;
+  c.height = h;
+  const ctx = c.getContext('2d');
 
-  ctx.fillStyle = '#f7f0e4';
-  ctx.font = 'italic 34px Georgia, serif';
-  ctx.fillText(`"${state.lastResult.input}"`, w / 2, h - 188);
+  const scriptText = state.lastResult.script;
+  const orthoText = state.lastResult.phyrexian || '';
+  const quoteText = `"${state.lastResult.input || ''}"`;
 
-  ctx.fillStyle = '#c89b3c';
-  ctx.font = '22px Georgia, serif';
-  ctx.fillText('CÓDICE PHYREXIANO · VITRAL DE LOS PRETORES', w / 2, h - 92);
+  if (style === 'vitral') {
+    // 1. CATHEDRAL STAINED GLASS
+    const grad = ctx.createRadialGradient(w / 2, h * 0.55, 90, w / 2, h / 2, 920);
+    grad.addColorStop(0, '#2a0c18');
+    grad.addColorStop(0.55, '#130812');
+    grad.addColorStop(1, '#070609');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, w, h);
+
+    // Subtle diamond lead-came lattice on lower pane
+    ctx.strokeStyle = 'rgba(200, 155, 60, 0.09)';
+    ctx.lineWidth = 2;
+    for (let x = -h; x < w + h; x += 68) {
+      ctx.beginPath(); ctx.moveTo(x, 540); ctx.lineTo(x + 810, 1350); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x, 1350); ctx.lineTo(x + 810, 540); ctx.stroke();
+    }
+
+    await new Promise((resolve) => {
+      const heroImg = new Image();
+      heroImg.onload = () => {
+        ctx.save();
+        ctx.globalAlpha = 0.92;
+        ctx.drawImage(heroImg, 44, 44, w - 88, 540);
+        ctx.restore();
+        const fade = ctx.createLinearGradient(0, 380, 0, 590);
+        fade.addColorStop(0, 'rgba(7,6,9,0)');
+        fade.addColorStop(1, 'rgba(18,8,14,1)');
+        ctx.fillStyle = fade;
+        ctx.fillRect(44, 380, w - 88, 215);
+        resolve();
+      };
+      heroImg.onerror = resolve;
+      heroImg.src = 'assets/cathedral-hero.jpg';
+    });
+
+    // Double gilded cathedral frame
+    ctx.strokeStyle = '#c89b3c'; ctx.lineWidth = 6; ctx.strokeRect(42, 42, w - 84, h - 84);
+    ctx.strokeStyle = 'rgba(245, 220, 147, 0.4)'; ctx.lineWidth = 2; ctx.strokeRect(58, 58, w - 116, h - 116);
+
+    ctx.fillStyle = '#f5dc93'; ctx.font = 'bold 42px Georgia, serif'; ctx.textAlign = 'center';
+    ctx.fillText('❖  Φ  ❖', w / 2, 648);
+
+    ctx.fillStyle = '#f7f0e4';
+    ctx.shadowColor = 'rgba(245, 220, 147, 0.6)'; ctx.shadowBlur = 24;
+    ctx.font = '76px PhiNormal, serif';
+    const lines = wrapCanvasLines(ctx, scriptText, w - 180);
+    const startY = 835 - ((lines.length - 1) * 52);
+    lines.forEach((ln, idx) => ctx.fillText(ln, w / 2, startY + idx * 108));
+
+    ctx.shadowBlur = 0;
+    ctx.fillStyle = '#f5dc93'; ctx.font = '26px monospace'; ctx.fillText(orthoText, w / 2, h - 250);
+    ctx.fillStyle = '#f7f0e4'; ctx.font = 'italic 34px Georgia, serif'; ctx.fillText(quoteText, w / 2, h - 184);
+    ctx.fillStyle = '#c89b3c'; ctx.font = '22px Georgia, serif'; ctx.fillText('CÓDICE PHYREXIANO · VITRAL DE CATEDRAL', w / 2, h - 92);
+
+  } else if (style === 'piedra') {
+    // 2. CARVED MONOLITHIC STONE TABLET
+    drawStoneGrain(ctx, w, h, '#28272a', 'rgba(255,255,255,0.06)', 'rgba(0,0,0,0.22)', true);
+    const stoneVig = ctx.createRadialGradient(w / 2, h * 0.45, 160, w / 2, h / 2, 860);
+    stoneVig.addColorStop(0, 'rgba(215, 210, 200, 0.14)');
+    stoneVig.addColorStop(1, 'rgba(8, 8, 10, 0.85)');
+    ctx.fillStyle = stoneVig;
+    ctx.fillRect(0, 0, w, h);
+
+    // Chiseled recessed stone border (top-left dark bevel, bottom-right light bevel)
+    ctx.strokeStyle = 'rgba(0,0,0,0.75)'; ctx.lineWidth = 10; ctx.strokeRect(48, 48, w - 96, h - 96);
+    ctx.strokeStyle = 'rgba(230,225,215,0.26)'; ctx.lineWidth = 3; ctx.strokeRect(58, 58, w - 116, h - 116);
+    ctx.strokeStyle = 'rgba(0,0,0,0.5)'; ctx.lineWidth = 2; ctx.strokeRect(76, 76, w - 152, h - 152);
+
+    // Carved stone Phi emblem at top
+    ctx.textAlign = 'center';
+    ctx.font = 'bold 120px Georgia, serif';
+    ctx.fillStyle = 'rgba(255,255,255,0.22)'; ctx.fillText('Φ', w / 2 + 3, 253);
+    ctx.fillStyle = '#121114'; ctx.fillText('Φ', w / 2, 250);
+
+    // Chiseled Phyrexian script (embossed/engraved depth effect)
+    ctx.font = '82px PhiNormal, serif';
+    const lines = wrapCanvasLines(ctx, scriptText, w - 200);
+    const startY = 640 - ((lines.length - 1) * 58);
+    lines.forEach((ln, idx) => {
+      const y = startY + idx * 116;
+      // Bottom-right pale stone rim
+      ctx.fillStyle = 'rgba(235, 230, 220, 0.34)'; ctx.fillText(ln, w / 2 + 3, y + 3);
+      // Deep carved shadow core
+      ctx.fillStyle = '#0c0c0e'; ctx.fillText(ln, w / 2, y);
+    });
+
+    // Carved lower inscription
+    ctx.fillStyle = 'rgba(225, 220, 210, 0.58)'; ctx.font = '26px monospace'; ctx.fillText(orthoText, w / 2, h - 255);
+    ctx.fillStyle = 'rgba(240, 235, 225, 0.78)'; ctx.font = 'italic 34px Georgia, serif'; ctx.fillText(quoteText, w / 2, h - 188);
+    ctx.fillStyle = 'rgba(190, 185, 175, 0.55)'; ctx.font = '22px Georgia, serif'; ctx.fillText('MONOLITO DE PIREXIA · GRABADO EN PIEDRA', w / 2, h - 96);
+
+  } else if (style === 'aceite') {
+    // 3. GLISTENING OIL ENGRAVED ON STONE
+    drawStoneGrain(ctx, w, h, '#17161a', 'rgba(255,255,255,0.04)', 'rgba(0,0,0,0.35)', true);
+
+    // Iridescent glistening black oil pools & sheen
+    const oilSheen = ctx.createRadialGradient(w * 0.5, h * 0.42, 60, w * 0.5, h * 0.45, 760);
+    oilSheen.addColorStop(0, 'rgba(18, 8, 28, 0.92)');
+    oilSheen.addColorStop(0.38, 'rgba(15, 38, 44, 0.55)');
+    oilSheen.addColorStop(0.68, 'rgba(64, 12, 34, 0.42)');
+    oilSheen.addColorStop(1, 'rgba(5, 5, 7, 0.94)');
+    ctx.fillStyle = oilSheen;
+    ctx.fillRect(0, 0, w, h);
+
+    // Glossy oil drips streaming from top edge
+    const drips = [140, 260, 390, 540, 690, 820, 940];
+    drips.forEach((dx, idx) => {
+      const dh = 140 + ((idx * 73) % 210);
+      const dw = 18 + (idx % 3) * 8;
+      const dg = ctx.createLinearGradient(dx, 0, dx + dw, dh);
+      dg.addColorStop(0, '#020204');
+      dg.addColorStop(0.65, '#0b0a12');
+      dg.addColorStop(1, '#1b1024');
+      ctx.fillStyle = dg;
+      ctx.beginPath();
+      ctx.moveTo(dx - dw / 2, 42);
+      ctx.lineTo(dx + dw / 2, 42);
+      ctx.lineTo(dx + dw / 3, 42 + dh);
+      ctx.arc(dx, 42 + dh, dw / 2.2, 0, Math.PI * 2);
+      ctx.fill();
+      // Specular highlight on oil drop
+      ctx.fillStyle = 'rgba(130, 235, 255, 0.25)';
+      ctx.beginPath();
+      ctx.arc(dx - 3, 42 + dh - 3, dw / 6, 0, Math.PI * 2);
+      ctx.fill();
+    });
+
+    // Border etched in dark oil & iridescent rim
+    ctx.strokeStyle = 'rgba(56, 189, 248, 0.25)'; ctx.lineWidth = 4; ctx.strokeRect(44, 44, w - 88, h - 88);
+    ctx.strokeStyle = 'rgba(225, 29, 72, 0.32)'; ctx.lineWidth = 2; ctx.strokeRect(58, 58, w - 116, h - 116);
+
+    // Iridescent Oil Phi emblem
+    ctx.textAlign = 'center';
+    const phiGrad = ctx.createLinearGradient(w / 2 - 60, 150, w / 2 + 60, 280);
+    phiGrad.addColorStop(0, '#38bdf8');
+    phiGrad.addColorStop(0.5, '#c084fc');
+    phiGrad.addColorStop(1, '#f43f5e');
+    ctx.font = 'bold 118px Georgia, serif';
+    ctx.fillStyle = '#040406'; ctx.shadowColor = 'rgba(192, 132, 252, 0.55)'; ctx.shadowBlur = 24;
+    ctx.fillText('Φ', w / 2, 260);
+    ctx.strokeStyle = phiGrad; ctx.lineWidth = 2.5; ctx.strokeText('Φ', w / 2, 260);
+
+    // Glossy oil-on-stone Phyrexian calligraphy
+    ctx.font = '82px PhiNormal, serif';
+    const lines = wrapCanvasLines(ctx, scriptText, w - 200);
+    const startY = 640 - ((lines.length - 1) * 58);
+    const scriptGrad = ctx.createLinearGradient(160, startY - 60, w - 160, startY + 200);
+    scriptGrad.addColorStop(0, '#e0f2fe');
+    scriptGrad.addColorStop(0.35, '#a855f7');
+    scriptGrad.addColorStop(0.7, '#2dd4bf');
+    scriptGrad.addColorStop(1, '#fb7185');
+    lines.forEach((ln, idx) => {
+      const y = startY + idx * 116;
+      ctx.shadowColor = 'rgba(45, 212, 191, 0.45)'; ctx.shadowBlur = 20;
+      ctx.fillStyle = '#040407'; ctx.fillText(ln, w / 2, y);
+      ctx.shadowBlur = 10; ctx.strokeStyle = scriptGrad; ctx.lineWidth = 2.2; ctx.strokeText(ln, w / 2, y);
+    });
+
+    ctx.shadowBlur = 0;
+    ctx.fillStyle = '#67e8f9'; ctx.font = '26px monospace'; ctx.fillText(orthoText, w / 2, h - 255);
+    ctx.fillStyle = '#e2e8f0'; ctx.font = 'italic 34px Georgia, serif'; ctx.fillText(quoteText, w / 2, h - 188);
+    ctx.fillStyle = '#c084fc'; ctx.font = '22px Georgia, serif'; ctx.fillText('ACEITE BRILLANTE · ÓLEO SOBRE PIEDRA', w / 2, h - 96);
+
+  } else if (style === 'maquina') {
+    // 4. LASER-ETCHED BRUSHED METAL ARMOR PLATE
+    const metalGrad = ctx.createLinearGradient(0, 0, w, h);
+    metalGrad.addColorStop(0, '#1c2026');
+    metalGrad.addColorStop(0.35, '#2d333d');
+    metalGrad.addColorStop(0.55, '#181c22');
+    metalGrad.addColorStop(0.8, '#2b3038');
+    metalGrad.addColorStop(1, '#101318');
+    ctx.fillStyle = metalGrad;
+    ctx.fillRect(0, 0, w, h);
+
+    // Horizontal brushed steel hairlines
+    for (let y = 0; y < h; y += 3) {
+      ctx.fillStyle = y % 6 === 0 ? 'rgba(255,255,255,0.035)' : 'rgba(0,0,0,0.08)';
+      ctx.fillRect(0, y, w, 1);
+    }
+
+    // Industrial armor plate seams & corner rivets
+    ctx.strokeStyle = 'rgba(226, 232, 240, 0.34)'; ctx.lineWidth = 4; ctx.strokeRect(42, 42, w - 84, h - 84);
+    ctx.strokeStyle = 'rgba(0, 0, 0, 0.75)'; ctx.lineWidth = 3; ctx.strokeRect(48, 48, w - 96, h - 96);
+    ctx.strokeStyle = 'rgba(225, 29, 72, 0.45)'; ctx.lineWidth = 1.5; ctx.strokeRect(66, 66, w - 132, h - 132);
+
+    const rivets = [[88, 88], [w - 88, 88], [88, h - 88], [w - 88, h - 88], [w / 2, 88], [w / 2, h - 88]];
+    for (const [rx, ry] of rivets) {
+      ctx.beginPath(); ctx.arc(rx, ry, 13, 0, Math.PI * 2);
+      ctx.fillStyle = '#0d1014'; ctx.fill();
+      ctx.beginPath(); ctx.arc(rx - 2, ry - 2, 9, 0, Math.PI * 2);
+      ctx.fillStyle = '#475569'; ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.35)'; ctx.lineWidth = 1.5; ctx.stroke();
+    }
+
+    // Technical precision crosshairs & engraved Phi serial plate
+    ctx.strokeStyle = 'rgba(226, 232, 240, 0.14)'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(90, 340); ctx.lineTo(w - 90, 340); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(90, h - 320); ctx.lineTo(w - 90, h - 320); ctx.stroke();
+
+    ctx.textAlign = 'center';
+    ctx.font = 'bold 112px sans-serif';
+    ctx.fillStyle = '#e2e8f0'; ctx.shadowColor = 'rgba(244, 63, 94, 0.5)'; ctx.shadowBlur = 18;
+    ctx.fillText('Φ', w / 2, 255);
+
+    // Laser-etched metallic Phyrexian script
+    ctx.font = '82px PhiNormal, serif';
+    const lines = wrapCanvasLines(ctx, scriptText, w - 200);
+    const startY = 640 - ((lines.length - 1) * 58);
+    lines.forEach((ln, idx) => {
+      const y = startY + idx * 116;
+      // Dark etched groove
+      ctx.shadowBlur = 0; ctx.fillStyle = '#090b0e'; ctx.fillText(ln, w / 2 + 2, y + 3);
+      // Glowing machined silver-chrome edge
+      ctx.shadowColor = 'rgba(244, 63, 94, 0.45)'; ctx.shadowBlur = 16;
+      ctx.fillStyle = '#f1f5f9'; ctx.fillText(ln, w / 2, y);
+    });
+
+    ctx.shadowBlur = 0;
+    ctx.fillStyle = '#fb7185'; ctx.font = '26px monospace'; ctx.fillText(orthoText, w / 2, h - 250);
+    ctx.fillStyle = '#e2e8f0'; ctx.font = '600 32px monospace'; ctx.fillText(quoteText, w / 2, h - 184);
+    ctx.fillStyle = '#94a3b8'; ctx.font = '20px monospace'; ctx.fillText('ORTODOXIA MAQUINAL · GRABADO SOBRE METAL // UNIT-Φ', w / 2, h - 98);
+  }
 
   const dataUrl = c.toDataURL('image/png');
   state.lastVitralDataUrl = dataUrl;
   $('vitral-preview-img').src = dataUrl;
+  return dataUrl;
+}
+
+async function exportCalligraphyPNG() {
+  if (!state.lastResult || !state.lastResult.script) {
+    showToast('Traduce una frase primero para exportar.');
+    return;
+  }
+  await renderVitralCanvas(state.vitralStyle);
   $('vitral-modal').classList.remove('hidden');
 }
 
@@ -361,14 +574,23 @@ function initVitralModal() {
   $('btn-close-vitral').addEventListener('click', close);
   $('vitral-backdrop').addEventListener('click', close);
 
+  // Style switcher buttons (Vitral / Piedra / Aceite / Máquina)
+  document.querySelectorAll('#vitral-style-bar [data-vstyle]').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      state.vitralStyle = btn.dataset.vstyle;
+      document.querySelectorAll('#vitral-style-bar [data-vstyle]').forEach(b => b.classList.toggle('active', b === btn));
+      await renderVitralCanvas(state.vitralStyle);
+    });
+  });
+
   $('btn-vitral-save').addEventListener('click', () => {
     if (!state.lastVitralDataUrl) return;
-    const filename = `codice-phyrexiano-${Date.now()}.png`;
+    const filename = `codice-phyrexiano-${state.vitralStyle}-${Date.now()}.png`;
     if (window.AndroidVitralBridge && typeof window.AndroidVitralBridge.savePng === 'function') {
       const base64 = state.lastVitralDataUrl.split(',')[1];
       const res = window.AndroidVitralBridge.savePng(base64, filename);
       if (res && res.startsWith('OK:')) {
-        showToast('Guardado en Galería (Pictures/CodicePhyrexiano)');
+        showToast(`Guardado (${state.vitralStyle}) en Galería`);
       } else {
         showToast(`Error al guardar: ${res || 'desconocido'}`);
       }
@@ -378,12 +600,12 @@ function initVitralModal() {
     link.download = filename;
     link.href = state.lastVitralDataUrl;
     link.click();
-    showToast('Cuadro vitral PNG descargado');
+    showToast(`Imagen (${state.vitralStyle}) descargada`);
   });
 
   $('btn-vitral-share').addEventListener('click', async () => {
     if (!state.lastVitralDataUrl) return;
-    const filename = `codice-phyrexiano-${Date.now()}.png`;
+    const filename = `codice-phyrexiano-${state.vitralStyle}-${Date.now()}.png`;
     if (window.AndroidVitralBridge && typeof window.AndroidVitralBridge.sharePng === 'function') {
       const base64 = state.lastVitralDataUrl.split(',')[1];
       const res = window.AndroidVitralBridge.sharePng(base64, filename);
