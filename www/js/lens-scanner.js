@@ -74,13 +74,20 @@ class PhyrexianLens {
       this.onStatus('Primero activa la cámara o sube una imagen.', 'warn');
       return null;
     }
-    this.canvas.width = this.video.videoWidth;
-    this.canvas.height = this.video.videoHeight;
-    this.ctx.drawImage(this.video, 0, 0, this.canvas.width, this.canvas.height);
+    const maxDim = 800;
+    let w = this.video.videoWidth, h = this.video.videoHeight;
+    if (w > maxDim || h > maxDim) {
+      const s = maxDim / Math.max(w, h);
+      w = Math.round(w * s);
+      h = Math.round(h * s);
+    }
+    this.canvas.width = w;
+    this.canvas.height = h;
+    this.ctx.drawImage(this.video, 0, 0, w, h);
     this.isFrozen = true;
     this.video.classList.add('hidden');
     this.canvas.classList.remove('hidden');
-    this.lastImageDataUrl = this.canvas.toDataURL('image/jpeg', 0.86);
+    this.lastImageDataUrl = this.canvas.toDataURL('image/jpeg', 0.8);
     this.detectScriptRegions();
     return this.lastImageDataUrl;
   }
@@ -92,7 +99,7 @@ class PhyrexianLens {
         const img = new Image();
         img.onload = () => {
           this.stopCamera();
-          const maxDim = 1280;
+          const maxDim = 800;
           let w = img.width, h = img.height;
           if (w > maxDim || h > maxDim) {
             const scale = maxDim / Math.max(w, h);
@@ -105,7 +112,7 @@ class PhyrexianLens {
           this.isFrozen = true;
           this.video.classList.add('hidden');
           this.canvas.classList.remove('hidden');
-          this.lastImageDataUrl = this.canvas.toDataURL('image/jpeg', 0.86);
+          this.lastImageDataUrl = this.canvas.toDataURL('image/jpeg', 0.8);
           this.detectScriptRegions();
           this.onStatus('Imagen cargada — analizando regiones de escritura...', 'ok');
           resolve(this.lastImageDataUrl);
@@ -215,6 +222,38 @@ class PhyrexianLens {
     }
   }
 
+  /**
+   * Offline dominant-color analyzer to suggest matching Phyrexian MTG cards
+   * when the device has no internet connection.
+   */
+  detectOfflineCardMatches() {
+    const w = this.canvas.width, h = this.canvas.height;
+    if (!w || !h || !this.engine?.corpus?.length) return [];
+    const d = this.ctx.getImageData(0, 0, w, h).data;
+    let rSum = 0, gSum = 0, bSum = 0, count = 0;
+    for (let i = 0; i < d.length; i += 40) {
+      rSum += d[i]; gSum += d[i + 1]; bSum += d[i + 2]; count++;
+    }
+    const r = rSum / count, g = gSum / count, b = bSum / count;
+    const avg = (r + g + b) / 3;
+    let keywords = ['Norn', 'Sheo', 'Ura', 'Vori', 'Jin', 'Scriptures'];
+    if (avg < 85) keywords = ['Sheo', 'Yawg', 'Swamp', 'Krrk', 'Dismember', 'Scriptures'];
+    else if (r > g + 22 && r > b + 22) keywords = ['Ura', 'Mountain', 'Lukka', 'Nahiri'];
+    else if (g > r + 14 && g > b + 14) keywords = ['Vori', 'Forest', 'Nissa', 'Vraska'];
+    else if (b > r + 14 && b > g + 10) keywords = ['Jin', 'Island', 'Jace', 'Tamiyo'];
+    else if (avg > 155) keywords = ['Norn', 'Plains', 'Ajani'];
+
+    const matches = [];
+    for (const kw of keywords) {
+      const found = this.engine.corpus.find(c =>
+        c.name.toLowerCase().includes(kw.toLowerCase()) ||
+        c.english.toLowerCase().includes(kw.toLowerCase())
+      );
+      if (found && !matches.includes(found)) matches.push(found);
+    }
+    return matches.slice(0, 5);
+  }
+
   async analyzeImage() {
     if (!this.lastImageDataUrl) {
       if (this.stream) {
@@ -228,27 +267,41 @@ class PhyrexianLens {
     this.onStatus('Consultando al Oráculo visual del Códice...', 'loading');
     try {
       const base64Data = this.lastImageDataUrl.split(',')[1];
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 16000);
       const res = await fetch(`${CODEX_SERVER_URL}/scan`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
+        signal: controller.signal,
         body: JSON.stringify({ imageBase64: base64Data, mimeType: 'image/jpeg' })
       });
+      clearTimeout(timer);
       if (!res.ok) throw new Error(`Servidor respondió ${res.status}`);
       const parsed = await res.json();
       if (!parsed.ok) throw new Error(parsed.error || 'No se pudo interpretar la imagen');
+
+      // Ensure Phyrexian script renders with authentic WotC glyphs
+      let ortho = (parsed.phyrexian_orthography || '').trim();
+      if (!ortho || !this.engine.isPhyrexianInput(ortho)) {
+        const tr = this.engine.translateToPhyrexian(parsed.card_name || parsed.translation_en || ortho);
+        if (tr && tr.phyrexian) ortho = tr.phyrexian;
+      }
 
       this.onStatus('¡Inscripción decodificada por el Oráculo!', 'ok');
       this.onResult({
         mode: 'oracle-vision',
         ...parsed,
-        script: this.engine.formatScript(parsed.phyrexian_orthography || '')
+        phyrexian_orthography: ortho,
+        script: this.engine.formatScript(ortho)
       });
     } catch (err) {
-      this.onStatus('Sin conexión al Oráculo — modo local activo (usa el teclado de glifos o el catálogo de cartas abajo).', 'warn');
+      const offlineMatches = this.detectOfflineCardMatches();
+      this.onStatus('Modo Offline activo — selecciona una carta sugerida o transcribe con el teclado de glifos.', 'warn');
       this.onResult({
         mode: 'offline-assist',
-        translation_es: 'Región de texto detectada. Sin conexión al servidor del Oráculo, puedes transcribir los glifos con el teclado visual o buscar entre las 46 cartas MTG locales.',
-        translation_en: 'Script region detected. Offline mode active — use the visual glyph keyboard or 46 local MTG cards below.'
+        translation_es: 'Modo Offline: región de escritura detectada. Toca una de las cartas Phyrexianas compatibles abajo o transcribe los glifos manualmente:',
+        translation_en: 'Offline Mode: script region detected. Tap a matching Phyrexian card below or transcribe glyphs manually.',
+        offlineMatches
       });
     }
   }

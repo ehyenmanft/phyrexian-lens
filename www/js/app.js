@@ -369,11 +369,43 @@ function initLens() {
       card.classList.remove('hidden');
       $('ar-badge').textContent = res.mode === 'oracle-vision'
         ? `ORÁCULO VISUAL · ${(res.confidence || 'OK').toUpperCase()}`
-        : 'MODO LOCAL';
+        : 'MODO OFFLINE';
       $('ar-script').textContent = res.script || '';
       $('ar-es').textContent = res.translation_es || res.es || '';
       $('ar-en').textContent = res.translation_en || res.en || '';
       $('ar-notes').textContent = [res.card_name ? `Carta: ${res.card_name}` : '', res.breakdown || ''].filter(Boolean).join(' · ');
+
+      // Render offline suggested MTG card chips when offline
+      const matchBox = $('ar-offline-matches');
+      matchBox.innerHTML = '';
+      if (res.offlineMatches && res.offlineMatches.length) {
+        matchBox.classList.remove('hidden');
+        for (const c of res.offlineMatches) {
+          const btn = document.createElement('button');
+          btn.className = 'chip';
+          btn.textContent = `🃏 ${c.name}`;
+          btn.addEventListener('click', () => {
+            const tr = engine.translateToPhyrexian(c.english.split('.')[0]);
+            state.lastARResult = {
+              mode: 'corpus',
+              card_name: c.name,
+              phyrexian_orthography: tr ? tr.phyrexian : '',
+              script: tr ? tr.script : '',
+              translation_es: c.english,
+              translation_en: c.notes || '',
+              breakdown: c.breakdown
+            };
+            $('ar-badge').textContent = `CARTA LOCAL · ${c.name}`;
+            $('ar-script').textContent = tr ? tr.script : '';
+            $('ar-es').textContent = c.english;
+            $('ar-en').textContent = c.notes || '';
+            $('ar-notes').textContent = c.breakdown || '';
+          });
+          matchBox.appendChild(btn);
+        }
+      } else {
+        matchBox.classList.add('hidden');
+      }
     }
   });
 
