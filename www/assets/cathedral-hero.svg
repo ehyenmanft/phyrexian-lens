@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Cathedral Backlight Jewel Gradients -->
+    <radialGradient id="rubyGlow" cx="50%" cy="34%" r="60%">
+      <stop offset="0%" stop-color="#ff2a55" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#9f1239" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1b050b" stop-opacity="0.98"/>
+    </radialGradient>
+    <radialGradient id="sapphireGlow" cx="50%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="48%" stop-color="#1e3a8a" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#070d1f" stop-opacity="0.98"/>
+    </radialGradient>
+    <radialGradient id="amethystGlow" cx="50%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.78"/>
+      <stop offset="48%" stop-color="#4c1d95" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0e0618" stop-opacity="0.98"/>
+    </radialGradient>
+    <radialGradient id="forgeGlow" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#9a3412" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#180804" stop-opacity="0.98"/>
+    </radialGradient>
+    <radialGradient id="emeraldGlow" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#065f46" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#04150f" stop-opacity="0.98"/>
+    </radialGradient>
+    <linearGradient id="goldLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6e09b"/>
+      <stop offset="50%" stop-color="#c89b3c"/>
+      <stop offset="100%" stop-color="#78561a"/>
+    </linearGradient>
+    <linearGradient id="stoneDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17141a"/>
+      <stop offset="50%" stop-color="#0d0b10"/>
+      <stop offset="100%" stop-color="#070609"/>
+    </linearGradient>
+    <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#08070b" stop-opacity="0"/>
+      <stop offset="68%" stop-color="#08070b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#08070b" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <!-- Stained Glass Diamond Lead Pattern -->
+    <pattern id="leadGrid" width="32" height="44" patternUnits="userSpaceOnUse">
+      <path d="M16 0 L32 22 L16 44 L0 22 Z" fill="none" stroke="#09080c" stroke-width="2" stroke-opacity="0.72"/>
+      <path d="M16 0 L16 44" fill="none" stroke="#f6e09b" stroke-width="0.4" stroke-opacity="0.16"/>
+    </pattern>
+
+    <!-- Lancet Arch Clip Paths -->
+    <clipPath id="lancet1"><path d="M88 420 L88 165 Q88 92 178 46 Q268 92 268 165 L268 420 Z"/></clipPath>
+    <clipPath id="lancet2"><path d="M286 420 L286 150 Q286 72 384 28 Q482 72 482 150 L482 420 Z"/></clipPath>
+    <clipPath id="lancet3"><path d="M498 420 L498 135 Q498 48 600 10 Q702 48 702 135 L702 420 Z"/></clipPath>
+    <clipPath id="lancet4"><path d="M718 420 L718 150 Q718 72 816 28 Q914 72 914 150 L914 420 Z"/></clipPath>
+    <clipPath id="lancet5"><path d="M932 420 L932 165 Q932 92 1022 46 Q1112 92 1112 165 L1112 420 Z"/></clipPath>
+  </defs>
+
+  <!-- Cathedral Basalt Stone Wall -->
+  <rect width="1200" height="440" fill="url(#stoneDark)"/>
+
+  <!-- Subtle Rose Window Tracery Behind Top Center -->
+  <g opacity="0.22" stroke="url(#goldLeaf)" fill="none">
+    <circle cx="600" cy="110" r="240" stroke-width="2"/>
+    <circle cx="600" cy="110" r="195" stroke-width="1"/>
+    <circle cx="600" cy="110" r="140" stroke-width="1.5"/>
+  </g>
+
+  <!-- ==================== LANCET 1: URABRASK (QUIET FURNACE — RED/AMBER) ==================== -->
+  <g clip-path="url(#lancet1)">
+    <rect x="88" y="40" width="180" height="385" fill="url(#forgeGlow)"/>
+    <rect x="88" y="40" width="180" height="385" fill="url(#leadGrid)"/>
+    <!-- Glowing Halo -->
+    <circle cx="178" cy="155" r="52" fill="none" stroke="#fde68a" stroke-width="3" opacity="0.65"/>
+    <circle cx="178" cy="155" r="38" fill="#fb923c" opacity="0.22"/>
+    <!-- Urabrask Silhouette (horned industrial furnace Praetor) -->
+    <path d="M178 106 L160 128 L138 112 L152 146 L142 178 L112 216 L124 236 L148 214 L132 325 L116 420 L240 420 L224 325 L208 214 L232 236 L244 216 L214 178 L204 146 L218 112 L196 128 Z" fill="#0b0608" stroke="#f59e0b" stroke-width="2"/>
+    <!-- Internal glowing forge ribs -->
+    <path d="M162 190 L194 190 M156 212 L200 212 M160 236 L196 236 M178 158 L178 270" stroke="#fb923c" stroke-width="2.5" opacity="0.7"/>
+  </g>
+  <path d="M88 420 L88 165 Q88 92 178 46 Q268 92 268 165 L268 420 Z" fill="none" stroke="url(#goldLeaf)" stroke-width="4"/>
+
+  <!-- ==================== LANCET 2: JIN-GITAXIAS (PROGRESS ENGINE — SAPPHIRE) ==================== -->
+  <g clip-path="url(#lancet2)">
+    <rect x="286" y="24" width="196" height="400" fill="url(#sapphireGlow)"/>
+    <rect x="286" y="24" width="196" height="400" fill="url(#leadGrid)"/>
+    <!-- Astrolabe Halo -->
+    <circle cx="384" cy="138" r="56" fill="none" stroke="#bae6fd" stroke-width="2.5" opacity="0.7"/>
+    <circle cx="384" cy="138" r="42" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <!-- Jin-Gitaxias Silhouette (swept-back elongated helm, long slender mechanical arms) -->
+    <path d="M352 94 Q395 82 432 118 Q404 128 396 146 L422 178 L452 240 L438 252 L408 202 L416 320 L434 420 L334 420 L352 318 L360 202 L326 248 L314 236 L348 176 L364 144 Q354 124 352 94 Z" fill="#070a12" stroke="#38bdf8" stroke-width="2"/>
+    <path d="M384 150 L384 310 M366 196 L402 196 M362 222 L406 222" stroke="#7dd3fc" stroke-width="2" opacity="0.72"/>
+  </g>
+  <path d="M286 420 L286 150 Q286 72 384 28 Q482 72 482 150 L482 420 Z" fill="none" stroke="url(#goldLeaf)" stroke-width="4.5"/>
+
+  <!-- ==================== LANCET 3: ELESH NORN (GRAND CENOBITE — CENTER RUBY & PORCELAIN) ==================== -->
+  <g clip-path="url(#lancet3)">
+    <rect x="498" y="8" width="204" height="416" fill="url(#rubyGlow)"/>
+    <rect x="498" y="8" width="204" height="416" fill="url(#leadGrid)"/>
+    <!-- Cathedral Rose Halo behind Elesh Norn -->
+    <circle cx="600" cy="126" r="76" fill="#fda4af" fill-opacity="0.14" stroke="#f6e09b" stroke-width="3"/>
+    <circle cx="600" cy="126" r="62" fill="none" stroke="#f6e09b" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle cx="600" cy="126" r="44" fill="none" stroke="#fff1f2" stroke-width="2" opacity="0.7"/>
+    <!-- Radiating Sunburst Rays -->
+    <g stroke="#f6e09b" stroke-width="1.5" opacity="0.55">
+      <line x1="600" y1="20" x2="600" y2="232"/>
+      <line x1="504" y1="126" x2="696" y2="126"/>
+      <line x1="532" y1="58" x2="668" y2="194"/>
+      <line x1="668" y1="58" x2="532" y2="194"/>
+    </g>
+    <!-- Elesh Norn Silhouette: Iconic wide porcelain crescent headpiece + outstretched cathedral robes -->
+    <path d="M510 104 Q556 76 600 94 Q644 76 690 104 Q646 124 618 128 L616 150 L688 212 L674 236 L632 204 L658 334 L682 420 L518 420 L542 334 L568 204 L526 236 L512 212 L584 150 L582 128 Q554 124 510 104 Z" fill="#090508" stroke="#f6e09b" stroke-width="2.6"/>
+    <!-- Porcelain Crown Highlight & Crimson Phi Chestplate -->
+    <path d="M524 104 Q562 86 600 100 Q638 86 676 104 Q638 116 600 112 Q562 116 524 104 Z" fill="#f5efe6" opacity="0.92"/>
+    <circle cx="600" cy="212" r="20" fill="none" stroke="#e11d48" stroke-width="4"/>
+    <line x1="600" y1="176" x2="600" y2="254" stroke="#f5efe6" stroke-width="4"/>
+  </g>
+  <path d="M498 420 L498 135 Q498 48 600 10 Q702 48 702 135 L702 420 Z" fill="none" stroke="url(#goldLeaf)" stroke-width="5.5"/>
+
+  <!-- ==================== LANCET 4: SHEOLDRED (SEVEN STEEL THANES — AMETHYST) ==================== -->
+  <g clip-path="url(#lancet4)">
+    <rect x="718" y="24" width="196" height="400" fill="url(#amethystGlow)"/>
+    <rect x="718" y="24" width="196" height="400" fill="url(#leadGrid)"/>
+    <!-- Crescent Halo -->
+    <circle cx="816" cy="138" r="54" fill="none" stroke="#e9d5ff" stroke-width="2.5" opacity="0.65"/>
+    <!-- Sheoldred Silhouette (horned obsidian crown + articulated arachnid mantle) -->
+    <path d="M776 92 L796 122 L816 96 L836 122 L856 92 L842 146 L878 192 L898 258 L878 264 L856 214 L874 328 L896 420 L736 420 L758 328 L776 214 L754 264 L734 258 L754 192 L790 146 Z" fill="#090610" stroke="#c084fc" stroke-width="2"/>
+    <path d="M816 146 L816 296 M792 204 L840 204 M784 240 L848 240" stroke="#d8b4fe" stroke-width="2" opacity="0.65"/>
+  </g>
+  <path d="M718 420 L718 150 Q718 72 816 28 Q914 72 914 150 L914 420 Z" fill="none" stroke="url(#goldLeaf)" stroke-width="4.5"/>
+
+  <!-- ==================== LANCET 5: VORINCLEX (VICIOUS SWARM — EMERALD) ==================== -->
+  <g clip-path="url(#lancet5)">
+    <rect x="932" y="40" width="180" height="385" fill="url(#emeraldGlow)"/>
+    <rect x="932" y="40" width="180" height="385" fill="url(#leadGrid)"/>
+    <!-- Primal Ring Halo -->
+    <circle cx="1022" cy="155" r="52" fill="none" stroke="#a7f3d0" stroke-width="3" opacity="0.65"/>
+    <!-- Vorinclex Silhouette (massive horned beast Praetor) -->
+    <path d="M976 112 L998 134 L1022 118 L1046 134 L1068 112 L1056 164 L1096 206 L1086 244 L1060 228 L1080 330 L1096 420 L948 420 L964 330 L984 228 L958 244 L948 206 L988 164 Z" fill="#050c09" stroke="#34d399" stroke-width="2"/>
+    <path d="M998 196 L1046 196 M990 226 L1054 226 M1022 158 L1022 278" stroke="#6ee7b7" stroke-width="2.5" opacity="0.68"/>
+  </g>
+  <path d="M932 420 L932 165 Q932 92 1022 46 Q1112 92 1112 165 L1112 420 Z" fill="none" stroke="url(#goldLeaf)" stroke-width="4"/>
+
+  <!-- Engraved Vertical Phyrexian Spine Motifs on Side Stone Columns -->
+  <g stroke="url(#goldLeaf)" stroke-width="2" opacity="0.6" fill="none">
+    <!-- Left Pillar -->
+    <line x1="42" y1="36" x2="42" y2="390"/>
+    <path d="M30 60 L54 60 M42 84 L58 96 M28 118 L42 132 M30 156 L54 156 M42 184 L58 172 M28 218 L54 218 M42 250 L26 266 M30 296 L54 296 M42 328 L58 342 M34 374 L50 374"/>
+    <!-- Right Pillar -->
+    <line x1="1158" y1="36" x2="1158" y2="390"/>
+    <path d="M1146 60 L1170 60 M1158 84 L1142 96 M1172 118 L1158 132 M1146 156 L1170 156 M1158 184 L1142 172 M1146 218 L1172 218 M1158 250 L1174 266 M1146 296 L1170 296 M1158 328 L1142 342 M1150 374 L1166 374"/>
+  </g>
+
+  <!-- Bottom Atmospheric Shadow for Crisp Text Legibility -->
+  <rect width="1200" height="440" fill="url(#bottomFade)"/>
+</svg>

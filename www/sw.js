@@ -1,4 +1,4 @@
-const CACHE_NAME = 'phyrexian-lens-v1';
+const CACHE_NAME = 'phyrexian-lens-v2-cathedral';
 const ASSETS = [
   './',
   './index.html',
@@ -10,6 +10,8 @@ const ASSETS = [
   './data/lexicon.json',
   './data/corpus.json',
   './assets/fonts/Phi_normal_sf_3.1.woff2',
+  './assets/cathedral-hero.jpg',
+  './assets/cathedral-hero.svg',
   './assets/icon.svg'
 ];
 

@@ -8,19 +8,23 @@
 }
 
 :root {
-  --bg-obsidian: #08080b;
-  --bg-surface: #111117;
-  --bg-elevated: #191922;
-  --border-subtle: rgba(245, 239, 230, 0.1);
-  --border-strong: rgba(225, 29, 72, 0.45);
-  --text-porcelain: #f5efe6;
-  --text-muted: #9a96a3;
-  --crimson: #e11d48;
-  --crimson-glow: rgba(225, 29, 72, 0.35);
-  --gold: #d4a853;
-  --cyan: #22d3ee;
-  --violet: #a78bfa;
-  --radius: 14px;
+  --bg-basalt: #08070a;
+  --bg-stone: #121015;
+  --bg-reliquary: #19151d;
+  --lead-came: #050407;
+  --gold-bright: #f3d789;
+  --gold-antique: #c89b3c;
+  --gold-dim: rgba(200, 155, 60, 0.34);
+  --gold-faint: rgba(200, 155, 60, 0.14);
+  --ruby: #c81d45;
+  --ruby-bright: #f43f5e;
+  --ruby-glow: rgba(200, 29, 69, 0.42);
+  --porcelain: #f6efe2;
+  --parchment-muted: #a89f91;
+  --sapphire: #38bdf8;
+  --emerald: #34d399;
+  --amethyst: #c084fc;
+  --radius: 12px;
   --safe-bottom: env(safe-area-inset-bottom, 0px);
 }
 
@@ -32,118 +36,220 @@
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  background: radial-gradient(circle at top center, #1b0b12 0%, var(--bg-obsidian) 48%);
-  color: var(--text-porcelain);
+  font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, 'Times New Roman', serif;
+  background-color: var(--bg-basalt);
+  background-image:
+    radial-gradient(circle at 20% 25%, rgba(159, 18, 57, 0.13) 0%, transparent 45%),
+    radial-gradient(circle at 80% 35%, rgba(30, 58, 138, 0.11) 0%, transparent 45%),
+    radial-gradient(circle at 50% 85%, rgba(200, 155, 60, 0.08) 0%, transparent 50%);
+  color: var(--porcelain);
   min-height: 100vh;
   line-height: 1.5;
   overflow-x: hidden;
 }
 
+button, input, textarea {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
 .hidden { display: none !important; }
 
-/* Header */
-.topbar {
+/* ==================== GOTHIC CATHEDRAL STAINED-GLASS HERO ==================== */
+.cathedral-hero {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  border-bottom: 2px solid var(--gold-antique);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.85), inset 0 -1px 0 rgba(243, 215, 137, 0.4);
   display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
   align-items: center;
+}
+
+.hero-stained-glass {
+  position: absolute;
+  inset: 0;
+  background-image: url('../assets/cathedral-hero.jpg'), url('../assets/cathedral-hero.svg');
+  background-size: cover;
+  background-position: center 28%;
+  filter: contrast(1.06) saturate(1.12);
+  transform: scale(1.02);
+}
+
+.hero-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(8, 7, 10, 0.48) 0%, rgba(8, 7, 10, 0.14) 38%, rgba(8, 7, 10, 0.78) 76%, rgba(8, 7, 10, 0.98) 100%),
+    radial-gradient(circle at center 35%, rgba(243, 215, 137, 0.12) 0%, rgba(8, 7, 10, 0.55) 75%);
+}
+
+/* Engraved Vertical Phyrexian Inscriptions on Cathedral Stone Pillars */
+.pillar-engraving {
+  position: absolute;
+  top: 14px;
+  bottom: 14px;
+  font-family: 'PhiNormal', serif;
+  writing-mode: vertical-rl;
+  text-orientation: sideways;
+  font-size: 1.05rem;
+  color: var(--gold-bright);
+  opacity: 0.55;
+  text-shadow: 0 0 12px rgba(200, 155, 60, 0.55), 0 2px 4px #000;
+  letter-spacing: 0.06em;
+  pointer-events: none;
+  z-index: 3;
+}
+.pillar-left { left: 10px; }
+.pillar-right { right: 10px; }
+
+.hero-top-actions {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  right: 14px;
+  display: flex;
   justify-content: space-between;
-  padding: 14px 18px;
-  border-bottom: 1px solid var(--border-subtle);
-  background: rgba(8, 8, 11, 0.88);
-  backdrop-filter: blur(12px);
-  position: sticky;
-  top: 0;
-  z-index: 40;
-}
-
-.brand {
-  display: flex;
   align-items: center;
-  gap: 12px;
+  z-index: 6;
 }
 
-.phi-mark {
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
-  background: linear-gradient(135deg, #2b0a14, #0f0f15);
-  border: 1px solid var(--border-strong);
+.cathedral-seal {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(159, 18, 57, 0.85), rgba(14, 10, 16, 0.92));
+  border: 1.5px solid var(--gold-antique);
+  color: var(--porcelain);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 22px;
+  font-size: 1.25rem;
   font-weight: 700;
-  color: var(--crimson);
-  box-shadow: 0 0 18px var(--crimson-glow);
+  box-shadow: 0 0 16px rgba(200, 29, 69, 0.6);
 }
-
-.brand h1 {
-  font-size: 1.08rem;
-  letter-spacing: 0.12em;
-  font-weight: 800;
-}
-
-.brand .accent { color: var(--crimson); }
-.subtitle { font-size: 0.72rem; color: var(--text-muted); letter-spacing: 0.04em; }
 
 .icon-btn {
   width: 38px;
   height: 38px;
-  border-radius: 10px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-elevated);
-  color: var(--text-porcelain);
-  font-size: 1.1rem;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold-dim);
+  background: rgba(12, 10, 15, 0.82);
+  backdrop-filter: blur(8px);
+  color: var(--gold-bright);
+  font-size: 1.08rem;
   cursor: pointer;
   transition: 0.2s;
 }
-.icon-btn:hover { border-color: var(--crimson); color: var(--crimson); }
+.icon-btn:hover {
+  border-color: var(--gold-bright);
+  box-shadow: 0 0 14px rgba(200, 155, 60, 0.45);
+}
 
-/* Navigation Tabs */
+.hero-plaque {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  padding: 10px 22px 14px;
+}
+
+.plaque-phyrexian {
+  font-family: 'PhiNormal', serif;
+  font-size: 1.45rem;
+  color: var(--gold-bright);
+  text-shadow: 0 0 14px rgba(200, 155, 60, 0.65), 0 2px 4px #000;
+  line-height: 1.1;
+  margin-bottom: 2px;
+}
+.small-phi {
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+.hero-plaque h1 {
+  font-size: 1.55rem;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+  color: var(--porcelain);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.95);
+}
+.gold-accent {
+  color: var(--gold-bright);
+}
+.subtitle {
+  font-size: 0.76rem;
+  color: #d6cbb8;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* ==================== STAINED-GLASS LANCET NAVIGATION ==================== */
 .nav-tabs {
   display: flex;
   justify-content: center;
-  gap: 6px;
-  padding: 10px 14px;
-  background: rgba(14, 14, 20, 0.92);
-  border-bottom: 1px solid var(--border-subtle);
+  gap: 8px;
+  padding: 10px 12px;
+  background: linear-gradient(180deg, #131017 0%, #0a080d 100%);
+  border-bottom: 1px solid var(--gold-dim);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
 }
 
 .nav-tab {
   flex: 1;
-  max-width: 190px;
+  max-width: 195px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 7px;
-  padding: 10px 12px;
-  border-radius: 10px;
-  border: 1px solid transparent;
-  background: transparent;
-  color: var(--text-muted);
-  font-weight: 600;
-  font-size: 0.86rem;
+  gap: 2px;
+  padding: 8px 8px;
+  border-radius: 14px 14px 6px 6px; /* Gothic lancet arch top */
+  border: 1px solid var(--gold-faint);
+  background: linear-gradient(180deg, rgba(25, 21, 29, 0.8), rgba(10, 8, 13, 0.95));
+  color: var(--parchment-muted);
   cursor: pointer;
-  transition: 0.2s;
+  transition: 0.22s;
+}
+
+.tab-phi {
+  font-family: 'PhiNormal', serif;
+  font-size: 1.15rem;
+  color: var(--gold-antique);
+  line-height: 1;
+}
+.tab-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 .nav-tab.active {
-  background: linear-gradient(180deg, rgba(225, 29, 72, 0.18), rgba(225, 29, 72, 0.06));
-  border-color: var(--border-strong);
-  color: var(--text-porcelain);
+  background: linear-gradient(180deg, rgba(159, 18, 57, 0.42) 0%, rgba(24, 14, 22, 0.96) 100%);
+  border-color: var(--gold-antique);
+  color: var(--porcelain);
+  box-shadow: 0 0 18px rgba(200, 29, 69, 0.32), inset 0 1px 0 rgba(243, 215, 137, 0.45);
+}
+.nav-tab.active .tab-phi {
+  color: var(--gold-bright);
+  text-shadow: 0 0 10px rgba(243, 215, 137, 0.6);
 }
 
-.tab-icon { font-size: 1rem; }
-
-/* Main Container */
+/* ==================== MAIN CONTAINER ==================== */
 .main-container {
   max-width: 960px;
   margin: 0 auto;
-  padding: 18px 14px calc(32px + var(--safe-bottom));
+  padding: 18px 14px calc(24px + var(--safe-bottom));
 }
 
 .tab-panel { display: none; }
-.tab-panel.active { display: block; animation: fadeIn 0.2s ease; }
+.tab-panel.active { display: block; animation: fadeIn 0.22s ease; }
 
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(4px); }
@@ -164,27 +270,31 @@ body {
   text-align: center;
   padding: 9px 14px;
   border-radius: 10px;
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  font-size: 0.86rem;
-  font-weight: 600;
+  background: var(--bg-stone);
+  border: 1px solid var(--gold-faint);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 .accent-pill {
-  border-color: var(--border-strong);
-  color: #fda4af;
+  border-color: var(--gold-dim);
+  color: var(--gold-bright);
+  background: linear-gradient(135deg, rgba(159, 18, 57, 0.22), rgba(18, 16, 21, 0.95));
 }
 
 .swap-btn {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  border: 1px solid var(--border-strong);
-  background: var(--bg-elevated);
-  color: var(--crimson);
+  border: 1.5px solid var(--gold-antique);
+  background: radial-gradient(circle, #2a0a16, #100d13);
+  color: var(--gold-bright);
   font-size: 1.15rem;
   cursor: pointer;
   transition: transform 0.2s;
+  box-shadow: 0 0 14px rgba(200, 155, 60, 0.25);
 }
 .swap-btn:hover { transform: rotate(180deg); }
 
@@ -199,27 +309,31 @@ body {
 .chip {
   padding: 6px 12px;
   border-radius: 999px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-surface);
-  color: var(--text-muted);
-  font-size: 0.78rem;
+  border: 1px solid var(--gold-faint);
+  background: rgba(18, 16, 21, 0.9);
+  color: var(--parchment-muted);
+  font-size: 0.76rem;
   cursor: pointer;
   transition: 0.18s;
 }
 .chip:hover, .chip.active {
-  border-color: var(--crimson);
-  color: var(--text-porcelain);
-  background: rgba(225, 29, 72, 0.16);
+  border-color: var(--gold-antique);
+  color: var(--porcelain);
+  background: linear-gradient(135deg, rgba(159, 18, 57, 0.34), rgba(200, 155, 60, 0.14));
 }
 
-/* Cards */
+/* ==================== GOTHIC RELIQUARY CARDS ==================== */
 .card {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
+  position: relative;
+  background: linear-gradient(180deg, #16131b 0%, #0e0c12 100%);
+  border: 1.5px solid var(--gold-dim);
   border-radius: var(--radius);
   padding: 16px;
   margin-bottom: 16px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  box-shadow:
+    0 12px 32px rgba(0, 0, 0, 0.65),
+    inset 0 0 0 1px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 rgba(243, 215, 137, 0.18);
 }
 
 .card-header {
@@ -228,15 +342,31 @@ body {
   justify-content: space-between;
   gap: 10px;
   margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--gold-faint);
   flex-wrap: wrap;
 }
 
+.card-title-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.engraved-mini {
+  font-family: 'PhiNormal', serif;
+  font-size: 1.15rem;
+  color: var(--gold-bright);
+  text-shadow: 0 0 8px rgba(200, 155, 60, 0.5);
+}
+
 .card-label {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  color: var(--gold-bright);
   font-weight: 700;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 .card-tools { display: flex; gap: 6px; flex-wrap: wrap; }
@@ -244,68 +374,82 @@ body {
 .mini-btn {
   padding: 5px 10px;
   border-radius: 8px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-elevated);
-  color: var(--text-porcelain);
-  font-size: 0.76rem;
+  border: 1px solid var(--gold-faint);
+  background: #1a1620;
+  color: var(--porcelain);
+  font-size: 0.75rem;
   cursor: pointer;
   transition: 0.18s;
 }
 .mini-btn:hover, .mini-btn.active {
-  border-color: var(--crimson);
-  background: rgba(225, 29, 72, 0.18);
+  border-color: var(--gold-antique);
+  background: rgba(159, 18, 57, 0.34);
+  color: var(--gold-bright);
 }
 
 textarea, .search-input {
   width: 100%;
-  background: #0b0b10;
-  border: 1px solid var(--border-subtle);
+  background: #09080c;
+  border: 1px solid var(--gold-faint);
   border-radius: 10px;
-  color: var(--text-porcelain);
+  color: var(--porcelain);
   padding: 12px 14px;
-  font-size: 1rem;
-  font-family: inherit;
+  font-size: 0.98rem;
   outline: none;
   resize: vertical;
 }
 textarea:focus, .search-input:focus {
-  border-color: var(--crimson);
-  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.15);
+  border-color: var(--gold-antique);
+  box-shadow: 0 0 0 3px rgba(200, 155, 60, 0.16);
 }
 
-/* Authentic Phyrexian Script Stage */
+/* ==================== STAINED-GLASS PHYREXIAN SCRIPT PANE ==================== */
 .script-stage {
-  background: radial-gradient(circle at center, #18131a 0%, #09090d 100%);
-  border: 1px solid rgba(225, 29, 72, 0.25);
-  border-radius: 12px;
-  padding: 24px 18px;
-  min-height: 150px;
+  position: relative;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(200, 29, 69, 0.22) 0%, rgba(200, 155, 60, 0.08) 42%, #070609 85%),
+    repeating-linear-gradient(45deg, rgba(200, 155, 60, 0.03) 0px, rgba(200, 155, 60, 0.03) 1px, transparent 1px, transparent 28px),
+    repeating-linear-gradient(-45deg, rgba(200, 155, 60, 0.03) 0px, rgba(200, 155, 60, 0.03) 1px, transparent 1px, transparent 28px);
+  border: 2px solid var(--gold-dim);
+  border-radius: 26px 26px 10px 10px; /* Cathedral Gothic arch */
+  padding: 32px 18px 24px;
+  min-height: 170px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   overflow: auto;
   margin-bottom: 14px;
+  box-shadow: inset 0 0 36px rgba(0, 0, 0, 0.85);
+}
+
+.arch-ornament {
+  position: absolute;
+  top: 8px;
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  color: var(--gold-antique);
+  opacity: 0.72;
 }
 
 .phyrexian-script {
   font-family: 'PhiNormal', serif;
-  color: var(--text-porcelain);
-  text-shadow: 0 0 18px rgba(225, 29, 72, 0.28);
+  color: var(--porcelain);
+  text-shadow: 0 0 18px rgba(243, 215, 137, 0.35), 0 0 28px rgba(200, 29, 69, 0.32);
   user-select: all;
 }
 
 .script-stage.vertical .phyrexian-script {
   writing-mode: vertical-rl;
   text-orientation: sideways;
-  font-size: 2.3rem;
+  font-size: 2.35rem;
   line-height: 1.5;
   max-height: 360px;
-  letter-spacing: 0.02em;
 }
 
 .script-stage.horizontal .phyrexian-script {
   writing-mode: horizontal-tb;
-  font-size: 2.25rem;
+  font-size: 2.3rem;
   line-height: 1.4;
   text-align: center;
   word-break: break-word;
@@ -320,8 +464,8 @@ textarea:focus, .search-input:focus {
 }
 
 .readout-box {
-  background: #0c0c12;
-  border: 1px solid var(--border-subtle);
+  background: #0b090f;
+  border: 1px solid var(--gold-faint);
   border-radius: 10px;
   padding: 10px 12px;
 }
@@ -329,17 +473,18 @@ textarea:focus, .search-input:focus {
 
 .meta-label {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  color: var(--gold-antique);
   margin-bottom: 4px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
-.mono-text { font-family: 'JetBrains Mono', 'Consolas', monospace; font-size: 0.92rem; color: #f8fafc; word-break: break-word; }
-.muted { color: var(--text-muted); }
-.decoded-es { font-size: 1.08rem; font-weight: 700; color: #fff; margin-bottom: 4px; }
-.decoded-en { font-size: 0.9rem; color: var(--text-muted); }
+.mono-text { font-family: 'JetBrains Mono', 'Consolas', monospace; font-size: 0.9rem; color: var(--porcelain); word-break: break-word; }
+.muted { color: var(--parchment-muted); }
+.decoded-es { font-size: 1.06rem; font-weight: 700; color: #fff; margin-bottom: 4px; }
+.decoded-en { font-size: 0.88rem; color: var(--parchment-muted); }
 
 /* Morpheme Breakdown */
 .breakdown-header {
@@ -350,7 +495,7 @@ textarea:focus, .search-input:focus {
   gap: 6px;
   margin-bottom: 8px;
 }
-.note-badge { font-size: 0.72rem; color: var(--gold); }
+.note-badge { font-size: 0.72rem; color: var(--gold-bright); font-family: sans-serif; }
 
 .morpheme-list {
   display: flex;
@@ -359,8 +504,8 @@ textarea:focus, .search-input:focus {
 }
 
 .morpheme-pill {
-  background: #14141d;
-  border: 1px solid var(--border-subtle);
+  background: #131018;
+  border: 1px solid var(--gold-faint);
   border-radius: 10px;
   padding: 8px 11px;
   min-width: 92px;
@@ -368,14 +513,14 @@ textarea:focus, .search-input:focus {
   flex-direction: column;
   gap: 2px;
 }
-.morpheme-pill.attested { border-left: 3px solid var(--crimson); }
-.morpheme-pill.inflected { border-left: 3px solid var(--violet); }
-.morpheme-pill.particle { border-left: 3px solid var(--cyan); }
-.morpheme-pill.loanword { border-left: 3px solid #64748b; }
+.morpheme-pill.attested { border-left: 3px solid var(--ruby-bright); }
+.morpheme-pill.inflected { border-left: 3px solid var(--amethyst); }
+.morpheme-pill.particle { border-left: 3px solid var(--sapphire); }
+.morpheme-pill.loanword { border-left: 3px solid var(--gold-antique); }
 
-.m-glyph { font-family: 'PhiNormal', serif; font-size: 1.35rem; color: var(--text-porcelain); }
-.m-ortho { font-family: monospace; font-size: 0.78rem; color: #fda4af; }
-.m-gloss { font-size: 0.74rem; color: var(--text-muted); }
+.m-glyph { font-family: 'PhiNormal', serif; font-size: 1.38rem; color: var(--porcelain); }
+.m-ortho { font-family: monospace; font-size: 0.76rem; color: var(--gold-bright); }
+.m-gloss { font-size: 0.74rem; color: var(--parchment-muted); font-family: sans-serif; }
 
 /* Phyrexian Visual Glyph Keyboard */
 .glyph-keyboard {
@@ -386,9 +531,9 @@ textarea:focus, .search-input:focus {
   max-height: 220px;
   overflow-y: auto;
   padding: 8px;
-  background: #0a0a0f;
+  background: #08070b;
   border-radius: 10px;
-  border: 1px solid var(--border-subtle);
+  border: 1px solid var(--gold-faint);
 }
 
 .glyph-key {
@@ -398,23 +543,24 @@ textarea:focus, .search-input:focus {
   justify-content: center;
   padding: 6px 4px;
   border-radius: 8px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-elevated);
-  color: var(--text-porcelain);
+  border: 1px solid var(--gold-faint);
+  background: #17131d;
+  color: var(--porcelain);
   cursor: pointer;
   transition: 0.15s;
 }
-.glyph-key:hover { border-color: var(--crimson); background: rgba(225, 29, 72, 0.2); }
+.glyph-key:hover { border-color: var(--gold-antique); background: rgba(159, 18, 57, 0.32); }
 .glyph-key .gk-phi { font-family: 'PhiNormal', serif; font-size: 1.35rem; line-height: 1.1; }
-.glyph-key .gk-lat { font-size: 0.65rem; color: var(--text-muted); font-family: monospace; }
+.glyph-key .gk-lat { font-size: 0.65rem; color: var(--gold-antique); font-family: monospace; }
 
 /* ==================== LENS / CAMERA ==================== */
 .lens-shell {
-  background: #050508;
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius);
+  background: #060508;
+  border: 2px solid var(--gold-dim);
+  border-radius: 18px 18px 12px 12px;
   overflow: hidden;
   margin-bottom: 16px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.75);
 }
 
 .lens-viewport {
@@ -422,7 +568,7 @@ textarea:focus, .search-input:focus {
   width: 100%;
   min-height: 360px;
   max-height: 58vh;
-  background: #07070a;
+  background: radial-gradient(circle at center, #1b0b12 0%, #060508 75%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -452,40 +598,42 @@ textarea:focus, .search-input:focus {
   max-width: 440px;
 }
 .lens-reticle-icon {
-  width: 72px;
-  height: 72px;
-  margin: 0 auto 14px;
-  border-radius: 20px;
-  border: 2px dashed var(--crimson);
+  width: 74px;
+  height: 74px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  border: 2px solid var(--gold-antique);
+  background: radial-gradient(circle, rgba(159, 18, 57, 0.35), transparent);
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 2.2rem;
-  color: var(--crimson);
-  box-shadow: 0 0 28px var(--crimson-glow);
+  color: var(--gold-bright);
+  box-shadow: 0 0 28px var(--ruby-glow);
 }
-.lens-placeholder p { color: var(--text-muted); font-size: 0.88rem; margin: 8px 0 18px; }
+.lens-placeholder h3 { font-size: 1.2rem; letter-spacing: 0.08em; color: var(--porcelain); }
+.lens-placeholder p { color: var(--parchment-muted); font-size: 0.86rem; margin: 8px 0 18px; font-family: sans-serif; }
 .lens-start-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
 
 .primary-btn {
   padding: 10px 18px;
   border-radius: 10px;
-  border: none;
-  background: linear-gradient(135deg, #e11d48, #9f1239);
+  border: 1px solid var(--gold-antique);
+  background: linear-gradient(135deg, #be123c, #7f1d1d);
   color: #fff;
   font-weight: 700;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   cursor: pointer;
-  box-shadow: 0 4px 16px var(--crimson-glow);
+  box-shadow: 0 4px 18px var(--ruby-glow);
 }
 .secondary-btn {
   padding: 10px 18px;
   border-radius: 10px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-elevated);
-  color: var(--text-porcelain);
+  border: 1px solid var(--gold-dim);
+  background: #1a1520;
+  color: var(--porcelain);
   font-weight: 600;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   cursor: pointer;
 }
 .small-btn { padding: 8px 14px; font-size: 0.82rem; }
@@ -496,8 +644,8 @@ textarea:focus, .search-input:focus {
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, transparent, #ff2a4b, #fff, #ff2a4b, transparent);
-  box-shadow: 0 0 18px #ff2a4b;
+  background: linear-gradient(90deg, transparent, var(--gold-bright), #ff2a55, var(--gold-bright), transparent);
+  box-shadow: 0 0 18px #ff2a55;
   animation: scanBeam 2.1s linear infinite;
 }
 @keyframes scanBeam {
@@ -511,12 +659,12 @@ textarea:focus, .search-input:focus {
   bottom: 12px;
   left: 12px;
   right: 12px;
-  background: rgba(12, 12, 18, 0.92);
+  background: rgba(14, 11, 18, 0.94);
   backdrop-filter: blur(12px);
-  border: 1px solid var(--border-strong);
+  border: 1.5px solid var(--gold-antique);
   border-radius: 12px;
   padding: 12px 14px;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.8);
   z-index: 15;
 }
 .ar-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
@@ -524,15 +672,16 @@ textarea:focus, .search-input:focus {
   font-size: 0.68rem;
   font-weight: 800;
   letter-spacing: 0.1em;
-  background: var(--crimson);
-  color: #fff;
+  background: linear-gradient(135deg, #be123c, #881337);
+  border: 1px solid var(--gold-antique);
+  color: var(--gold-bright);
   padding: 2px 8px;
   border-radius: 6px;
 }
 .ar-script { font-size: 1.5rem; margin-bottom: 4px; }
-.ar-es { font-weight: 700; font-size: 0.96rem; color: #fff; }
-.ar-en { font-size: 0.82rem; color: var(--text-muted); margin-top: 2px; }
-.ar-notes { font-size: 0.74rem; color: var(--gold); margin-top: 6px; }
+.ar-es { font-weight: 700; font-size: 0.96rem; color: #fff; font-family: sans-serif; }
+.ar-en { font-size: 0.82rem; color: var(--parchment-muted); margin-top: 2px; font-family: sans-serif; }
+.ar-notes { font-size: 0.74rem; color: var(--gold-bright); margin-top: 6px; font-family: sans-serif; }
 .ar-actions { display: flex; gap: 8px; margin-top: 10px; }
 
 .lens-controls {
@@ -541,50 +690,47 @@ textarea:focus, .search-input:focus {
   justify-content: space-around;
   gap: 8px;
   padding: 12px 10px;
-  background: #0d0d13;
-  border-top: 1px solid var(--border-subtle);
+  background: #100d14;
+  border-top: 1px solid var(--gold-faint);
   flex-wrap: wrap;
 }
 
 .ctrl-btn {
   padding: 8px 12px;
   border-radius: 10px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-elevated);
-  color: var(--text-porcelain);
-  font-size: 0.78rem;
+  border: 1px solid var(--gold-faint);
+  background: #191520;
+  color: var(--porcelain);
+  font-size: 0.76rem;
   font-weight: 600;
   cursor: pointer;
 }
 .scan-shutter-btn {
   padding: 11px 22px;
   border-radius: 999px;
-  border: 2px solid #fda4af;
-  background: linear-gradient(135deg, #e11d48, #881337);
+  border: 2px solid var(--gold-bright);
+  background: linear-gradient(135deg, #be123c, #6b0f26);
   color: #fff;
   font-weight: 800;
-  font-size: 0.84rem;
-  letter-spacing: 0.08em;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
   cursor: pointer;
-  box-shadow: 0 0 20px var(--crimson-glow);
+  box-shadow: 0 0 22px var(--ruby-glow);
 }
 
 .lens-status {
   padding: 8px 14px;
-  font-size: 0.78rem;
-  color: var(--text-muted);
-  background: #09090d;
-  border-top: 1px solid var(--border-subtle);
+  font-size: 0.76rem;
+  color: var(--parchment-muted);
+  background: #09080c;
+  border-top: 1px solid var(--gold-faint);
   text-align: center;
+  font-family: sans-serif;
 }
 
-.lens-transcribe-bar {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 8px;
-}
+.lens-transcribe-bar { display: flex; gap: 8px; margin-bottom: 8px; }
 .lens-transcribe-bar input { flex: 1; }
-.helper-text { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 10px; }
+.helper-text { font-size: 0.82rem; color: var(--parchment-muted); margin-bottom: 10px; font-family: sans-serif; }
 
 /* MTG Card Corpus List */
 .card-corpus-list {
@@ -595,21 +741,21 @@ textarea:focus, .search-input:focus {
   margin-top: 10px;
 }
 .corpus-item {
-  background: #0c0c12;
-  border: 1px solid var(--border-subtle);
+  background: #0b090f;
+  border: 1px solid var(--gold-faint);
   border-radius: 10px;
   padding: 10px 12px;
   cursor: pointer;
   transition: 0.15s;
 }
-.corpus-item:hover { border-color: var(--crimson); }
-.corpus-name { font-weight: 700; color: #fda4af; font-size: 0.86rem; }
-.corpus-en { font-size: 0.82rem; color: var(--text-porcelain); margin: 4px 0; }
-.corpus-break { font-size: 0.73rem; color: var(--text-muted); font-family: monospace; }
+.corpus-item:hover { border-color: var(--gold-antique); }
+.corpus-name { font-weight: 700; color: var(--gold-bright); font-size: 0.86rem; font-family: sans-serif; }
+.corpus-en { font-size: 0.82rem; color: var(--porcelain); margin: 4px 0; font-family: sans-serif; }
+.corpus-break { font-size: 0.73rem; color: var(--parchment-muted); font-family: monospace; }
 
 /* ==================== DICTIONARY ==================== */
 .dict-toolbar { display: flex; flex-direction: column; gap: 10px; margin-bottom: 12px; }
-.muted-bar { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 10px; }
+.muted-bar { font-size: 0.78rem; color: var(--parchment-muted); margin-bottom: 10px; font-family: sans-serif; }
 
 .dict-grid {
   display: grid;
@@ -618,32 +764,37 @@ textarea:focus, .search-input:focus {
 }
 
 .dict-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: 12px;
+  background: linear-gradient(180deg, #16131b, #0e0c12);
+  border: 1px solid var(--gold-faint);
+  border-radius: 14px 14px 8px 8px;
   padding: 13px;
   display: flex;
   flex-direction: column;
   gap: 6px;
   transition: 0.18s;
 }
-.dict-card:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+.dict-card:hover { border-color: var(--gold-antique); transform: translateY(-1px); }
 .dict-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-.dict-phi { font-family: 'PhiNormal', serif; font-size: 1.7rem; color: var(--text-porcelain); line-height: 1.2; }
+.dict-phi { font-family: 'PhiNormal', serif; font-size: 1.75rem; color: var(--porcelain); line-height: 1.2; text-shadow: 0 0 10px rgba(243, 215, 137, 0.28); }
 .dict-class {
-  font-size: 0.66rem;
+  font-size: 0.64rem;
   text-transform: uppercase;
   padding: 2px 7px;
   border-radius: 6px;
-  background: rgba(225, 29, 72, 0.15);
-  color: #fda4af;
+  background: rgba(159, 18, 57, 0.25);
+  border: 1px solid var(--gold-faint);
+  color: var(--gold-bright);
+  font-family: sans-serif;
 }
-.dict-es { font-weight: 700; font-size: 0.96rem; }
-.dict-en { font-size: 0.82rem; color: var(--text-muted); }
-.dict-meta { font-family: monospace; font-size: 0.76rem; color: var(--gold); }
+.dict-es { font-weight: 700; font-size: 0.96rem; font-family: sans-serif; }
+.dict-en { font-size: 0.82rem; color: var(--parchment-muted); font-family: sans-serif; }
+.dict-meta { font-family: monospace; font-size: 0.76rem; color: var(--gold-antique); }
 .dict-actions { display: flex; gap: 6px; margin-top: 4px; }
 
 /* ==================== GRAMMAR & ALPHABET ==================== */
+.grammar-card h2, .grammar-card h3 { color: var(--gold-bright); letter-spacing: 0.05em; margin-bottom: 6px; }
+.grammar-card p { font-family: sans-serif; font-size: 0.88rem; color: #ddd4c5; }
+
 .grammar-rules-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -651,13 +802,13 @@ textarea:focus, .search-input:focus {
   margin-top: 14px;
 }
 .rule-box {
-  background: #0c0c12;
-  border: 1px solid var(--border-subtle);
+  background: #0b090f;
+  border: 1px solid var(--gold-faint);
   border-radius: 10px;
   padding: 12px;
 }
-.rule-box h4 { color: #fda4af; font-size: 0.86rem; margin-bottom: 4px; }
-.rule-box p { font-size: 0.8rem; color: var(--text-muted); }
+.rule-box h4 { color: var(--gold-bright); font-size: 0.86rem; margin-bottom: 4px; }
+.rule-box p { font-size: 0.8rem; color: var(--parchment-muted); }
 
 .alphabet-grid {
   display: grid;
@@ -665,18 +816,39 @@ textarea:focus, .search-input:focus {
   gap: 8px;
 }
 .alpha-cell {
-  background: #0c0c12;
-  border: 1px solid var(--border-subtle);
-  border-radius: 10px;
+  background: #0b090f;
+  border: 1px solid var(--gold-faint);
+  border-radius: 12px 12px 6px 6px;
   padding: 10px 6px;
   text-align: center;
   cursor: pointer;
   transition: 0.15s;
 }
-.alpha-cell:hover { border-color: var(--crimson); background: rgba(225, 29, 72, 0.12); }
-.alpha-phi { font-family: 'PhiNormal', serif; font-size: 1.9rem; display: block; line-height: 1.15; }
-.alpha-char { font-family: monospace; font-size: 0.82rem; color: #fda4af; font-weight: 700; }
-.alpha-ipa { font-size: 0.68rem; color: var(--text-muted); display: block; }
+.alpha-cell:hover { border-color: var(--gold-antique); background: rgba(159, 18, 57, 0.22); }
+.alpha-phi { font-family: 'PhiNormal', serif; font-size: 1.95rem; display: block; line-height: 1.15; color: var(--porcelain); }
+.alpha-char { font-family: monospace; font-size: 0.82rem; color: var(--gold-bright); font-weight: 700; }
+.alpha-ipa { font-size: 0.68rem; color: var(--parchment-muted); display: block; font-family: sans-serif; }
+
+/* Cathedral Footer */
+.cathedral-footer {
+  text-align: center;
+  padding: 18px 14px calc(26px + var(--safe-bottom));
+  border-top: 1px solid var(--gold-faint);
+  background: linear-gradient(180deg, transparent, rgba(18, 14, 22, 0.9));
+}
+.footer-phi {
+  font-family: 'PhiNormal', serif;
+  font-size: 1.45rem;
+  color: var(--gold-antique);
+  opacity: 0.78;
+  margin-bottom: 4px;
+}
+.footer-caption {
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  color: var(--parchment-muted);
+  font-family: sans-serif;
+}
 
 /* Modal & Toast */
 .modal {
@@ -688,7 +860,7 @@ textarea:focus, .search-input:focus {
   justify-content: center;
   padding: 16px;
 }
-.modal-backdrop { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.75); backdrop-filter: blur(4px); }
+.modal-backdrop { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.8); backdrop-filter: blur(4px); }
 .modal-content { position: relative; z-index: 2; width: 100%; max-width: 480px; }
 .setting-group { margin-bottom: 16px; }
 .setting-actions { display: flex; gap: 8px; margin-top: 10px; }
@@ -698,19 +870,22 @@ textarea:focus, .search-input:focus {
   bottom: 24px;
   left: 50%;
   transform: translateX(-50%);
-  background: #181820;
-  border: 1px solid var(--crimson);
-  color: #fff;
+  background: #17121c;
+  border: 1.5px solid var(--gold-antique);
+  color: var(--gold-bright);
   padding: 10px 18px;
   border-radius: 999px;
   font-size: 0.84rem;
   font-weight: 600;
+  font-family: sans-serif;
   z-index: 200;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.75);
 }
 
 @media (max-width: 640px) {
-  .nav-tab { flex-direction: column; gap: 3px; font-size: 0.72rem; padding: 8px 4px; }
+  .cathedral-hero { height: 220px; }
+  .hero-plaque h1 { font-size: 1.32rem; letter-spacing: 0.15em; }
+  .pillar-engraving { font-size: 0.88rem; }
   .script-stage.vertical .phyrexian-script { font-size: 2rem; }
   .script-stage.horizontal .phyrexian-script { font-size: 1.85rem; }
 }

@@ -208,7 +208,7 @@ function buildGlyphKeyboard(containerEl, targetInputEl, onAfterInsert) {
 }
 
 /**
- * Export gorgeous high-res Phyrexian calligraphy PNG card
+ * Export Gothic Renaissance Stained-Glass Cathedral PNG Poster
  */
 async function exportCalligraphyPNG() {
   if (!state.lastResult || !state.lastResult.script) {
@@ -222,31 +222,50 @@ async function exportCalligraphyPNG() {
   c.height = h;
   const ctx = c.getContext('2d');
 
-  // Obsidian radial background
-  const grad = ctx.createRadialGradient(w / 2, h * 0.4, 80, w / 2, h / 2, 850);
-  grad.addColorStop(0, '#1e0b13');
-  grad.addColorStop(1, '#07070a');
+  // Basalt stone background
+  const grad = ctx.createRadialGradient(w / 2, h * 0.45, 90, w / 2, h / 2, 900);
+  grad.addColorStop(0, '#220b15');
+  grad.addColorStop(1, '#070609');
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, w, h);
 
-  // Ornamental crimson border
-  ctx.strokeStyle = 'rgba(225, 29, 72, 0.55)';
-  ctx.lineWidth = 4;
+  // Load Gothic Praetors stained-glass header artwork
+  await new Promise((resolve) => {
+    const heroImg = new Image();
+    heroImg.onload = () => {
+      ctx.save();
+      ctx.globalAlpha = 0.88;
+      ctx.drawImage(heroImg, 44, 44, w - 88, 540);
+      ctx.restore();
+      const fade = ctx.createLinearGradient(0, 360, 0, 590);
+      fade.addColorStop(0, 'rgba(7,6,9,0)');
+      fade.addColorStop(1, 'rgba(11,8,13,1)');
+      ctx.fillStyle = fade;
+      ctx.fillRect(44, 360, w - 88, 230);
+      resolve();
+    };
+    heroImg.onerror = resolve;
+    heroImg.src = 'assets/cathedral-hero.jpg';
+  });
+
+  // Gilded cathedral double frame
+  ctx.strokeStyle = '#c89b3c';
+  ctx.lineWidth = 5;
   ctx.strokeRect(42, 42, w - 84, h - 84);
-  ctx.strokeStyle = 'rgba(245, 239, 230, 0.16)';
-  ctx.lineWidth = 1.5;
+  ctx.strokeStyle = 'rgba(243, 215, 137, 0.35)';
+  ctx.lineWidth = 2;
   ctx.strokeRect(58, 58, w - 116, h - 116);
 
-  // Top Phi mark
-  ctx.fillStyle = '#e11d48';
-  ctx.font = 'bold 54px serif';
+  // Ornamental divider
+  ctx.fillStyle = '#f3d789';
+  ctx.font = 'bold 42px Georgia, serif';
   ctx.textAlign = 'center';
-  ctx.fillText('Φ', w / 2, 130);
+  ctx.fillText('❖  Φ  ❖', w / 2, 640);
 
-  // Phyrexian Script (horizontal centered cleanly on canvas)
-  ctx.fillStyle = '#f5efe6';
-  ctx.shadowColor = 'rgba(225, 29, 72, 0.45)';
-  ctx.shadowBlur = 24;
+  // Phyrexian Script centered in luminous ivory-gold
+  ctx.fillStyle = '#f6efe2';
+  ctx.shadowColor = 'rgba(200, 155, 60, 0.55)';
+  ctx.shadowBlur = 22;
   ctx.font = '76px PhiNormal, serif';
   const scriptText = state.lastResult.script;
   const words = scriptText.split(' ');
@@ -263,30 +282,30 @@ async function exportCalligraphyPNG() {
   }
   if (line) lines.push(line);
 
-  const startY = h * 0.46 - ((lines.length - 1) * 55);
+  const startY = 820 - ((lines.length - 1) * 52);
   lines.forEach((ln, idx) => {
-    ctx.fillText(ln, w / 2, startY + idx * 110);
+    ctx.fillText(ln, w / 2, startY + idx * 108);
   });
 
-  // Reset shadow for metadata
+  // Reset shadow for liturgical metadata
   ctx.shadowBlur = 0;
-  ctx.fillStyle = '#fda4af';
+  ctx.fillStyle = '#f3d789';
   ctx.font = '26px monospace';
-  ctx.fillText(state.lastResult.phyrexian, w / 2, h - 250);
+  ctx.fillText(state.lastResult.phyrexian, w / 2, h - 255);
 
-  ctx.fillStyle = '#f5efe6';
-  ctx.font = 'bold 34px sans-serif';
-  ctx.fillText(`"${state.lastResult.input}"`, w / 2, h - 185);
+  ctx.fillStyle = '#f6efe2';
+  ctx.font = 'italic 34px Georgia, serif';
+  ctx.fillText(`"${state.lastResult.input}"`, w / 2, h - 188);
 
-  ctx.fillStyle = '#9a96a3';
-  ctx.font = '22px sans-serif';
-  ctx.fillText('PHYREXIAN LENS · ALL WILL BE ONE', w / 2, h - 92);
+  ctx.fillStyle = '#c89b3c';
+  ctx.font = '22px Georgia, serif';
+  ctx.fillText('PHYREXIAN LENS · CÓDICE VITRAL DE LOS PRETORES', w / 2, h - 92);
 
   const link = document.createElement('a');
-  link.download = 'phyrexian-calligraphy.png';
+  link.download = 'phyrexian-cathedral-codex.png';
   link.href = c.toDataURL('image/png');
   link.click();
-  showToast('Imagen caligráfica PNG descargada');
+  showToast('Cuadro vitral PNG descargado');
 }
 
 // ==================== LENS / CAMERA ====================

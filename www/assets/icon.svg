@@ -1,12 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <radialGradient id="bg" cx="50%" cy="40%" r="60%">
-      <stop offset="0%" stop-color="#2a0a14"/>
-      <stop offset="100%" stop-color="#08080b"/>
+    <radialGradient id="roseRuby" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#ff2a55"/>
+      <stop offset="45%" stop-color="#9f1239"/>
+      <stop offset="82%" stop-color="#2c0612"/>
+      <stop offset="100%" stop-color="#08070b"/>
     </radialGradient>
+    <linearGradient id="cathedralGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#c89b3c"/>
+      <stop offset="100%" stop-color="#78561a"/>
+    </linearGradient>
+    <linearGradient id="porcelainSpear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="50%" stop-color="#f5efe6"/>
+      <stop offset="100%" stop-color="#d6cbb8"/>
+    </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
-  <circle cx="256" cy="256" r="146" fill="none" stroke="#e11d48" stroke-width="26"/>
-  <rect x="242" y="64" width="28" height="384" rx="14" fill="#f5efe6"/>
-  <circle cx="256" cy="256" r="110" fill="none" stroke="#f5efe6" stroke-opacity="0.22" stroke-width="6"/>
+
+  <!-- Obsidian Stone Frame -->
+  <rect width="512" height="512" rx="112" fill="#08070b"/>
+  <rect x="14" y="14" width="484" height="484" rx="100" fill="url(#roseRuby)" stroke="url(#cathedralGold)" stroke-width="8"/>
+
+  <!-- Gothic Rose-Window Leaded Petals (12 segments) -->
+  <g stroke="#08070b" stroke-width="5" opacity="0.82">
+    <line x1="256" y1="26" x2="256" y2="486"/>
+    <line x1="26" y1="256" x2="486" y2="256"/>
+    <line x1="93" y1="93" x2="419" y2="419"/>
+    <line x1="419" y1="93" x2="93" y2="419"/>
+    <line x1="141" y1="57" x2="371" y2="455"/>
+    <line x1="371" y1="57" x2="141" y2="455"/>
+    <line x1="57" y1="141" x2="455" y2="371"/>
+    <line x1="455" y1="141" x2="57" y2="371"/>
+  </g>
+
+  <!-- Outer Gold Rose-Window Tracery Rings -->
+  <circle cx="256" cy="256" r="212" fill="none" stroke="url(#cathedralGold)" stroke-width="5"/>
+  <circle cx="256" cy="256" r="184" fill="none" stroke="url(#cathedralGold)" stroke-width="2.5" stroke-dasharray="10 8"/>
+
+  <!-- Luminous Inner Medallion -->
+  <circle cx="256" cy="256" r="154" fill="#12050a" fill-opacity="0.72" stroke="url(#cathedralGold)" stroke-width="4"/>
+
+  <!-- Phyrexian Phi Ring (Stained Glass Ruby + Gold Came) -->
+  <circle cx="256" cy="256" r="118" fill="none" stroke="#e11d48" stroke-width="26"/>
+  <circle cx="256" cy="256" r="131" fill="none" stroke="url(#cathedralGold)" stroke-width="4"/>
+  <circle cx="256" cy="256" r="105" fill="none" stroke="url(#cathedralGold)" stroke-width="3"/>
+
+  <!-- Central Porcelain Spear / Spine with Gothic Engraving Notches -->
+  <path d="M256 46 L274 88 L270 424 L256 466 L242 424 L238 88 Z" fill="url(#porcelainSpear)" stroke="#08070b" stroke-width="5"/>
+  <path d="M226 116 L286 116 M226 396 L286 396" stroke="url(#cathedralGold)" stroke-width="6" stroke-linecap="round"/>
 </svg>
